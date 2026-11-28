@@ -1,6 +1,260 @@
 [
  {
   "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "computer-vision": 0.45,
+   "tools-launches": 0.832
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "tech",
+  "id": "7a8cc6af6d53",
+  "kind": "news",
+  "published": "2026-11-28T18:54:58Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [. ]",
+  "tags": [
+   "Preview"
+  ],
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+ },
+ {
+  "categories": [
+   "security",
+   "research",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.654,
+   "ai-ml": 0.352,
+   "genai-llm": 0.377,
+   "open-source": 0.269,
+   "research": 0.679,
+   "security": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "tech",
+  "id": "53ed084752fd",
+  "kind": "news",
+  "published": "2026-11-28T18:46:09Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods.",
+  "tags": [
+   "Research"
+  ],
+  "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+  "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.277,
+   "enterprise": 0.268,
+   "open-source": 0.381,
+   "research": 0.285,
+   "security": 0.45,
+   "tools-launches": 0.433
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "off",
+  "id": "da0dc6110f11",
+  "kind": "news",
+  "published": "2026-11-28T17:46:47Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+  "tags": [],
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.653,
+   "computer-vision": 0.769,
+   "genai-llm": 1.0,
+   "open-source": 0.296,
+   "tools-launches": 0.607
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "tech",
+  "id": "71c7aad5f1d4",
+  "kind": "news",
+  "published": "2026-11-28T17:45:40Z",
+  "score": 16.0,
+  "source_id": "simon-willison",
+  "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.355,
+   "ai-ml": 0.64,
+   "computer-vision": 0.447,
+   "enterprise": 0.421,
+   "genai-llm": 0.332,
+   "mlops": 0.27,
+   "open-source": 0.325,
+   "research": 1.0,
+   "robotics": 0.253,
+   "security": 0.426,
+   "tools-launches": 0.278
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "tech",
+  "id": "356e5a9fe234",
+  "kind": "news",
+  "published": "2026-11-28T14:45:01Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+  "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "genai-llm": 1.0,
+   "security": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Danica Radovanović"
+   ],
+   "image": "https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=980"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "tech",
+  "id": "7c0a91ae8467",
+  "kind": "news",
+  "published": "2026-11-28T14:00:01Z",
+  "score": 20.0,
+  "source_id": "ieee",
+  "summary": "I. Odysseus asks the oracle:. Shortest route to Ithaca?. Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds:. Recalculating. Thinking. Would you like a more scenic route? . II. Odysseus tries again:. Tell me what lies beyond the known world.",
+  "tags": [],
+  "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+  "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.455,
+   "enterprise": 0.375,
+   "mlops": 0.296,
+   "open-source": 0.362,
+   "research": 0.299,
+   "robotics": 0.287,
+   "security": 1.0,
+   "tools-launches": 0.375
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Kate Park"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "tech",
+  "id": "3973f080fe72",
+  "kind": "news",
+  "published": "2026-11-28T14:00:00Z",
+  "score": 22.0,
+  "source_id": "techcrunch",
+  "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+  "tags": [],
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.356,
+   "open-source": 0.296,
+   "research": 0.447,
+   "robotics": 0.292,
+   "security": 1.0,
+   "tools-launches": 0.3
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png"
+  },
+  "fetched": "2026-11-28T20:20:59Z",
+  "focus": "off",
+  "id": "eb35ff7f0def",
+  "kind": "news",
+  "published": "2026-11-28T13:42:00Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication.",
+  "tags": [],
+  "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+  "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+ },
+ {
+  "categories": [
    "genai-llm"
   ],
   "category_scores": {
@@ -3309,7 +3563,7 @@
     "Ran Ji",
     "Siyuan An"
    ],
-   "upvotes": 61
+   "upvotes": 63
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
@@ -6286,14 +6540,14 @@
    "github": "https://github.com/NVlabs/LongLive",
    "hf_url": "https://huggingface.co/papers/2611.34907",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34907.png",
-   "upvotes": 25
+   "upvotes": 26
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
   "id": "fb70fae50c8d",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 52.2,
+  "score": 52.5,
   "source_id": "hf-papers",
   "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow.",
   "tags": [
@@ -6602,14 +6856,14 @@
    "github": "https://github.com/ghost233lism/StateWeaver",
    "hf_url": "https://huggingface.co/papers/2611.34290",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34290.png",
-   "upvotes": 27
+   "upvotes": 28
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
   "id": "b9a6b5b3831f",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 54.8,
+  "score": 55.1,
   "source_id": "hf-papers",
   "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited.",
   "tags": [
@@ -6929,7 +7183,7 @@
    "github": "https://github.com/OS-Copilot/OS-Omni",
    "hf_url": "https://huggingface.co/papers/2611.34232",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34232.png",
-   "upvotes": 110
+   "upvotes": 114
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
@@ -7178,14 +7432,14 @@
    "github": "https://github.com/nvidia-nemo/labs-OO-Agents",
    "hf_url": "https://huggingface.co/papers/2611.34147",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34147.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-11-26T19:09:48Z",
   "focus": "tech",
   "id": "5ddc80c89f83",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 48.2,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API.",
   "tags": [
@@ -7665,7 +7919,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.34051",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png",
-   "upvotes": 133
+   "upvotes": 135
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
@@ -9373,14 +9627,14 @@
     "Mengdi Wang",
     "Yifan Zhang"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-11-25T13:13:17Z",
   "focus": "tech",
   "id": "2fb481c9fca1",
   "kind": "paper",
   "published": "2026-11-24T18:28:41Z",
-  "score": 23.9,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly.",
   "tags": [
@@ -16006,14 +16260,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.32238",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32238.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "a8b12218dc53",
   "kind": "paper",
   "published": "2026-11-24T00:00:00Z",
-  "score": 44.0,
+  "score": 45.0,
   "source_id": "hf-papers",
   "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the moment of handoff: a policy is reliable only from a limited set of start states, while the agent may invoke it outside this region. We call this region the policy's handoff boundary.",
   "tags": [
@@ -22086,14 +22340,14 @@
     "Pengze Li",
     "Lintao Wang"
    ],
-   "upvotes": 15
+   "upvotes": 16
   },
   "fetched": "2026-11-24T16:09:50Z",
   "focus": "tech",
   "id": "fc0c58508aeb",
   "kind": "paper",
   "published": "2026-11-23T16:33:00Z",
-  "score": 32.0,
+  "score": 32.5,
   "source_id": "arxiv",
   "summary": "Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence. Current test-time methods pursue this goal on unlabeled questions, primarily relying on self-consistency: they generate independent solutions and use majority voting to select an answer or construct training targets.",
   "tags": [
@@ -24463,14 +24717,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.30723",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30723.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-28T01:30:38Z",
   "focus": "tech",
   "id": "de491d6b62e4",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder.",
   "tags": [
@@ -24547,7 +24801,7 @@
    "github": "https://github.com/therealram18/vernier",
    "hf_url": "https://huggingface.co/papers/2611.31619",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
-   "upvotes": 58
+   "upvotes": 59
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
@@ -25545,14 +25799,14 @@
    "github": "https://github.com/costa-nus/LCEBench",
    "hf_url": "https://huggingface.co/papers/2611.30494",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30494.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "6533ae596c96",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 39.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
   "tags": [
@@ -29210,14 +29464,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.28849",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28849.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "0402aa185707",
   "kind": "paper",
   "published": "2026-11-21T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved. Choosing how to help requires distinguishing an established hazard from a condition that still needs verification, a distinction that binary safety labels leave unspecified. We formulate this decision through four actions: allow, warn, review, and refuse.",
   "tags": [
@@ -36314,14 +36568,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.27112",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "315ac5932a2b",
   "kind": "paper",
   "published": "2026-11-20T00:00:00Z",
-  "score": 26.0,
+  "score": 32.0,
   "source_id": "hf-papers",
   "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first.",
   "tags": [
