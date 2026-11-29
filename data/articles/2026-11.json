@@ -1,6 +1,129 @@
 [
  {
   "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.877,
+   "ai-ml": 0.365,
+   "enterprise": 0.367,
+   "genai-llm": 0.259,
+   "open-source": 0.265,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png"
+  },
+  "fetched": "2026-11-29T12:12:56Z",
+  "focus": "off",
+  "id": "9c2950516e79",
+  "kind": "news",
+  "published": "2026-11-29T11:12:57Z",
+  "score": 6.0,
+  "source_id": "decoder",
+  "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time.",
+  "tags": [],
+  "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+  "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.591,
+   "genai-llm": 0.852,
+   "open-source": 0.3,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tomislav Bezmalinović"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png"
+  },
+  "fetched": "2026-11-29T12:12:56Z",
+  "focus": "tech",
+  "id": "25dea78c542f",
+  "kind": "news",
+  "published": "2026-11-29T10:14:12Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way.",
+  "tags": [],
+  "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+  "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.773,
+   "ai-ml": 0.294,
+   "open-source": 0.359,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png"
+  },
+  "fetched": "2026-11-29T12:12:56Z",
+  "focus": "tech",
+  "id": "7faddfc9a125",
+  "kind": "news",
+  "published": "2026-11-29T09:35:23Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there.",
+  "tags": [],
+  "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+  "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "computer-vision": 0.51,
+   "genai-llm": 0.4,
+   "mlops": 0.295,
+   "open-source": 1.0,
+   "research": 0.33,
+   "tools-launches": 0.427
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/11/WP-BLOG-BANNER-111oo-8-scaled.png"
+  },
+  "fetched": "2026-11-29T12:12:56Z",
+  "focus": "tech",
+  "id": "e37f5bab7216",
+  "kind": "news",
+  "published": "2026-11-29T05:22:39Z",
+  "score": 21.0,
+  "source_id": "marktechpost",
+  "summary": "LlamaIndex has released OCRia-nano-1 , the smallest model in its OCRia family. The OCRia-nano-1 OCR model has 8.1M parameters and open weights on Hugging Face . It reads text, rebuilds tables and recovers page layout on a CPU. No GPU is needed. It runs inside LiteParse , the company’s open-source local parser.",
+  "tags": [
+   "Open source",
+   "Available now"
+  ],
+  "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+  "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
+ },
+ {
+  "categories": [
    "genai-llm"
   ],
   "category_scores": {
@@ -2839,14 +2962,14 @@
     "Chao Deng",
     "Jie Liu"
    ],
-   "upvotes": 18
+   "upvotes": 19
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
   "id": "38d96de02cd0",
   "kind": "paper",
   "published": "2026-11-25T18:25:30Z",
-  "score": 38.5,
+  "score": 38.9,
   "source_id": "arxiv",
   "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them.",
   "tags": [
@@ -3597,7 +3720,7 @@
     "Ran Ji",
     "Siyuan An"
    ],
-   "upvotes": 63
+   "upvotes": 66
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
@@ -6890,14 +7013,14 @@
    "github": "https://github.com/ghost233lism/StateWeaver",
    "hf_url": "https://huggingface.co/papers/2611.34290",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34290.png",
-   "upvotes": 28
+   "upvotes": 29
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
   "id": "b9a6b5b3831f",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 55.1,
+  "score": 55.4,
   "source_id": "hf-papers",
   "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited.",
   "tags": [
@@ -7174,14 +7297,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.34782",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34782.png",
-   "upvotes": 2
+   "upvotes": 5
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "85f219297366",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 33.5,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path should be learned independently when the encoder already provides a learned pixel-to-semantics path (the semantic encoding path).",
   "tags": [
@@ -7217,7 +7340,7 @@
    "github": "https://github.com/OS-Copilot/OS-Omni",
    "hf_url": "https://huggingface.co/papers/2611.34232",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34232.png",
-   "upvotes": 114
+   "upvotes": 116
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
@@ -7953,7 +8076,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.34051",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png",
-   "upvotes": 135
+   "upvotes": 137
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
@@ -11321,14 +11444,14 @@
     "Yilong Hu",
     "Yunhao Bai"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-11-25T13:13:17Z",
   "focus": "tech",
   "id": "bbd9d8a8e5b5",
   "kind": "paper",
   "published": "2026-11-24T17:23:36Z",
-  "score": 17.5,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical regions.",
   "tags": [
@@ -24717,14 +24840,14 @@
    "github": "https://github.com/simonwebertum/initfree-sfm",
    "hf_url": "https://huggingface.co/papers/2611.31516",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31516.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "e54c20d65852",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially compared to traditional BA where a good estimation is assumed.",
   "tags": [
@@ -24835,7 +24958,7 @@
    "github": "https://github.com/therealram18/vernier",
    "hf_url": "https://huggingface.co/papers/2611.31619",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
-   "upvotes": 59
+   "upvotes": 60
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
@@ -25491,14 +25614,14 @@
    "github": "https://github.com/yumakemore/DAWIN",
    "hf_url": "https://huggingface.co/papers/2611.30025",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30025.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-28T01:30:38Z",
   "focus": "tech",
   "id": "9617e78a043e",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks.",
   "tags": [
@@ -25833,14 +25956,14 @@
    "github": "https://github.com/costa-nus/LCEBench",
    "hf_url": "https://huggingface.co/papers/2611.30494",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30494.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "6533ae596c96",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 40.8,
+  "score": 42.0,
   "source_id": "hf-papers",
   "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
   "tags": [
@@ -25914,14 +26037,14 @@
    "github": "https://github.com/marcusinthesky/free-foundations",
    "hf_url": "https://huggingface.co/papers/2611.31491",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31491.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "613f9cfb3973",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain. In recent years, tabular foundation models (TFMs) have matched or outperformed tuned gradient-boosted and bagged ensembles on small and medium-sized tabular benchmarks.",
   "tags": [
@@ -26184,14 +26307,14 @@
    "github": "https://github.com/dronperminov/rank23_3x3_dataset",
    "hf_url": "https://huggingface.co/papers/2611.31155",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31155.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "3f406aa41fe3",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor matrices of a scheme, so all schemes are pairwise inequivalent.",
   "tags": [
@@ -26432,14 +26555,14 @@
    "github": "https://github.com/libredb/agent-blast-radius",
    "hf_url": "https://huggingface.co/papers/2611.30483",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30483.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "14978b04749d",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 39.9,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers.",
   "tags": [
@@ -29498,14 +29621,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.28849",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28849.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "0402aa185707",
   "kind": "paper",
   "published": "2026-11-21T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved. Choosing how to help requires distinguishing an established hazard from a condition that still needs verification, a distinction that binary safety labels leave unspecified. We formulate this decision through four actions: allow, warn, review, and refuse.",
   "tags": [
@@ -36602,14 +36725,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.27112",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "315ac5932a2b",
   "kind": "paper",
   "published": "2026-11-20T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first.",
   "tags": [
