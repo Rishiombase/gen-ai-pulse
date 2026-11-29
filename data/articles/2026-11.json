@@ -1,6 +1,40 @@
 [
  {
   "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.409,
+   "ai-ml": 0.312,
+   "enterprise": 0.381,
+   "genai-llm": 0.889,
+   "open-source": 0.343,
+   "research": 0.377,
+   "robotics": 0.382,
+   "security": 0.45,
+   "tools-launches": 0.381
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+  },
+  "fetched": "2026-11-29T02:19:43Z",
+  "focus": "off",
+  "id": "7441c59b5063",
+  "kind": "news",
+  "published": "2026-11-28T20:45:00Z",
+  "score": 24.0,
+  "source_id": "techcrunch",
+  "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "tags": [],
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+ },
+ {
+  "categories": [
    "tools-launches"
   ],
   "category_scores": {
@@ -7626,7 +7660,7 @@
    "github": "https://github.com/2kxx/ProxyGenBench",
    "hf_url": "https://huggingface.co/papers/2611.34457",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34457.png",
-   "upvotes": 36
+   "upvotes": 37
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
@@ -11287,14 +11321,14 @@
     "Yilong Hu",
     "Yunhao Bai"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-25T13:13:17Z",
   "focus": "tech",
   "id": "bbd9d8a8e5b5",
   "kind": "paper",
   "published": "2026-11-24T17:23:36Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical regions.",
   "tags": [
