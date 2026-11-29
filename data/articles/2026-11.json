@@ -1,6 +1,110 @@
 [
  {
   "categories": [
+   "research",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.272,
+   "ai-ml": 0.465,
+   "open-source": 0.294,
+   "research": 1.0,
+   "security": 0.432,
+   "tools-launches": 0.664
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png"
+  },
+  "fetched": "2026-11-29T20:42:47Z",
+  "focus": "tech",
+  "id": "a852a8e7390b",
+  "kind": "news",
+  "published": "2026-11-29T19:04:31Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+  "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.259,
+   "enterprise": 0.368,
+   "mlops": 0.35,
+   "open-source": 0.319,
+   "research": 0.281,
+   "robotics": 0.275,
+   "security": 0.281,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jagmeet Singh"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+  },
+  "fetched": "2026-11-29T20:42:47Z",
+  "focus": "tech",
+  "id": "bd47087ce50d",
+  "kind": "news",
+  "published": "2026-11-29T15:36:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+  "tags": [],
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "mlops"
+  ],
+  "category_scores": {
+   "agents": 0.418,
+   "ai-ml": 0.529,
+   "enterprise": 0.359,
+   "genai-llm": 0.801,
+   "mlops": 0.683,
+   "nlp": 0.289,
+   "open-source": 0.278,
+   "research": 0.45,
+   "robotics": 0.402,
+   "security": 0.409
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness.png"
+  },
+  "fetched": "2026-11-29T20:42:47Z",
+  "focus": "off",
+  "id": "681c340c9fe7",
+  "kind": "news",
+  "published": "2026-11-29T14:00:22Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language…",
+  "tags": [],
+  "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+  "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+ },
+ {
+  "categories": [
    "agents"
   ],
   "category_scores": {
@@ -137,7 +241,14 @@
    "security": 0.45,
    "tools-launches": 0.381
   },
-  "coverage": [],
+  "coverage": [
+   {
+    "published": "2026-11-29T12:37:38Z",
+    "source_id": "decoder",
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+   }
+  ],
   "extra": {
    "authors": [
     "Anthony Ha"
@@ -149,7 +260,7 @@
   "id": "7441c59b5063",
   "kind": "news",
   "published": "2026-11-28T20:45:00Z",
-  "score": 24.0,
+  "score": 36.0,
   "source_id": "techcrunch",
   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
   "tags": [],
@@ -2962,14 +3073,14 @@
     "Chao Deng",
     "Jie Liu"
    ],
-   "upvotes": 19
+   "upvotes": 21
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
   "id": "38d96de02cd0",
   "kind": "paper",
   "published": "2026-11-25T18:25:30Z",
-  "score": 38.9,
+  "score": 39.8,
   "source_id": "arxiv",
   "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them.",
   "tags": [
@@ -3720,7 +3831,7 @@
     "Ran Ji",
     "Siyuan An"
    ],
-   "upvotes": 66
+   "upvotes": 70
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
@@ -8035,14 +8146,14 @@
    "github": "https://github.com/showlab/ShowNow",
    "hf_url": "https://huggingface.co/papers/2611.34693",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34693.png",
-   "upvotes": 22
+   "upvotes": 24
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
   "id": "18120ed8a3ce",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 53.1,
+  "score": 53.9,
   "source_id": "hf-papers",
   "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path.",
   "tags": [
@@ -8076,7 +8187,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.34051",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png",
-   "upvotes": 137
+   "upvotes": 140
   },
   "fetched": "2026-11-27T03:40:41Z",
   "focus": "tech",
@@ -25956,14 +26067,14 @@
    "github": "https://github.com/costa-nus/LCEBench",
    "hf_url": "https://huggingface.co/papers/2611.30494",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30494.png",
-   "upvotes": 7
+   "upvotes": 9
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "6533ae596c96",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 42.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
   "tags": [
@@ -26555,14 +26666,14 @@
    "github": "https://github.com/libredb/agent-blast-radius",
    "hf_url": "https://huggingface.co/papers/2611.30483",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30483.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "14978b04749d",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 41.5,
+  "score": 42.8,
   "source_id": "hf-papers",
   "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers.",
   "tags": [
@@ -36725,14 +36836,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.27112",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-11-27T16:50:27Z",
   "focus": "tech",
   "id": "315ac5932a2b",
   "kind": "paper",
   "published": "2026-11-20T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first.",
   "tags": [
