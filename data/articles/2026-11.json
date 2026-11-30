@@ -1,6 +1,123 @@
 [
  {
   "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.273,
+   "ai-ml": 0.365,
+   "genai-llm": 0.45,
+   "open-source": 0.295,
+   "research": 0.293
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "off",
+  "id": "bac68c4c09ff",
+  "kind": "news",
+  "published": "2026-11-29T23:58:09Z",
+  "score": 4.0,
+  "source_id": "simon-willison",
+  "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison . I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
+  "tags": [],
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "research": 0.379,
+   "robotics": 0.396,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Kate Park"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "60e7dd75a350",
+  "kind": "news",
+  "published": "2026-11-29T21:54:57Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+  "tags": [],
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "research": 0.306,
+   "security": 0.431,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "off",
+  "id": "bb44245f7f58",
+  "kind": "news",
+  "published": "2026-11-29T21:43:48Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+  "tags": [],
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.271,
+   "ai-ml": 0.871,
+   "enterprise": 0.398,
+   "genai-llm": 0.41,
+   "mlops": 0.304,
+   "open-source": 0.431,
+   "research": 0.373,
+   "security": 0.45,
+   "tools-launches": 0.354
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675"
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "4193f290e672",
+  "kind": "news",
+  "published": "2026-11-29T21:29:31Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+  "tags": [],
+  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+ },
+ {
+  "categories": [
    "research",
    "tools-launches"
   ],
@@ -1426,6 +1543,46 @@
  },
  {
   "categories": [
+   "agents",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "ai-ml": 0.385,
+   "enterprise": 0.255,
+   "genai-llm": 0.944,
+   "open-source": 0.282,
+   "research": 0.317,
+   "robotics": 0.272,
+   "security": 0.338
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Edward Eichhorn",
+    "Mona Schirmer",
+    "Colette Baek",
+    "Michael Muthukrishna"
+   ]
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "e600599026c9",
+  "kind": "paper",
+  "published": "2026-11-26T05:09:43Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning predicts that individuals rely on others more when asocial learning is costly and when others' information is more relevant to their own problem.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+  "url": "http://arxiv.org/abs/2611.35556v1"
+ },
+ {
+  "categories": [
    "mlops",
    "genai-llm",
    "nlp"
@@ -1458,6 +1615,79 @@
   ],
   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Akash Das",
+    "Ishan Roy"
+   ]
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "a0d219322535",
+  "kind": "paper",
+  "published": "2026-11-26T04:53:37Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Multi-agent systems increasingly rely on societies of language-model agents differing in capability, reasoning behavior, functional role, and social position. While diversity can offer complementary information, interaction can also cause agents to overweight socially influential signals and amplify collective error.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+  "url": "http://arxiv.org/abs/2611.35547v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.955,
+   "ai-ml": 0.756,
+   "computer-vision": 0.261,
+   "enterprise": 0.5,
+   "genai-llm": 0.32,
+   "mlops": 0.366,
+   "open-source": 0.314,
+   "research": 0.382,
+   "robotics": 0.727,
+   "security": 0.363
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "João Paulo de Andrade Dantas",
+    "Marcos R. O. A. Maximo",
+    "Takashi Yoneyama"
+   ]
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "8fcfd55def30",
+  "kind": "paper",
+  "published": "2026-11-26T03:53:21Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "This work presents a research framework that brings together detailed simulation and machine learning to improve decision support and autonomy for aerial vehicles, with beyond-visual-range (BVR) air combat as a specific case study in the air domain.",
+  "tags": [
+   "Enterprise",
+   "For developers",
+   "Research"
+  ],
+  "title": "Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents",
+  "url": "http://arxiv.org/abs/2611.35490v1"
  },
  {
   "categories": [
@@ -1521,6 +1751,84 @@
   "tags": [],
   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
   "url": "https://huggingface.co/blog/training-swarms"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.305,
+   "ai-ml": 0.418,
+   "genai-llm": 0.45,
+   "open-source": 0.281,
+   "research": 0.268,
+   "robotics": 0.762
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zerui Gong",
+    "Marina Barannikov",
+    "Zhonghua Wu",
+    "Shanshan Lu",
+    "Junjie Gao",
+    "Zhe Yang"
+   ],
+   "github": "https://github.com/PAWTeam-EAI/em-wam",
+   "hf_url": "https://huggingface.co/papers/2611.35690",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35690.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "6d230029b69c",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 35.5,
+  "source_id": "hf-papers",
+  "summary": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Endogenous and Exogenous Memory for World Action Models",
+  "url": "https://arxiv.org/abs/2611.35690"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "enterprise": 0.402,
+   "genai-llm": 0.464,
+   "research": 0.264
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Weiqi Li",
+    "Zihao Pu",
+    "Mengyun Zhang",
+    "Haiyu Mao"
+   ]
+  },
+  "fetched": "2026-11-30T02:46:15Z",
+  "focus": "tech",
+  "id": "4d11eed52d6c",
+  "kind": "paper",
+  "published": "2026-11-25T23:50:53Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Large language model-based multi-agent systems have demonstrated substantial potential for clinical diagnosis. However, existing approaches typically rely on predefined expert roles or group discussions. Such designs are prone to role misassignment, evidence bias, and premature diagnostic convergence.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+  "url": "http://arxiv.org/abs/2611.35332v1"
  },
  {
   "categories": [
@@ -15760,14 +16068,15 @@
     "Hongze Fu",
     "Joyce Chai",
     "Yinpei Dai"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-11-25T02:37:27Z",
   "focus": "tech",
   "id": "2d81e01bf9ca",
   "kind": "paper",
   "published": "2026-11-24T00:50:08Z",
-  "score": 10.0,
+  "score": 16.0,
   "source_id": "arxiv",
   "summary": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented.",
   "tags": [
