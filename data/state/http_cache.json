@@ -1,11 +1,11 @@
 {
  "https://arstechnica.com/ai/feed/": {
-  "etag": "\"b8f7eeca11dc6f755139be11010e91ab\"",
-  "last_modified": "Tue, 01 Dec 2026 00:37:37 GMT"
+  "etag": "\"a3677c17d8eb1183edfdaeac6f2de953\"",
+  "last_modified": "Tue, 01 Dec 2026 23:28:38 GMT"
  },
  "https://aws.amazon.com/blogs/machine-learning/feed/": {
   "etag": null,
-  "last_modified": "Mon, 30 Nov 2026 19:32:57 GMT"
+  "last_modified": "Tue, 01 Dec 2026 19:10:17 GMT"
  },
  "https://bair.berkeley.edu/blog/feed.xml": {
   "etag": "\"572e3-65fdb8cdc7a80-gzip\"",
@@ -16,27 +16,27 @@
   "last_modified": null
  },
  "https://blogs.nvidia.com/feed/": {
-  "etag": "\"b63e62e2e0f195eea83330c7d7293855-gzip\"",
-  "last_modified": "Tue, 01 Dec 2026 04:11:45 GMT"
+  "etag": "\"a5185b37c17f8713aadc7d51a17503c7-gzip\"",
+  "last_modified": "Wed, 02 Dec 2026 01:35:07 GMT"
  },
  "https://deepmind.google/blog/rss.xml": {
-  "etag": "\"FumqNQ\"",
+  "etag": "\"G053rQ\"",
   "last_modified": null
  },
  "https://developer.nvidia.com/blog/feed": {
-  "etag": "\"64f02a52546323ad3220766d6da2d9ae\"",
-  "last_modified": "Tue, 01 Dec 2026 00:48:50 GMT"
+  "etag": "\"bb78a042f21027acd3ef74e739cc8dd7\"",
+  "last_modified": "Tue, 01 Dec 2026 22:38:11 GMT"
  },
  "https://engineering.fb.com/feed/": {
-  "etag": "W/\"c6b3c4e8b8707d2549b0f19ccbf79ee2\"",
-  "last_modified": "Fri, 20 Nov 2026 20:54:01 GMT"
+  "etag": "W/\"111b89c0cd88826161de5c9d6a10d183\"",
+  "last_modified": "Tue, 01 Dec 2026 23:19:07 GMT"
  },
  "https://github.blog/ai-and-ml/feed/": {
-  "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
-  "last_modified": "Mon, 30 Nov 2026 23:06:03 GMT"
+  "etag": null,
+  "last_modified": null
  },
  "https://huggingface.co/blog/feed.xml": {
-  "etag": "W/\"429b0-1afPL2MKO4u7klDVL0qMSsAWyJ4\"",
+  "etag": "W/\"429de-4Duptz3uUS/wfke/uvBmZ2A1NWE\"",
   "last_modified": null
  },
  "https://importai.substack.com/feed": {
@@ -44,7 +44,7 @@
   "last_modified": null
  },
  "https://lastweekin.ai/feed": {
-  "etag": "W/\"433a8-rdwkqOmo0B1o4CQqqOWCnC50omw\"",
+  "etag": "W/\"4d4e5-LUVEcnWy6u2B4ArzXIz6r/b7spU\"",
   "last_modified": null
  },
  "https://machinelearning.apple.com/rss.xml": {
@@ -52,20 +52,20 @@
   "last_modified": "Mon, 30 Nov 2026 23:35:33 GMT"
  },
  "https://news.microsoft.com/source/topics/ai/feed/": {
-  "etag": "W/\"11e06d27e6e3d8dabd8d8f714af21012\"",
-  "last_modified": "Wed, 25 Nov 2026 17:56:22 GMT"
+  "etag": "W/\"e1fc94be6184d08e7c136154fcd51d28\"",
+  "last_modified": "Tue, 01 Dec 2026 20:58:27 GMT"
  },
  "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-  "etag": "\"1796102746\"",
-  "last_modified": "Tue, 01 Dec 2026 05:25:46 GMT"
+  "etag": "\"1796180010\"",
+  "last_modified": "Wed, 02 Dec 2026 02:53:30 GMT"
  },
  "https://openai.com/news/rss.xml": {
   "etag": null,
   "last_modified": null
  },
  "https://pytorch.org/feed/": {
-  "etag": "\"2f866cbe0d0d45f054be4085fba6066a\"",
-  "last_modified": "Mon, 30 Nov 2026 21:46:52 GMT"
+  "etag": "\"b51cf35101be7bf6efd5c1dc59819839\"",
+  "last_modified": "Tue, 01 Dec 2026 16:45:17 GMT"
  },
  "https://research.google/blog/rss/": {
   "etag": null,
@@ -73,34 +73,34 @@
  },
  "https://simonwillison.net/atom/everything/": {
   "etag": null,
-  "last_modified": "Mon, 30 Nov 2026 19:57:27 GMT"
+  "last_modified": "Tue, 01 Dec 2026 23:59:01 GMT"
  },
  "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss": {
-  "etag": "\"8ef5449e8d151fcb333c3b950a4c9cdd\"",
-  "last_modified": "Mon, 30 Nov 2026 13:48:24 GMT"
+  "etag": "\"1a18737eedb125e04699cde9051c0eeb\"",
+  "last_modified": "Wed, 02 Dec 2026 02:11:34 GMT"
  },
  "https://techcrunch.com/category/artificial-intelligence/feed/": {
-  "etag": "W/\"3fb79a5259601f92cbd175714cda962b\"",
-  "last_modified": "Tue, 01 Dec 2026 03:02:03 GMT"
+  "etag": "W/\"1755a636a6afde40dbd9f976801faa77\"",
+  "last_modified": "Wed, 02 Dec 2026 00:40:07 GMT"
  },
  "https://the-decoder.com/feed/": {
-  "etag": "\"ab2eba116ca509b3b91550c2193c04a0\"",
-  "last_modified": "Mon, 30 Nov 2026 20:01:33 GMT"
+  "etag": "\"a3fa82ed251f860434381ae0c321b667\"",
+  "last_modified": "Tue, 01 Dec 2026 21:22:57 GMT"
  },
  "https://www.marktechpost.com/feed/": {
-  "etag": "W/\"ea74459f3267cbc196af1962bffab732\"",
-  "last_modified": "Sun, 29 Nov 2026 05:22:41 GMT"
+  "etag": "W/\"82580ffbb73a0403e2d4854b0b6d2ad7\"",
+  "last_modified": "Tue, 01 Dec 2026 16:09:15 GMT"
  },
  "https://www.microsoft.com/en-us/research/feed/": {
-  "etag": "\"614da2479355a281cad67936413e45cb\"",
-  "last_modified": "Tue, 01 Dec 2026 05:31:52 GMT"
+  "etag": "\"72933d636b47533954395171ceee23e7\"",
+  "last_modified": "Wed, 02 Dec 2026 00:16:32 GMT"
  },
  "https://www.technologyreview.com/topic/artificial-intelligence/feed": {
-  "etag": "W/\"04b329900c6f89081e6e0466615f54d7\"",
-  "last_modified": "Mon, 30 Nov 2026 18:19:08 GMT"
+  "etag": "W/\"9811498173773fc89a77591816c7a4b9\"",
+  "last_modified": "Tue, 01 Dec 2026 22:35:59 GMT"
  },
  "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-  "etag": "W/\"8bc7f5615bb955048ddee16970d5f47e\"",
+  "etag": "W/\"0344d3a850a46085de9310653cf50599\"",
   "last_modified": null
  },
  "https://www.wired.com/feed/tag/ai/latest/rss": {
