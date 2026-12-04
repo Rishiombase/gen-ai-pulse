@@ -4840,14 +4840,14 @@
    "github": "https://github.com/Skywalker-yqz/CodingDINO",
    "hf_url": "https://huggingface.co/papers/2611.40817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40817.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "ad1012913e8c",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 44.8,
+  "score": 45.5,
   "source_id": "hf-papers",
   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit.",
   "tags": [
@@ -5344,14 +5344,14 @@
    "github": "https://github.com/yfbacc/EvoMA",
    "hf_url": "https://huggingface.co/papers/2612.00098",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00098.png",
-   "upvotes": 15
+   "upvotes": 16
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "79e7e68fa480",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 50.0,
+  "score": 50.5,
   "source_id": "hf-papers",
   "summary": "Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references, which can diverge from the actual content of generated clips and continuing user inputs. We introduce EvoMA, an Evolving Entity Memory Agent that treats memory management as an online decision-making process.",
   "tags": [
@@ -5359,6 +5359,43 @@
   ],
   "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
   "url": "https://arxiv.org/abs/2612.00098"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.865,
+   "genai-llm": 1.0,
+   "open-source": 0.276
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rituraj Sharma",
+    "Noah Provenzano",
+    "Tu Vu"
+   ],
+   "github": "https://github.com/Rituraj003/SkillVec",
+   "hf_url": "https://huggingface.co/papers/2612.02295",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02295.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-04T22:37:06Z",
+  "focus": "tech",
+  "id": "790eefc439c9",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
+  "tags": [
+   "Research"
+  ],
+  "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+  "url": "https://arxiv.org/abs/2612.02295"
  },
  {
   "categories": [
@@ -6237,7 +6274,7 @@
    "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
    "hf_url": "https://huggingface.co/papers/2611.41659",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41659.png",
-   "upvotes": 164
+   "upvotes": 243
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -12441,14 +12478,14 @@
    "github": "https://github.com/naver-ai/ReadPoint",
    "hf_url": "https://huggingface.co/papers/2611.38866",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38866.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "938ee3a976e9",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 44.0,
+  "score": 45.0,
   "source_id": "hf-papers",
   "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right.",
   "tags": [
@@ -17813,14 +17850,14 @@
    "github": "https://github.com/Brady-png/ParForce",
    "hf_url": "https://huggingface.co/papers/2611.37479",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37479.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "8f91e5822a14",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Generating physically coherent videos from a first frame, a scene description, and an action instruction requires coordinating subject motion with scene geometry and visibility over time. Existing methods commonly use image-plane motion, trajectories, geometry, or rendered outputs as control conditions.",
   "tags": [
@@ -18530,6 +18567,47 @@
   ],
   "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
   "url": "https://arxiv.org/abs/2611.36935"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.991,
+   "computer-vision": 0.437,
+   "genai-llm": 0.88,
+   "mlops": 0.273,
+   "open-source": 0.362,
+   "research": 0.45,
+   "security": 0.671
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Abdulkadir Gokce",
+    "Yingtian Tang",
+    "Martin Schrimpf"
+   ],
+   "github": "https://github.com/epflneuroailab/multimodal-brain-scaling",
+   "hf_url": "https://huggingface.co/papers/2611.36740",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36740.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-04T22:37:06Z",
+  "focus": "tech",
+  "id": "03760ca3a0ef",
+  "kind": "paper",
+  "published": "2026-11-27T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and modalities, making it difficult to determine robust scaling trends.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+  "url": "https://arxiv.org/abs/2611.36740"
  },
  {
   "categories": [
@@ -20983,14 +21061,14 @@
    "github": "https://github.com/ajhamdi/radcontour",
    "hf_url": "https://huggingface.co/papers/2611.36109",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36109.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-03T02:42:10Z",
   "focus": "tech",
   "id": "2fe9fe2dd3af",
   "kind": "paper",
   "published": "2026-11-26T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution.",
   "tags": [
@@ -29606,14 +29684,15 @@
     "Yutao Tang",
     "Jianwen Xie",
     "Alan Yuille"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-11-25T13:13:17Z",
   "focus": "tech",
   "id": "d8226df27508",
   "kind": "paper",
   "published": "2026-11-24T18:57:48Z",
-  "score": 10.0,
+  "score": 16.0,
   "source_id": "arxiv",
   "summary": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, where semantic shortcuts often suffice, making it difficult to faithfully evaluate spatial reasoning capabilities in the wild.",
   "tags": [
@@ -37963,14 +38042,14 @@
    "github": "https://github.com/FofGofx/sol3",
    "hf_url": "https://huggingface.co/papers/2611.32562",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32562.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "513010917e3e",
   "kind": "paper",
   "published": "2026-11-24T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Sol-Attn (Sparsifying online attention) combines sparse exact computation with low-cost representative approximation to accelerate training-free inference in diffusion video models. However, intra-block attention can focus on only a few tokens. While preserving these key interactions exactly, the block-level decision incurs the cost of evaluating many low-response members.",
   "tags": [
@@ -47227,14 +47306,14 @@
    "github": "https://github.com/LafouCC/WASP",
    "hf_url": "https://huggingface.co/papers/2611.30134",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30134.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "80de2402b951",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 46.2,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging.",
   "tags": [
@@ -51298,6 +51377,44 @@
   ],
   "title": "Eidetic Code World Model",
   "url": "https://arxiv.org/abs/2611.28878"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.931,
+   "research": 0.76
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tao Liu",
+    "Youwei Pang",
+    "Kailai Zhou",
+    "Jiaming Zuo",
+    "Hanqi Liu",
+    "Wei Ji"
+   ],
+   "github": "https://github.com/NTU-AI4X/OcuFlow",
+   "hf_url": "https://huggingface.co/papers/2610.10703",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.10703.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-04T22:37:06Z",
+  "focus": "tech",
+  "id": "242c44dbf054",
+  "kind": "paper",
+  "published": "2026-11-21T00:00:00Z",
+  "score": 27.0,
+  "source_id": "hf-papers",
+  "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+  "url": "https://arxiv.org/abs/2610.10703"
  },
  {
   "categories": [
