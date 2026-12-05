@@ -1,6 +1,119 @@
 [
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.906,
+   "genai-llm": 0.557,
+   "nlp": 0.276,
+   "open-source": 0.253,
+   "research": 1.062
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://bair.berkeley.edu/static/blog/fantasticml/overview.png"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "44c0526242f4",
+  "kind": "news",
+  "published": "2026-12-05T08:04:05Z",
+  "score": 24.0,
+  "source_id": "bair",
+  "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Fantastic ML Discoveries and Where to Find Them",
+  "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.268,
+   "ai-ml": 0.278,
+   "genai-llm": 0.45,
+   "nlp": 0.361,
+   "research": 0.37
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "c7f27c3cd858",
+  "kind": "news",
+  "published": "2026-12-05T06:14:18Z",
+  "score": 14.0,
+  "source_id": "simon-willison",
+  "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work.",
+  "tags": [],
+  "title": "Quoting Lawrence Lessig",
+  "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "genai-llm": 0.267,
+   "mlops": 0.272,
+   "research": 0.45,
+   "security": 0.362,
+   "tools-launches": 0.438
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Julie Bort"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "off",
+  "id": "1df613d9bd9b",
+  "kind": "news",
+  "published": "2026-12-05T01:29:08Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "tags": [],
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.825,
+   "open-source": 0.329,
+   "research": 0.276,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Julie Bort"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "c41741ad761b",
+  "kind": "news",
+  "published": "2026-12-05T00:14:47Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "tags": [],
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+ },
+ {
+  "categories": [
    "mlops",
    "robotics"
   ],
@@ -999,6 +1112,33 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.284,
+   "research": 1.2,
+   "tools-launches": 0.267
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "77b0cbf9c57c",
+  "kind": "news",
+  "published": "2026-12-04T09:00:00Z",
+  "score": 24.0,
+  "source_id": "bair",
+  "summary": "--> . The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13.",
+  "tags": [
+   "Research"
+  ],
+  "title": "BAIR at NeurIPS 2026",
+  "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+ },
+ {
+  "categories": [
    "open-source",
    "mlops"
   ],
@@ -1122,6 +1262,39 @@
   ],
   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "url": "https://huggingface.co/blog/qwen4"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.887,
+   "ai-ml": 0.307,
+   "enterprise": 0.333,
+   "genai-llm": 0.379,
+   "mlops": 0.388,
+   "open-source": 0.404,
+   "research": 0.45,
+   "security": 0.317,
+   "tools-launches": 0.374
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "6c7d117aaa8b",
+  "kind": "news",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 30.0,
+  "source_id": "openai",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
  },
  {
   "categories": [
@@ -3116,14 +3289,14 @@
     "Sisong Bei",
     "Xinyu Gong"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "f1b4392593a3",
   "kind": "paper",
   "published": "2026-12-03T18:18:46Z",
-  "score": 21.9,
+  "score": 23.5,
   "source_id": "arxiv",
   "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks.",
   "tags": [
@@ -4326,14 +4499,14 @@
     "Rui Yang",
     "Yuxuan Xi"
    ],
-   "upvotes": 28
+   "upvotes": 32
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "760215047e3e",
   "kind": "paper",
   "published": "2026-12-03T17:38:23Z",
-  "score": 39.1,
+  "score": 40.0,
   "source_id": "arxiv",
   "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.",
   "tags": [
@@ -5924,14 +6097,14 @@
     "Dustin Podell",
     "Robin Rombach"
    ],
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "dd8874154d11",
   "kind": "paper",
   "published": "2026-12-03T16:17:19Z",
-  "score": 22.0,
+  "score": 23.9,
   "source_id": "arxiv",
   "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only.",
   "tags": [
@@ -8848,7 +9021,7 @@
     "Lan Chen",
     "Jingyu Xin"
    ],
-   "upvotes": 38
+   "upvotes": 44
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -9001,14 +9174,14 @@
     "Tomer Borreda",
     "Or Litany"
    ],
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "13d29ea2b5d4",
   "kind": "paper",
   "published": "2026-12-03T11:23:07Z",
-  "score": 30.2,
+  "score": 30.8,
   "source_id": "arxiv",
   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor.",
   "tags": [
@@ -9959,6 +10132,36 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.313,
+   "ai-ml": 0.252,
+   "research": 1.2,
+   "robotics": 0.406,
+   "tools-launches": 0.549
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://bair.berkeley.edu/static/blog/fcs2/task-square.png"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "e24bba949e87",
+  "kind": "news",
+  "published": "2026-12-03T09:00:00Z",
+  "score": 29.0,
+  "source_id": "bair",
+  "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+ },
+ {
+  "categories": [
    "open-source"
   ],
   "category_scores": {
@@ -10475,14 +10678,14 @@
    "github": "https://github.com/TensorLean/TensorLean",
    "hf_url": "https://huggingface.co/papers/2612.05654",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05654.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "ddf319a54906",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels.",
   "tags": [
@@ -10518,14 +10721,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06310",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
-   "upvotes": 22
+   "upvotes": 28
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "dd3f2be66f36",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 51.1,
+  "score": 53.1,
   "source_id": "hf-papers",
   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch.",
   "tags": [
@@ -10602,14 +10805,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06302",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06302.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "ce6581fcb82a",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 38.0,
+  "score": 39.9,
   "source_id": "hf-papers",
   "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution.",
   "tags": [
@@ -10860,14 +11063,14 @@
    "github": "https://github.com/samynhn/LiteCa",
    "hf_url": "https://huggingface.co/papers/2612.06318",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06318.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "adc936f965c8",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead.",
   "tags": [
@@ -10904,7 +11107,7 @@
    "github": "https://github.com/naver-ai/seoul-world-model-2",
    "hf_url": "https://huggingface.co/papers/2612.05086",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
-   "upvotes": 84
+   "upvotes": 88
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -10992,14 +11195,14 @@
    "github": "https://github.com/joykirat18/Tmin",
    "hf_url": "https://huggingface.co/papers/2612.04874",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04874.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "9f0fe9b9d673",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 42.8,
+  "score": 44.0,
   "source_id": "hf-papers",
   "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments.",
   "tags": [
@@ -11076,14 +11279,14 @@
    "github": "https://github.com/Hleephilip/ProbFormer_public",
    "hf_url": "https://huggingface.co/papers/2612.05810",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05810.png",
-   "upvotes": 8
+   "upvotes": 10
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "8a95e39a69ca",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 45.0,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training.",
   "tags": [
@@ -11151,14 +11354,14 @@
    "github": "https://github.com/marco-garosi/CoBe",
    "hf_url": "https://huggingface.co/papers/2612.05233",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05233.png",
-   "upvotes": 14
+   "upvotes": 15
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "693a29768a27",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 49.4,
+  "score": 50.0,
   "source_id": "hf-papers",
   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes.",
   "tags": [
@@ -11231,14 +11434,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.05210",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05210.png",
-   "upvotes": 12
+   "upvotes": 17
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "4d35268af500",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 48.2,
+  "score": 51.0,
   "source_id": "hf-papers",
   "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it.",
   "tags": [
@@ -11340,7 +11543,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06322",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
-   "upvotes": 68
+   "upvotes": 72
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11407,14 +11610,14 @@
    "github": "https://github.com/apple-aiml-research/ml-dStreamer",
    "hf_url": "https://huggingface.co/papers/2612.04814",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04814.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "36a423228a23",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress per target-model invocation by verifying multiple proposals in parallel, but at throughput-oriented batch sizes its effectiveness depends on keeping proposal and state overhead low as concurrency and context grow.",
   "tags": [
@@ -11467,6 +11670,48 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.962,
+   "ai-ml": 0.295,
+   "genai-llm": 0.259,
+   "open-source": 0.296,
+   "research": 0.725,
+   "robotics": 0.362,
+   "security": 0.505
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Xiaohe Bo",
+    "Ruifeng Hu",
+    "Jianxun Lian",
+    "Haotian Li",
+    "Ji Zhu",
+    "Hao Liao"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.04936",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "2f75979c35f2",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+  "url": "https://arxiv.org/abs/2612.04936"
+ },
+ {
+  "categories": [
    "research",
    "computer-vision"
   ],
@@ -11493,14 +11738,14 @@
    "github": "https://github.com/meituan-longcat/WBench-Long",
    "hf_url": "https://huggingface.co/papers/2612.05396",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05396.png",
-   "upvotes": 30
+   "upvotes": 31
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "25839671915f",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 55.7,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour.",
   "tags": [
@@ -11611,14 +11856,14 @@
    "github": "https://github.com/google-research/dream-folding-bench",
    "hf_url": "https://huggingface.co/papers/2612.05675",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05675.png",
-   "upvotes": 22
+   "upvotes": 23
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "14970be6f2f9",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 53.1,
+  "score": 53.5,
   "source_id": "hf-papers",
   "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
   "tags": [
@@ -13293,6 +13538,31 @@
   ],
   "title": "How Selection Shapes Diversity in LLM Ecosystems",
   "url": "http://arxiv.org/abs/2612.03445v1"
+ },
+ {
+  "categories": [
+   "robotics"
+  ],
+  "category_scores": {
+   "agents": 0.325,
+   "research": 0.405,
+   "robotics": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://bair.berkeley.edu/static/blog/peel/pipeline.png"
+  },
+  "fetched": "2026-12-05T08:04:05Z",
+  "focus": "tech",
+  "id": "eab9090ccc5c",
+  "kind": "news",
+  "published": "2026-12-02T09:00:00Z",
+  "score": 14.0,
+  "source_id": "bair",
+  "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult?.",
+  "tags": [],
+  "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+  "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/"
  },
  {
   "categories": [
@@ -16493,7 +16763,7 @@
    "github": "https://github.com/NVlabs/USDCraft",
    "hf_url": "https://huggingface.co/papers/2612.03411",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03411.png",
-   "upvotes": 37
+   "upvotes": 40
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -16613,14 +16883,14 @@
    "github": "https://github.com/LiXin97/PhysVideo",
    "hf_url": "https://huggingface.co/papers/2612.03471",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03471.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "e1542b69fb7f",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 42.8,
+  "score": 44.0,
   "source_id": "hf-papers",
   "summary": "Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the delivered video against its simulation, and the generator can drift from it.",
   "tags": [
@@ -16722,14 +16992,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04174",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04174.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "d199eb93e105",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 41.5,
+  "score": 42.8,
   "source_id": "hf-papers",
   "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with estimated flow and stores additional multi-scale tubelets only where this warping fails.",
   "tags": [
@@ -16804,14 +17074,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.03276",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03276.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "b938ef80040d",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together.",
   "tags": [
@@ -16923,14 +17193,14 @@
    "github": "https://github.com/SapienzaNLP/APE",
    "hf_url": "https://huggingface.co/papers/2612.04123",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04123.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "ab845cbc1056",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process.",
   "tags": [
@@ -17118,7 +17388,7 @@
    "github": "https://github.com/yanghyeonseo/GPL",
    "hf_url": "https://huggingface.co/papers/2612.04357",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04357.png",
-   "upvotes": 32
+   "upvotes": 34
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -17158,14 +17428,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04657",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04657.png",
-   "upvotes": 11
+   "upvotes": 13
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "9aded2786601",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 45.5,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "From pre-training on human-written tokens to reinforcement learning on verifiable rewards (RLVR), obtaining cheaply verifiable data is the fuel for current large language models. RLVR often works in mathematics and similar domains because the labels are verifiable by construction and establish a strong self-supervision loop that bootstraps model capabilities.",
   "tags": [
@@ -17443,14 +17713,14 @@
    "github": "https://github.com/PaddlePaddle/PaddleOCR",
    "hf_url": "https://huggingface.co/papers/2612.04209",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04209.png",
-   "upvotes": 15
+   "upvotes": 16
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "6400de850f76",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 51.0,
+  "score": 51.5,
   "source_id": "hf-papers",
   "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees.",
   "tags": [
@@ -17640,14 +17910,14 @@
    "github": "https://github.com/Leesangoh/rethinking-active-perception-code",
    "hf_url": "https://huggingface.co/papers/2612.03306",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03306.png",
-   "upvotes": 26
+   "upvotes": 27
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "5076d6c8c454",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 52.5,
+  "score": 52.8,
   "source_id": "hf-papers",
   "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen.",
   "tags": [
@@ -19037,14 +19307,14 @@
     "Shashank Gupta",
     "Dongfu Jiang"
    ],
-   "upvotes": 21
+   "upvotes": 25
   },
   "fetched": "2026-12-03T02:42:10Z",
   "focus": "tech",
   "id": "ba5eb089af4c",
   "kind": "paper",
   "published": "2026-12-01T21:56:20Z",
-  "score": 36.8,
+  "score": 38.2,
   "source_id": "arxiv",
   "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
   "tags": [
@@ -24082,7 +24352,7 @@
    "github": "https://github.com/r1234chen/PuzzleMixEscape",
    "hf_url": "https://huggingface.co/papers/2612.00725",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00725.png",
-   "upvotes": 231
+   "upvotes": 233
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -24121,7 +24391,7 @@
    "github": "https://github.com/OpenDCAI/GameFactory-3A",
    "hf_url": "https://huggingface.co/papers/2612.01413",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01413.png",
-   "upvotes": 57
+   "upvotes": 58
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",

@@ -4557,14 +4557,14 @@
    "github": "https://github.com/Skywalker-yqz/ZoomLynx",
    "hf_url": "https://huggingface.co/papers/2611.40816",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40816.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "c7cc7fd844d6",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 43.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop.",
   "tags": [
@@ -4840,14 +4840,14 @@
    "github": "https://github.com/Skywalker-yqz/CodingDINO",
    "hf_url": "https://huggingface.co/papers/2611.40817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40817.png",
-   "upvotes": 11
+   "upvotes": 13
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "ad1012913e8c",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 45.5,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit.",
   "tags": [
@@ -5424,14 +5424,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.00140",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00140.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "78b6846f6c74",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 44.8,
+  "score": 45.5,
   "source_id": "hf-papers",
   "summary": "Spatial world modeling requires collecting evidence across viewpoints and maintaining it in a persistent state for predictions at unobserved views. However, organizing and accessing such accumulated information over time remains a central challenge. In this study, we introduce the World Turing Machine (WTM), which addresses this through learned read-write computation over an Address-Content memory.",
   "tags": [
@@ -6274,7 +6274,7 @@
    "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
    "hf_url": "https://huggingface.co/papers/2611.41659",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41659.png",
-   "upvotes": 243
+   "upvotes": 267
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -6835,14 +6835,14 @@
    "github": "https://github.com/Shadow-Weave/PMM",
    "hf_url": "https://huggingface.co/papers/2611.41408",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41408.png",
-   "upvotes": 10
+   "upvotes": 12
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "121d9b1e955a",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 44.8,
+  "score": 46.2,
   "source_id": "hf-papers",
   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time.",
   "tags": [
@@ -12478,14 +12478,14 @@
    "github": "https://github.com/naver-ai/ReadPoint",
    "hf_url": "https://huggingface.co/papers/2611.38866",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38866.png",
-   "upvotes": 8
+   "upvotes": 11
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "938ee3a976e9",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 45.0,
+  "score": 47.5,
   "source_id": "hf-papers",
   "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right.",
   "tags": [
@@ -20984,14 +20984,14 @@
    "github": "https://github.com/Jing-2237/Game408",
    "hf_url": "https://huggingface.co/papers/2611.35460",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35460.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "374a35f388d1",
   "kind": "paper",
   "published": "2026-11-26T00:00:00Z",
-  "score": 44.8,
+  "score": 45.5,
   "source_id": "hf-papers",
   "summary": "Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution.",
   "tags": [
