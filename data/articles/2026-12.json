@@ -1,6 +1,442 @@
 [
  {
   "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.259,
+   "mlops": 0.31,
+   "research": 0.45,
+   "security": 0.295,
+   "tools-launches": 0.274
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "off",
+  "id": "7a8762607f96",
+  "kind": "news",
+  "published": "2026-12-05T16:45:11Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "tags": [],
+  "title": "Jensen Huang does not recall",
+  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.493,
+   "enterprise": 0.33,
+   "genai-llm": 0.837,
+   "open-source": 0.348,
+   "research": 0.415,
+   "robotics": 0.29,
+   "security": 0.416,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "0c9256870519",
+  "kind": "news",
+  "published": "2026-12-05T16:07:52Z",
+  "score": 23.0,
+  "source_id": "decoder",
+  "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+  "tags": [
+   "For developers"
+  ],
+  "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+  "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+ },
+ {
+  "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.258,
+   "ai-ml": 0.381,
+   "enterprise": 0.936,
+   "open-source": 0.338,
+   "research": 0.287,
+   "security": 0.45,
+   "tools-launches": 0.381
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "da5cdb30a097",
+  "kind": "news",
+  "published": "2026-12-05T15:36:48Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says.",
+  "tags": [],
+  "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+  "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+ },
+ {
+  "categories": [
+   "research",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.848,
+   "genai-llm": 0.303,
+   "mlops": 0.432,
+   "open-source": 0.365,
+   "research": 0.804,
+   "security": 0.251,
+   "tools-launches": 0.743
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-7-scaled.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "8118a457ff81",
+  "kind": "news",
+  "published": "2026-12-05T15:18:20Z",
+  "score": 21.0,
+  "source_id": "marktechpost",
+  "summary": "Sakana AI has released HilbNets , a NeurIPS 2026 Spotlight paper . It is joint research work with the University of Pennsylvania, Northeastern, Harvard and Brown. HilbNets is a geometric deep learning framework in which every point in space can carry an entire function.",
+  "tags": [
+   "Available now",
+   "For developers",
+   "Research"
+  ],
+  "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+  "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+ },
+ {
+  "categories": [
+   "robotics"
+  ],
+  "category_scores": {
+   "agents": 0.312,
+   "ai-ml": 0.257,
+   "enterprise": 0.45,
+   "genai-llm": 0.268,
+   "mlops": 0.267,
+   "open-source": 0.33,
+   "research": 0.307,
+   "robotics": 0.947,
+   "security": 0.361,
+   "tools-launches": 0.37
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Nilay Patel"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "eb0fa7118555",
+  "kind": "news",
+  "published": "2026-12-05T15:00:00Z",
+  "score": 10.0,
+  "source_id": "verge",
+  "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [. ]",
+  "tags": [],
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "nlp"
+  ],
+  "category_scores": {
+   "ai-ml": 0.487,
+   "genai-llm": 0.45,
+   "nlp": 0.675,
+   "open-source": 0.361,
+   "research": 0.326,
+   "tools-launches": 0.707
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "4c2446b1dea1",
+  "kind": "news",
+  "published": "2026-12-05T14:01:59Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices.",
+  "tags": [],
+  "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+  "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "research",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.329,
+   "ai-ml": 0.895,
+   "enterprise": 0.267,
+   "mlops": 0.275,
+   "open-source": 0.45,
+   "research": 0.372,
+   "security": 0.312
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "695a4739b28f",
+  "kind": "news",
+  "published": "2026-12-05T13:32:45Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+  "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.693,
+   "computer-vision": 0.275,
+   "genai-llm": 0.397,
+   "mlops": 0.753,
+   "open-source": 0.409,
+   "research": 0.638,
+   "tools-launches": 0.817
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "34ee8feea1cf",
+  "kind": "news",
+  "published": "2026-12-05T13:10:04Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+  "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.873,
+   "genai-llm": 0.36,
+   "research": 0.345,
+   "security": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lily Hay Newman"
+   ],
+   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "off",
+  "id": "46dcd412a3bf",
+  "kind": "news",
+  "published": "2026-12-05T13:00:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+  "tags": [],
+  "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+  "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+ },
+ {
+  "categories": [
+   "research",
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.305,
+   "mlops": 0.251,
+   "open-source": 0.34,
+   "research": 1.0,
+   "security": 0.701
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "ac261975db69",
+  "kind": "news",
+  "published": "2026-12-05T10:50:03Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim.",
+  "tags": [
+   "Research"
+  ],
+  "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+  "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+ },
+ {
+  "categories": [
+   "security",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.661,
+   "genai-llm": 0.788,
+   "mlops": 0.279,
+   "open-source": 0.45,
+   "research": 0.36,
+   "security": 0.922,
+   "tools-launches": 0.274
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "cbb1a4f08115",
+  "kind": "news",
+  "published": "2026-12-05T10:29:04Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time.",
+  "tags": [],
+  "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+  "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.326,
+   "enterprise": 0.264,
+   "open-source": 0.316,
+   "research": 0.416,
+   "robotics": 0.347,
+   "security": 1.0,
+   "tools-launches": 0.307
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "off",
+  "id": "4afda85687d2",
+  "kind": "news",
+  "published": "2026-12-05T10:12:38Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed.",
+  "tags": [],
+  "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+  "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+ },
+ {
+  "categories": [
+   "security",
+   "enterprise"
+  ],
+  "category_scores": {
+   "ai-ml": 0.259,
+   "enterprise": 0.615,
+   "open-source": 0.405,
+   "research": 0.45,
+   "security": 0.95
+  },
+  "coverage": [
+   {
+    "published": "2026-12-04T11:27:36Z",
+    "source_id": "decoder",
+    "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+    "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+   }
+  ],
+  "extra": {
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "819f28e69b8a",
+  "kind": "news",
+  "published": "2026-12-05T09:00:00Z",
+  "score": 42.0,
+  "source_id": "openai",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "tags": [],
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -111,6 +547,66 @@
   "tags": [],
   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.366,
+   "ai-ml": 0.344,
+   "enterprise": 0.35,
+   "open-source": 0.394,
+   "research": 0.425,
+   "robotics": 0.393,
+   "security": 1.0,
+   "tools-launches": 0.313
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "cf520d8e4c13",
+  "kind": "news",
+  "published": "2026-12-05T00:00:00Z",
+  "score": 30.0,
+  "source_id": "anthropic",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "tags": [],
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.312,
+   "computer-vision": 0.725,
+   "genai-llm": 0.427,
+   "nlp": 0.413,
+   "research": 0.976
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png"
+  },
+  "fetched": "2026-12-05T18:12:10Z",
+  "focus": "tech",
+  "id": "ab6efc768724",
+  "kind": "news",
+  "published": "2026-12-05T00:00:00Z",
+  "score": 30.0,
+  "source_id": "apple-ml",
+  "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+  "url": "https://machinelearning.apple.com/research/core-contextual-representations"
  },
  {
   "categories": [
@@ -945,38 +1441,6 @@
   "tags": [],
   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
   "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
- },
- {
-  "categories": [
-   "research"
-  ],
-  "category_scores": {
-   "ai-ml": 0.858,
-   "open-source": 0.3,
-   "research": 0.45,
-   "security": 0.398,
-   "tools-launches": 0.267
-  },
-  "coverage": [],
-  "extra": {
-   "authors": [
-    "Maximilian Schreiner"
-   ],
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Anthropic-Kryptographie.png"
-  },
-  "fetched": "2026-12-04T15:05:57Z",
-  "focus": "tech",
-  "id": "9ec6c79df9c5",
-  "kind": "news",
-  "published": "2026-12-04T11:27:36Z",
-  "score": 14.0,
-  "source_id": "decoder",
-  "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected.",
-  "tags": [
-   "Research"
-  ],
-  "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-  "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
  },
  {
   "categories": [
@@ -2418,14 +2882,14 @@
     "Wuyang Chen",
     "Atlas Wang"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "e74d80d93c41",
   "kind": "paper",
   "published": "2026-12-03T18:53:52Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames.",
   "tags": [
@@ -3289,14 +3753,14 @@
     "Sisong Bei",
     "Xinyu Gong"
    ],
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "f1b4392593a3",
   "kind": "paper",
   "published": "2026-12-03T18:18:46Z",
-  "score": 23.5,
+  "score": 24.8,
   "source_id": "arxiv",
   "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks.",
   "tags": [
@@ -4087,14 +4551,14 @@
     "Alex L. Zhang",
     "Seth Karten"
    ],
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "df7eca416108",
   "kind": "paper",
   "published": "2026-12-03T17:48:01Z",
-  "score": 22.0,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game.",
   "tags": [
@@ -4499,7 +4963,7 @@
     "Rui Yang",
     "Yuxuan Xi"
    ],
-   "upvotes": 32
+   "upvotes": 37
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -4872,14 +5336,14 @@
     "Yuxiang Zhou",
     "Ziyan He"
    ],
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "a36588f675a6",
   "kind": "paper",
   "published": "2026-12-03T17:15:28Z",
-  "score": 23.5,
+  "score": 24.8,
   "source_id": "arxiv",
   "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control.",
   "tags": [
@@ -6097,14 +6561,14 @@
     "Dustin Podell",
     "Robin Rombach"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "dd8874154d11",
   "kind": "paper",
   "published": "2026-12-03T16:17:19Z",
-  "score": 23.9,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only.",
   "tags": [
@@ -6280,14 +6744,14 @@
     "Chiyu Wang",
     "Yunpeng Zhang"
    ],
-   "upvotes": 21
+   "upvotes": 23
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "29f5aae2cd21",
   "kind": "paper",
   "published": "2026-12-03T16:04:50Z",
-  "score": 34.8,
+  "score": 35.5,
   "source_id": "arxiv",
   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows.",
   "tags": [
@@ -9021,7 +9485,7 @@
     "Lan Chen",
     "Jingyu Xin"
    ],
-   "upvotes": 44
+   "upvotes": 48
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -9174,14 +9638,14 @@
     "Tomer Borreda",
     "Or Litany"
    ],
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "13d29ea2b5d4",
   "kind": "paper",
   "published": "2026-12-03T11:23:07Z",
-  "score": 30.8,
+  "score": 31.4,
   "source_id": "arxiv",
   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor.",
   "tags": [
@@ -9573,14 +10037,14 @@
     "Xue Jiang",
     "Zhihang Zhong"
    ],
-   "upvotes": 22
+   "upvotes": 25
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "44c5d28910b3",
   "kind": "paper",
   "published": "2026-12-03T10:36:38Z",
-  "score": 35.1,
+  "score": 36.2,
   "source_id": "arxiv",
   "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable.",
   "tags": [
@@ -10596,14 +11060,14 @@
    "github": "https://github.com/SIMONLQY/PreVision",
    "hf_url": "https://huggingface.co/papers/2612.04946",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04946.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "fb5f78ff0e31",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 39.9,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes.",
   "tags": [
@@ -10639,7 +11103,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.05163",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05163.png",
-   "upvotes": 38
+   "upvotes": 39
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -10721,14 +11185,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06310",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
-   "upvotes": 28
+   "upvotes": 32
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "dd3f2be66f36",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 53.1,
+  "score": 54.0,
   "source_id": "hf-papers",
   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch.",
   "tags": [
@@ -10763,14 +11227,14 @@
    "github": "https://github.com/PLAN-Lab/WDDQ",
    "hf_url": "https://huggingface.co/papers/2612.06312",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06312.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "dcc1e057db73",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 39.9,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility.",
   "tags": [
@@ -10931,14 +11395,14 @@
    "github": "https://github.com/ModalityDance/I2S",
    "hf_url": "https://huggingface.co/papers/2612.05100",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05100.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "c3150e826cf0",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient. We study whether past interventions can instead enable collaboration to evolve.",
   "tags": [
@@ -10975,14 +11439,14 @@
    "github": "https://github.com/viiika/DDMD-V",
    "hf_url": "https://huggingface.co/papers/2612.06298",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06298.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "bcec5beb97ae",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation.",
   "tags": [
@@ -11063,14 +11527,14 @@
    "github": "https://github.com/samynhn/LiteCa",
    "hf_url": "https://huggingface.co/papers/2612.06318",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06318.png",
-   "upvotes": 10
+   "upvotes": 12
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "adc936f965c8",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 44.8,
+  "score": 46.2,
   "source_id": "hf-papers",
   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead.",
   "tags": [
@@ -11107,7 +11571,7 @@
    "github": "https://github.com/naver-ai/seoul-world-model-2",
    "hf_url": "https://huggingface.co/papers/2612.05086",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
-   "upvotes": 88
+   "upvotes": 95
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11195,14 +11659,14 @@
    "github": "https://github.com/joykirat18/Tmin",
    "hf_url": "https://huggingface.co/papers/2612.04874",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04874.png",
-   "upvotes": 7
+   "upvotes": 9
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "9f0fe9b9d673",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 44.0,
+  "score": 45.9,
   "source_id": "hf-papers",
   "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments.",
   "tags": [
@@ -11279,14 +11743,14 @@
    "github": "https://github.com/Hleephilip/ProbFormer_public",
    "hf_url": "https://huggingface.co/papers/2612.05810",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05810.png",
-   "upvotes": 10
+   "upvotes": 12
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "8a95e39a69ca",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 46.8,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training.",
   "tags": [
@@ -11314,14 +11778,14 @@
    "github": "https://github.com/securagenai/pqc-tls-benchmark-dataset",
    "hf_url": "https://huggingface.co/papers/2612.05462",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05462.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "8615f7e02c73",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is known.",
   "tags": [
@@ -11354,14 +11818,14 @@
    "github": "https://github.com/marco-garosi/CoBe",
    "hf_url": "https://huggingface.co/papers/2612.05233",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05233.png",
-   "upvotes": 15
+   "upvotes": 17
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "693a29768a27",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 50.0,
+  "score": 51.0,
   "source_id": "hf-papers",
   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes.",
   "tags": [
@@ -11394,14 +11858,14 @@
    "github": "https://github.com/michelepapucci/simple-score",
    "hf_url": "https://huggingface.co/papers/2612.06254",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06254.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "541bda1eaef1",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 39.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality.",
   "tags": [
@@ -11434,14 +11898,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.05210",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05210.png",
-   "upvotes": 17
+   "upvotes": 19
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "4d35268af500",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 51.0,
+  "score": 51.9,
   "source_id": "hf-papers",
   "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it.",
   "tags": [
@@ -11543,7 +12007,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06322",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
-   "upvotes": 72
+   "upvotes": 77
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11610,14 +12074,14 @@
    "github": "https://github.com/apple-aiml-research/ml-dStreamer",
    "hf_url": "https://huggingface.co/papers/2612.04814",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04814.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "36a423228a23",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress per target-model invocation by verifying multiple proposals in parallel, but at throughput-oriented batch sizes its effectiveness depends on keeping proposal and state overhead low as concurrency and context grow.",
   "tags": [
@@ -11694,14 +12158,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04936",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-05T08:04:05Z",
   "focus": "tech",
   "id": "2f75979c35f2",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 26.0,
+  "score": 32.0,
   "source_id": "hf-papers",
   "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
   "tags": [
@@ -11738,7 +12202,7 @@
    "github": "https://github.com/meituan-longcat/WBench-Long",
    "hf_url": "https://huggingface.co/papers/2612.05396",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05396.png",
-   "upvotes": 31
+   "upvotes": 32
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -11778,14 +12242,14 @@
    "github": "https://github.com/insait-institute/halotok",
    "hf_url": "https://huggingface.co/papers/2612.06293",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06293.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "15e8fada9395",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out.",
   "tags": [
@@ -11813,14 +12277,14 @@
    "github": "https://github.com/Manifestro/caesura",
    "hf_url": "https://huggingface.co/papers/2612.05410",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05410.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "152e83e688c1",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Most text-to-speech systems are trained on read speech and sound like it: even, clean and a little too perfect. People talking to each other pause, hesitate, speed up and change pitch, and these habits are learned most easily from conversation, which rarely comes with transcripts. We present Caesura, an English text-to-speech model built in two stages.",
   "tags": [
@@ -11856,14 +12320,14 @@
    "github": "https://github.com/google-research/dream-folding-bench",
    "hf_url": "https://huggingface.co/papers/2612.05675",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05675.png",
-   "upvotes": 23
+   "upvotes": 24
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "14970be6f2f9",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 53.5,
+  "score": 53.9,
   "source_id": "hf-papers",
   "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
   "tags": [
@@ -11892,14 +12356,14 @@
    "github": "https://github.com/BinCVER/nostos",
    "hf_url": "https://huggingface.co/papers/2612.04759",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04759.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "13f1c3a2970d",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return.",
   "tags": [
@@ -11972,14 +12436,14 @@
    "github": "https://github.com/Hoyant-Su/Spancast",
    "hf_url": "https://huggingface.co/papers/2612.05048",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05048.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "021b57810a6a",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Modern AI increasingly relies on language model agents that solve tasks by iteratively generating and editing code. Repeatedly producing long code blocks makes token-by-token decoding a major latency bottleneck. Speculative decoding accelerates generation while preserving model outputs by combining a fast draft model with parallel target verification.",
   "tags": [
@@ -14685,14 +15149,14 @@
     "Makarand Tapaswi",
     "Deepti Ghadiyaram"
    ],
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-03T02:42:10Z",
   "focus": "tech",
   "id": "61e4c1d18374",
   "kind": "paper",
   "published": "2026-12-02T02:50:27Z",
-  "score": 8.0,
+  "score": 14.0,
   "source_id": "arxiv",
   "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them apart. Motivated by the Platonic Representation Hypothesis, we ask: is the temporal information captured by the vision encoder preserved throughout all layers of the language decoder?",
   "tags": [
@@ -16763,7 +17227,7 @@
    "github": "https://github.com/NVlabs/USDCraft",
    "hf_url": "https://huggingface.co/papers/2612.03411",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03411.png",
-   "upvotes": 40
+   "upvotes": 45
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -16798,14 +17262,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04520",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04520.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "e8d54cf5bed4",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights.",
   "tags": [
@@ -16883,14 +17347,14 @@
    "github": "https://github.com/LiXin97/PhysVideo",
    "hf_url": "https://huggingface.co/papers/2612.03471",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03471.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "e1542b69fb7f",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 44.0,
+  "score": 45.0,
   "source_id": "hf-papers",
   "summary": "Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the delivered video against its simulation, and the generator can drift from it.",
   "tags": [
@@ -16952,14 +17416,14 @@
    "github": "https://github.com/Deng-GuiFeng/SleepVLM",
    "hf_url": "https://huggingface.co/papers/2603.26738",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2603.26738.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "d400aa97a0b6",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 26.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption.",
   "tags": [
@@ -17074,14 +17538,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.03276",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03276.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "b938ef80040d",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together.",
   "tags": [
@@ -17232,14 +17696,14 @@
    "github": "https://github.com/xuefeng-xu/sprint",
    "hf_url": "https://huggingface.co/papers/2612.04567",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04567.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "a88f21670540",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the query itself but also the data-dependent search path, while keeping retrieval accurate and affordable at scale.",
   "tags": [
@@ -17270,14 +17734,14 @@
    "github": "https://github.com/shamangary/lpegs",
    "hf_url": "https://huggingface.co/papers/2612.03699",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03699.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "a85b0c62f072",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state. A straightforward strategy is to compute consistency from learned depth or dense correspondence maps.",
   "tags": [
@@ -17388,7 +17852,7 @@
    "github": "https://github.com/yanghyeonseo/GPL",
    "hf_url": "https://huggingface.co/papers/2612.04357",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04357.png",
-   "upvotes": 34
+   "upvotes": 39
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -17508,14 +17972,14 @@
    "github": "https://github.com/CIntellifusion/Native-AR-Video",
    "hf_url": "https://huggingface.co/papers/2612.04334",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04334.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "71e4641289fb",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 47.5,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding suboptimal performance.",
   "tags": [
@@ -17546,14 +18010,14 @@
    "github": "https://github.com/aim-uofa/TTT-Drive",
    "hf_url": "https://huggingface.co/papers/2612.04347",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04347.png",
-   "upvotes": 17
+   "upvotes": 18
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "703b816c1ab2",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 49.0,
+  "score": 49.5,
   "source_id": "hf-papers",
   "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips.",
   "tags": [
@@ -17800,7 +18264,7 @@
   "published": "2026-12-02T00:00:00Z",
   "score": 42.0,
   "source_id": "anthropic",
-  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "summary": "",
   "tags": [],
   "title": "Joint statement on transition to post-quantum cryptography",
   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
@@ -17910,14 +18374,14 @@
    "github": "https://github.com/Leesangoh/rethinking-active-perception-code",
    "hf_url": "https://huggingface.co/papers/2612.03306",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03306.png",
-   "upvotes": 27
+   "upvotes": 29
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "5076d6c8c454",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 52.8,
+  "score": 53.4,
   "source_id": "hf-papers",
   "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen.",
   "tags": [
@@ -18214,14 +18678,14 @@
    "github": "https://github.com/Ziruiwang409/Complete3D",
    "hf_url": "https://huggingface.co/papers/2612.03578",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03578.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "1ca24f141d6f",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Robot simulation and embodied AI require complete, faithful 3D environments, yet occlusions and limited viewpoint coverage leave real-world captures incomplete. Reconstruction methods recover observed surfaces but offer limited completion, while completion methods risk altering observed geometry.",
   "tags": [
@@ -19307,14 +19771,14 @@
     "Shashank Gupta",
     "Dongfu Jiang"
    ],
-   "upvotes": 25
+   "upvotes": 26
   },
   "fetched": "2026-12-03T02:42:10Z",
   "focus": "tech",
   "id": "ba5eb089af4c",
   "kind": "paper",
   "published": "2026-12-01T21:56:20Z",
-  "score": 38.2,
+  "score": 38.5,
   "source_id": "arxiv",
   "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
   "tags": [
@@ -22651,14 +23115,14 @@
    "github": "https://github.com/InSync-robotics/InSync",
    "hf_url": "https://huggingface.co/papers/2612.04415",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04415.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "f1b3156b5c2b",
   "kind": "paper",
   "published": "2026-12-01T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state.",
   "tags": [
@@ -24352,7 +24816,7 @@
    "github": "https://github.com/r1234chen/PuzzleMixEscape",
    "hf_url": "https://huggingface.co/papers/2612.00725",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00725.png",
-   "upvotes": 233
+   "upvotes": 234
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -24652,14 +25116,14 @@
    "github": "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
    "hf_url": "https://huggingface.co/papers/2612.01893",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01893.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "1040cf5be71f",
   "kind": "paper",
   "published": "2026-12-01T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and motion limits.",
   "tags": [
@@ -24693,14 +25157,14 @@
    "github": "https://github.com/nicolasugrinovic/ARC3D",
    "hf_url": "https://huggingface.co/papers/2612.02599",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02599.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "0edf264b7eaf",
   "kind": "paper",
   "published": "2026-12-01T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances.",
   "tags": [

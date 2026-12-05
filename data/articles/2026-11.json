@@ -3679,14 +3679,14 @@
     "Hefei Xu",
     "Yingjun Du"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-01T05:55:16Z",
   "focus": "tech",
   "id": "223ee58e265b",
   "kind": "paper",
   "published": "2026-11-30T02:49:31Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer primarily through language priors. Answer-consensus rewards do not distinguish between them.",
   "tags": [
@@ -6038,14 +6038,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.33257",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33257.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "49088bcf7e30",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model.",
   "tags": [
@@ -6118,14 +6118,14 @@
    "github": "https://github.com/RunyuChen/Dynamics-Claw",
    "hf_url": "https://huggingface.co/papers/2611.41695",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41695.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "4549b0a56f25",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 39.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at the moment a question is asked.",
   "tags": [
@@ -6274,7 +6274,7 @@
    "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
    "hf_url": "https://huggingface.co/papers/2611.41659",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41659.png",
-   "upvotes": 267
+   "upvotes": 271
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -6835,14 +6835,14 @@
    "github": "https://github.com/Shadow-Weave/PMM",
    "hf_url": "https://huggingface.co/papers/2611.41408",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41408.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "121d9b1e955a",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 46.2,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time.",
   "tags": [
@@ -19902,7 +19902,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.36706",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36706.png",
-   "upvotes": 36
+   "upvotes": 37
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -24077,14 +24077,14 @@
     "Chengzhi Liu",
     "Youbao Tang"
    ],
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
   "id": "c2c6eb4b47f0",
   "kind": "paper",
   "published": "2026-11-25T17:39:10Z",
-  "score": 28.0,
+  "score": 29.0,
   "source_id": "arxiv",
   "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation.",
   "tags": [
@@ -29685,14 +29685,14 @@
     "Jianwen Xie",
     "Alan Yuille"
    ],
-   "upvotes": 1
+   "upvotes": 3
   },
   "fetched": "2026-11-25T13:13:17Z",
   "focus": "tech",
   "id": "d8226df27508",
   "kind": "paper",
   "published": "2026-11-24T18:57:48Z",
-  "score": 16.0,
+  "score": 22.0,
   "source_id": "arxiv",
   "summary": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, where semantic shortcuts often suffice, making it difficult to faithfully evaluate spatial reasoning capabilities in the wild.",
   "tags": [
@@ -38042,14 +38042,14 @@
    "github": "https://github.com/FofGofx/sol3",
    "hf_url": "https://huggingface.co/papers/2611.32562",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32562.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "513010917e3e",
   "kind": "paper",
   "published": "2026-11-24T00:00:00Z",
-  "score": 39.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "Sol-Attn (Sparsifying online attention) combines sparse exact computation with low-cost representative approximation to accelerate training-free inference in diffusion video models. However, intra-block attention can focus on only a few tokens. While preserving these key interactions exactly, the block-level decision incurs the cost of evaluating many low-response members.",
   "tags": [
@@ -65662,14 +65662,14 @@
    "authors": [
     "LoongForge Team"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-11-20T02:24:02Z",
   "focus": "tech",
   "id": "8c303609f14c",
   "kind": "paper",
   "published": "2026-11-19T03:45:44Z",
-  "score": 19.5,
+  "score": 22.0,
   "source_id": "arxiv",
   "summary": "Training Vision-Language-Action (VLA) models and World-Action Models (WAMs) is computationally expensive, while their heterogeneous architectures and fragmented training stacks make system optimizations difficult to reuse across models. To address these challenges, we present LoongForge-Embodied, a native-PyTorch framework that unifies and accelerates the training of heterogeneous embodied models.",
   "tags": [
