@@ -1,6 +1,39 @@
 [
  {
   "categories": [
+   "tools-launches",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.352,
+   "genai-llm": 0.71,
+   "open-source": 0.45,
+   "research": 0.335,
+   "tools-launches": 0.956
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-8-scaled.png"
+  },
+  "fetched": "2026-12-06T07:50:51Z",
+  "focus": "tech",
+  "id": "429cd98a382d",
+  "kind": "news",
+  "published": "2026-12-06T04:15:25Z",
+  "score": 21.0,
+  "source_id": "marktechpost",
+  "summary": "Amazon has released Chronos-3 , the third generation of its open time series foundation model family. Chronos-3 is a zero-shot forecasting model from Amazon that reads plain-text notes about future events. A written note about an Easter holiday can now shift an electricity demand forecast.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+  "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+ },
+ {
+  "categories": [
    "agents"
   ],
   "category_scores": {
@@ -10186,14 +10219,14 @@
     "Xue Jiang",
     "Zhihang Zhong"
    ],
-   "upvotes": 25
+   "upvotes": 26
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "44c5d28910b3",
   "kind": "paper",
   "published": "2026-12-03T10:36:38Z",
-  "score": 36.2,
+  "score": 36.5,
   "source_id": "arxiv",
   "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable.",
   "tags": [
@@ -11720,7 +11753,7 @@
    "github": "https://github.com/naver-ai/seoul-world-model-2",
    "hf_url": "https://huggingface.co/papers/2612.05086",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
-   "upvotes": 96
+   "upvotes": 99
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11967,14 +12000,14 @@
    "github": "https://github.com/marco-garosi/CoBe",
    "hf_url": "https://huggingface.co/papers/2612.05233",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05233.png",
-   "upvotes": 17
+   "upvotes": 18
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "693a29768a27",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 51.0,
+  "score": 51.5,
   "source_id": "hf-papers",
   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes.",
   "tags": [
@@ -17454,7 +17487,7 @@
    "github": "https://github.com/zgcagi/Recurloop",
    "hf_url": "https://huggingface.co/papers/2612.03907",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03907.png",
-   "upvotes": 126
+   "upvotes": 128
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",

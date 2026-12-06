@@ -6274,7 +6274,7 @@
    "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
    "hf_url": "https://huggingface.co/papers/2611.41659",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41659.png",
-   "upvotes": 271
+   "upvotes": 272
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -12478,14 +12478,14 @@
    "github": "https://github.com/naver-ai/ReadPoint",
    "hf_url": "https://huggingface.co/papers/2611.38866",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38866.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "938ee3a976e9",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 47.5,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right.",
   "tags": [
