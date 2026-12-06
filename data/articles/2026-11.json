@@ -4840,14 +4840,14 @@
    "github": "https://github.com/Skywalker-yqz/CodingDINO",
    "hf_url": "https://huggingface.co/papers/2611.40817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40817.png",
-   "upvotes": 13
+   "upvotes": 15
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "ad1012913e8c",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 46.8,
+  "score": 48.0,
   "source_id": "hf-papers",
   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit.",
   "tags": [
@@ -6274,7 +6274,7 @@
    "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
    "hf_url": "https://huggingface.co/papers/2611.41659",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41659.png",
-   "upvotes": 272
+   "upvotes": 275
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -12478,14 +12478,14 @@
    "github": "https://github.com/naver-ai/ReadPoint",
    "hf_url": "https://huggingface.co/papers/2611.38866",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38866.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "938ee3a976e9",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 48.2,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right.",
   "tags": [
@@ -24077,14 +24077,14 @@
     "Chengzhi Liu",
     "Youbao Tang"
    ],
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-11-26T08:38:09Z",
   "focus": "tech",
   "id": "c2c6eb4b47f0",
   "kind": "paper",
   "published": "2026-11-25T17:39:10Z",
-  "score": 29.0,
+  "score": 29.9,
   "source_id": "arxiv",
   "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation.",
   "tags": [

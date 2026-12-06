@@ -1,6 +1,274 @@
 [
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.98,
+   "enterprise": 0.285,
+   "genai-llm": 0.256,
+   "mlops": 0.256,
+   "open-source": 0.309,
+   "research": 0.45,
+   "security": 0.303,
+   "tools-launches": 0.298
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/radiology_beats_AI.png"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "35c4864b9306",
+  "kind": "news",
+  "published": "2026-12-06T17:34:57Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+  "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.762,
+   "enterprise": 0.256,
+   "open-source": 0.272,
+   "research": 0.311,
+   "security": 0.45,
+   "tools-launches": 0.281
+  },
+  "coverage": [
+   {
+    "published": "2026-12-06T11:44:43Z",
+    "source_id": "decoder",
+    "title": "Pangram's own CEO says people trust the AI detector more than they should",
+    "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+   }
+  ],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "fb3623615be2",
+  "kind": "news",
+  "published": "2026-12-06T16:32:36Z",
+  "score": 32.0,
+  "source_id": "techcrunch",
+  "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+  "tags": [],
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.469,
+   "genai-llm": 0.865,
+   "open-source": 0.272,
+   "research": 0.45,
+   "security": 0.289,
+   "tools-launches": 0.299
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "off",
+  "id": "a2ff661904de",
+  "kind": "news",
+  "published": "2026-12-06T14:01:43Z",
+  "score": 18.0,
+  "source_id": "decoder",
+  "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote.",
+  "tags": [],
+  "title": "Less news coverage pushed Claude users to seek more voting guidance",
+  "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.303,
+   "open-source": 0.262,
+   "research": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "69b3ae69388d",
+  "kind": "news",
+  "published": "2026-12-06T13:00:23Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+  "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.266,
+   "ai-ml": 0.955,
+   "genai-llm": 0.421,
+   "mlops": 0.289,
+   "open-source": 0.419,
+   "research": 0.352,
+   "security": 0.45,
+   "tools-launches": 0.348
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Reece Rogers"
+   ],
+   "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "69557e905dee",
+  "kind": "news",
+  "published": "2026-12-06T12:00:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+  "tags": [],
+  "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+  "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "agents": 0.271,
+   "ai-ml": 0.602,
+   "computer-vision": 0.596,
+   "genai-llm": 0.426,
+   "nlp": 0.358,
+   "open-source": 0.45,
+   "research": 0.857
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "20de919849e7",
+  "kind": "news",
+  "published": "2026-12-06T11:10:17Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI models may be building Plato's vision of one shared factual world",
+  "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.554,
+   "genai-llm": 0.264,
+   "open-source": 0.45,
+   "research": 0.985
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "9831b2eedd42",
+  "kind": "news",
+  "published": "2026-12-06T09:57:43Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results.",
+  "tags": [
+   "Research"
+  ],
+  "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+  "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.825,
+   "ai-ml": 0.691,
+   "genai-llm": 0.402,
+   "mlops": 0.293,
+   "open-source": 0.45,
+   "research": 0.445,
+   "security": 0.253,
+   "tools-launches": 0.64
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg"
+  },
+  "fetched": "2026-12-06T18:00:22Z",
+  "focus": "tech",
+  "id": "5b0122c6f80f",
+  "kind": "news",
+  "published": "2026-12-06T09:47:05Z",
+  "score": 19.0,
+  "source_id": "decoder",
+  "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size.",
+  "tags": [
+   "API"
+  ],
+  "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+  "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+ },
+ {
+  "categories": [
    "tools-launches",
    "genai-llm"
   ],
@@ -5145,7 +5413,7 @@
     "Rui Yang",
     "Yuxuan Xi"
    ],
-   "upvotes": 37
+   "upvotes": 39
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -9667,7 +9935,7 @@
     "Lan Chen",
     "Jingyu Xin"
    ],
-   "upvotes": 49
+   "upvotes": 50
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -10219,14 +10487,14 @@
     "Xue Jiang",
     "Zhihang Zhong"
    ],
-   "upvotes": 26
+   "upvotes": 27
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "44c5d28910b3",
   "kind": "paper",
   "published": "2026-12-03T10:36:38Z",
-  "score": 36.5,
+  "score": 36.8,
   "source_id": "arxiv",
   "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable.",
   "tags": [
@@ -11285,7 +11553,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.05163",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05163.png",
-   "upvotes": 39
+   "upvotes": 42
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11367,7 +11635,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06310",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
-   "upvotes": 34
+   "upvotes": 35
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11451,14 +11719,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06302",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06302.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "ce6581fcb82a",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 39.9,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution.",
   "tags": [
@@ -11753,7 +12021,7 @@
    "github": "https://github.com/naver-ai/seoul-world-model-2",
    "hf_url": "https://huggingface.co/papers/2612.05086",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
-   "upvotes": 99
+   "upvotes": 102
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11925,14 +12193,14 @@
    "github": "https://github.com/Hleephilip/ProbFormer_public",
    "hf_url": "https://huggingface.co/papers/2612.05810",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05810.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "8a95e39a69ca",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 48.2,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training.",
   "tags": [
@@ -12189,7 +12457,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06322",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
-   "upvotes": 77
+   "upvotes": 80
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -12340,14 +12608,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04936",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-05T08:04:05Z",
   "focus": "tech",
   "id": "2f75979c35f2",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
   "tags": [
@@ -12384,7 +12652,7 @@
    "github": "https://github.com/meituan-longcat/WBench-Long",
    "hf_url": "https://huggingface.co/papers/2612.05396",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05396.png",
-   "upvotes": 32
+   "upvotes": 33
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -12502,14 +12770,14 @@
    "github": "https://github.com/google-research/dream-folding-bench",
    "hf_url": "https://huggingface.co/papers/2612.05675",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05675.png",
-   "upvotes": 24
+   "upvotes": 26
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "14970be6f2f9",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 53.9,
+  "score": 54.5,
   "source_id": "hf-papers",
   "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
   "tags": [
@@ -17409,7 +17677,7 @@
    "github": "https://github.com/NVlabs/USDCraft",
    "hf_url": "https://huggingface.co/papers/2612.03411",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03411.png",
-   "upvotes": 45
+   "upvotes": 47
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -17487,7 +17755,7 @@
    "github": "https://github.com/zgcagi/Recurloop",
    "hf_url": "https://huggingface.co/papers/2612.03907",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03907.png",
-   "upvotes": 128
+   "upvotes": 130
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -17839,14 +18107,14 @@
    "github": "https://github.com/SapienzaNLP/APE",
    "hf_url": "https://huggingface.co/papers/2612.04123",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04123.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "ab845cbc1056",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process.",
   "tags": [
@@ -18034,7 +18302,7 @@
    "github": "https://github.com/yanghyeonseo/GPL",
    "hf_url": "https://huggingface.co/papers/2612.04357",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04357.png",
-   "upvotes": 39
+   "upvotes": 41
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -18074,14 +18342,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04657",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04657.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "9aded2786601",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 46.8,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "From pre-training on human-written tokens to reinforcement learning on verifiable rewards (RLVR), obtaining cheaply verifiable data is the fuel for current large language models. RLVR often works in mathematics and similar domains because the labels are verifiable by construction and establish a strong self-supervision loop that bootstraps model capabilities.",
   "tags": [
@@ -18556,14 +18824,14 @@
    "github": "https://github.com/Leesangoh/rethinking-active-perception-code",
    "hf_url": "https://huggingface.co/papers/2612.03306",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03306.png",
-   "upvotes": 29
+   "upvotes": 30
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "5076d6c8c454",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 53.4,
+  "score": 53.7,
   "source_id": "hf-papers",
   "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen.",
   "tags": [
@@ -19953,14 +20221,14 @@
     "Shashank Gupta",
     "Dongfu Jiang"
    ],
-   "upvotes": 26
+   "upvotes": 30
   },
   "fetched": "2026-12-03T02:42:10Z",
   "focus": "tech",
   "id": "ba5eb089af4c",
   "kind": "paper",
   "published": "2026-12-01T21:56:20Z",
-  "score": 38.5,
+  "score": 39.7,
   "source_id": "arxiv",
   "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
   "tags": [
@@ -24998,7 +25266,7 @@
    "github": "https://github.com/r1234chen/PuzzleMixEscape",
    "hf_url": "https://huggingface.co/papers/2612.00725",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00725.png",
-   "upvotes": 234
+   "upvotes": 235
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
