@@ -3679,14 +3679,14 @@
     "Hefei Xu",
     "Yingjun Du"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-01T05:55:16Z",
   "focus": "tech",
   "id": "223ee58e265b",
   "kind": "paper",
   "published": "2026-11-30T02:49:31Z",
-  "score": 17.5,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer primarily through language priors. Answer-consensus rewards do not distinguish between them.",
   "tags": [
@@ -5381,14 +5381,14 @@
    "github": "https://github.com/Rituraj003/SkillVec",
    "hf_url": "https://huggingface.co/papers/2612.02295",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02295.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "790eefc439c9",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
   "tags": [

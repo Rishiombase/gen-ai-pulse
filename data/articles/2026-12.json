@@ -1,6 +1,169 @@
 [
  {
   "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.309,
+   "enterprise": 0.356,
+   "genai-llm": 0.317,
+   "open-source": 0.326,
+   "research": 0.301,
+   "security": 0.304,
+   "tools-launches": 0.377
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
+  },
+  "fetched": "2026-12-06T00:17:06Z",
+  "focus": "tech",
+  "id": "34ef841fbb5f",
+  "kind": "news",
+  "published": "2026-12-05T23:57:34Z",
+  "score": 16.0,
+  "source_id": "simon-willison",
+  "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) . A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.",
+  "tags": [],
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "genai-llm": 0.299,
+   "open-source": 0.45,
+   "research": 0.292,
+   "tools-launches": 0.406
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-06T00:17:06Z",
+  "focus": "off",
+  "id": "a4b9dcbbca5b",
+  "kind": "news",
+  "published": "2026-12-05T22:46:47Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+  "tags": [],
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.399,
+   "genai-llm": 0.494,
+   "open-source": 0.45,
+   "research": 0.373,
+   "security": 0.943,
+   "tools-launches": 0.284
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png"
+  },
+  "fetched": "2026-12-06T00:17:06Z",
+  "focus": "tech",
+  "id": "71430ecc648c",
+  "kind": "news",
+  "published": "2026-12-05T20:04:56Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027.",
+  "tags": [],
+  "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+  "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.919,
+   "ai-ml": 0.408,
+   "genai-llm": 0.363,
+   "nlp": 0.314,
+   "open-source": 0.45,
+   "security": 0.269,
+   "tools-launches": 0.262
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg"
+  },
+  "fetched": "2026-12-06T00:17:06Z",
+  "focus": "tech",
+  "id": "938f9fe26eb6",
+  "kind": "news",
+  "published": "2026-12-05T20:00:14Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions.",
+  "tags": [
+   "For developers"
+  ],
+  "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+  "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+ },
+ {
+  "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.598,
+   "enterprise": 0.29,
+   "genai-llm": 0.424,
+   "open-source": 0.365,
+   "research": 0.305,
+   "security": 0.268,
+   "tools-launches": 1.0
+  },
+  "coverage": [
+   {
+    "published": "2026-12-05T14:01:59Z",
+    "source_id": "decoder",
+    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+    "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+   }
+  ],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-06T00:17:06Z",
+  "focus": "tech",
+  "id": "7a276583ac01",
+  "kind": "news",
+  "published": "2026-12-05T18:51:03Z",
+  "score": 32.0,
+  "source_id": "techcrunch",
+  "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+  "tags": [],
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+ },
+ {
+  "categories": [
    "ai-ml"
   ],
   "category_scores": {
@@ -167,38 +330,6 @@
   "tags": [],
   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
- },
- {
-  "categories": [
-   "tools-launches",
-   "nlp"
-  ],
-  "category_scores": {
-   "ai-ml": 0.487,
-   "genai-llm": 0.45,
-   "nlp": 0.675,
-   "open-source": 0.361,
-   "research": 0.326,
-   "tools-launches": 0.707
-  },
-  "coverage": [],
-  "extra": {
-   "authors": [
-    "Matthias Bastian"
-   ],
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png"
-  },
-  "fetched": "2026-12-05T18:12:10Z",
-  "focus": "tech",
-  "id": "4c2446b1dea1",
-  "kind": "news",
-  "published": "2026-12-05T14:01:59Z",
-  "score": 14.0,
-  "source_id": "decoder",
-  "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices.",
-  "tags": [],
-  "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-  "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
  },
  {
   "categories": [
@@ -418,6 +549,24 @@
     "source_id": "decoder",
     "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
     "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+   },
+   {
+    "published": "2026-12-05T18:13:53Z",
+    "source_id": "simon-willison",
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+   },
+   {
+    "published": "2026-12-05T19:49:32Z",
+    "source_id": "verge",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   },
+   {
+    "published": "2026-12-05T20:22:40Z",
+    "source_id": "techcrunch",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
    }
   ],
   "extra": {
@@ -428,7 +577,7 @@
   "id": "819f28e69b8a",
   "kind": "news",
   "published": "2026-12-05T09:00:00Z",
-  "score": 42.0,
+  "score": 57.9,
   "source_id": "openai",
   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
   "tags": [],
@@ -3753,14 +3902,14 @@
     "Sisong Bei",
     "Xinyu Gong"
    ],
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "f1b4392593a3",
   "kind": "paper",
   "published": "2026-12-03T18:18:46Z",
-  "score": 24.8,
+  "score": 26.0,
   "source_id": "arxiv",
   "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks.",
   "tags": [
@@ -4551,14 +4700,14 @@
     "Alex L. Zhang",
     "Seth Karten"
    ],
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "df7eca416108",
   "kind": "paper",
   "published": "2026-12-03T17:48:01Z",
-  "score": 25.5,
+  "score": 26.8,
   "source_id": "arxiv",
   "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game.",
   "tags": [
@@ -6561,14 +6710,14 @@
     "Dustin Podell",
     "Robin Rombach"
    ],
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "dd8874154d11",
   "kind": "paper",
   "published": "2026-12-03T16:17:19Z",
-  "score": 25.5,
+  "score": 26.8,
   "source_id": "arxiv",
   "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only.",
   "tags": [
@@ -9485,7 +9634,7 @@
     "Lan Chen",
     "Jingyu Xin"
    ],
-   "upvotes": 48
+   "upvotes": 49
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
@@ -9638,14 +9787,14 @@
     "Tomer Borreda",
     "Or Litany"
    ],
-   "upvotes": 14
+   "upvotes": 15
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "13d29ea2b5d4",
   "kind": "paper",
   "published": "2026-12-03T11:23:07Z",
-  "score": 31.4,
+  "score": 32.0,
   "source_id": "arxiv",
   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor.",
   "tags": [
@@ -11142,14 +11291,14 @@
    "github": "https://github.com/TensorLean/TensorLean",
    "hf_url": "https://huggingface.co/papers/2612.05654",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05654.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "ddf319a54906",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 44.8,
+  "score": 45.5,
   "source_id": "hf-papers",
   "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels.",
   "tags": [
@@ -11185,7 +11334,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.06310",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
-   "upvotes": 32
+   "upvotes": 34
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11571,7 +11720,7 @@
    "github": "https://github.com/naver-ai/seoul-world-model-2",
    "hf_url": "https://huggingface.co/papers/2612.05086",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
-   "upvotes": 95
+   "upvotes": 96
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
@@ -11659,14 +11808,14 @@
    "github": "https://github.com/joykirat18/Tmin",
    "hf_url": "https://huggingface.co/papers/2612.04874",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04874.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "9f0fe9b9d673",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 45.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments.",
   "tags": [
@@ -12158,14 +12307,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04936",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-05T08:04:05Z",
   "focus": "tech",
   "id": "2f75979c35f2",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
   "tags": [
@@ -17657,14 +17806,14 @@
    "github": "https://github.com/SapienzaNLP/APE",
    "hf_url": "https://huggingface.co/papers/2612.04123",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04123.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-04T22:37:06Z",
   "focus": "tech",
   "id": "ab845cbc1056",
   "kind": "paper",
   "published": "2026-12-02T00:00:00Z",
-  "score": 43.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process.",
   "tags": [
@@ -24613,14 +24762,14 @@
    "github": "https://github.com/w-poh/geosplit-navsim",
    "hf_url": "https://huggingface.co/papers/2611.28177",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28177.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T15:05:57Z",
   "focus": "tech",
   "id": "413ffe6db67b",
   "kind": "paper",
   "published": "2026-12-01T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "In NAVSIMv1, the standard benchmark for end-to-end driving, 89.6% of the test scenes lie within 4m of a training scene. We show that this geographic overlap inflates the reported scores. We propose a geographically disjoint split of NAVSIMv1 and an evaluation that compares models trained on either split on the same scenes, which neither has seen in training.",
   "tags": [
