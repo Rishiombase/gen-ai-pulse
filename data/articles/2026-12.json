@@ -1,6 +1,224 @@
 [
  {
   "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "genai-llm": 0.262,
+   "research": 0.397,
+   "security": 0.916,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lucas Ropek"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "off",
+  "id": "768d5fffc404",
+  "kind": "news",
+  "published": "2026-12-07T13:00:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+  "tags": [],
+  "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+  "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.369,
+   "ai-ml": 0.972,
+   "enterprise": 0.45,
+   "genai-llm": 0.326,
+   "open-source": 0.364,
+   "research": 0.414,
+   "robotics": 0.378,
+   "security": 0.41,
+   "tools-launches": 0.403
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Charles Pulliam-Moore"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6e2a63bf3f5c",
+  "kind": "news",
+  "published": "2026-12-07T12:30:00Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology.",
+  "tags": [],
+  "title": "Welcome to the age of AI paranoia",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.415,
+   "ai-ml": 0.391,
+   "enterprise": 0.311,
+   "research": 0.292,
+   "robotics": 0.258,
+   "security": 1.0,
+   "tools-launches": 0.3
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg"
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "off",
+  "id": "cd6006bc0109",
+  "kind": "news",
+  "published": "2026-12-07T12:04:44Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time.",
+  "tags": [],
+  "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+  "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.444,
+   "enterprise": 0.391,
+   "genai-llm": 0.263,
+   "mlops": 0.954,
+   "open-source": 0.29,
+   "research": 0.365,
+   "robotics": 0.32,
+   "security": 0.368,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg"
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "off",
+  "id": "ba4ab82430bc",
+  "kind": "news",
+  "published": "2026-12-07T11:30:28Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027.",
+  "tags": [],
+  "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+  "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
+ },
+ {
+  "categories": [
+   "research",
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.257,
+   "ai-ml": 0.93,
+   "mlops": 0.288,
+   "open-source": 0.397,
+   "research": 0.45,
+   "robotics": 0.293,
+   "security": 0.411,
+   "tools-launches": 0.289
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Will Douglas Heaven"
+   ],
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600"
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5e10a11d0cd5",
+  "kind": "news",
+  "published": "2026-12-07T11:21:08Z",
+  "score": 20.0,
+  "source_id": "mit-tr",
+  "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that.",
+  "tags": [
+   "Research"
+  ],
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.268,
+   "ai-ml": 0.678,
+   "enterprise": 0.27,
+   "research": 0.941,
+   "security": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png"
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "ccd0cf2c83e2",
+  "kind": "news",
+  "published": "2026-12-07T09:37:20Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption.",
+  "tags": [
+   "Research"
+  ],
+  "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+  "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "genai-llm": 1.0
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c8e49425675e",
+  "kind": "news",
+  "published": "2026-12-07T05:33:18Z",
+  "score": 4.0,
+  "source_id": "simon-willison",
+  "summary": "LLM UI Smells & How to Avoid Them . Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.",
+  "tags": [],
+  "title": "LLM UI Smells & How to Avoid Them",
+  "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+ },
+ {
+  "categories": [
    "tools-launches",
    "enterprise"
   ],
@@ -1412,6 +1630,195 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 1.35,
+   "genai-llm": 0.358,
+   "mlops": 0.353,
+   "open-source": 0.314,
+   "research": 0.421
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "George Stoica",
+    "Yashas Samaga",
+    "Ali Farhadi",
+    "Ranjay Krishna",
+    "Judy Hoffman"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5005494e08e5",
+  "kind": "paper",
+  "published": "2026-12-04T18:59:56Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+  "url": "http://arxiv.org/abs/2612.07984v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "security": 0.652
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Jaehyeok Kim",
+    "Dan Xu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "cdd1a9465f17",
+  "kind": "paper",
+  "published": "2026-12-04T18:59:52Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+  "url": "http://arxiv.org/abs/2612.07983v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.864,
+   "computer-vision": 0.912,
+   "genai-llm": 0.45,
+   "mlops": 0.253,
+   "nlp": 0.403,
+   "research": 0.276
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Qiushi Lyu",
+    "Qianlan Yang",
+    "Ziqi Pang",
+    "Dongxu Li",
+    "Wentao Wu",
+    "Aleksei Timofeev"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "96f92259df2d",
+  "kind": "paper",
+  "published": "2026-12-04T18:59:46Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+  "url": "http://arxiv.org/abs/2612.07981v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.438,
+   "ai-ml": 0.54,
+   "enterprise": 0.275,
+   "genai-llm": 0.404,
+   "mlops": 0.3,
+   "open-source": 0.45,
+   "research": 0.307,
+   "robotics": 1.325,
+   "security": 0.349
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Jaden Park",
+    "Yiqun Mei",
+    "Yong Jae Lee",
+    "Shraman Pramanick"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "4a2486de7b15",
+  "kind": "paper",
+  "published": "2026-12-04T18:59:39Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+  "url": "http://arxiv.org/abs/2612.07980v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.415,
+   "computer-vision": 1.35,
+   "genai-llm": 0.289,
+   "open-source": 0.301,
+   "research": 0.607,
+   "security": 0.574,
+   "tools-launches": 0.328
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Alican Karaomer",
+    "Yordanka Velikova",
+    "Liming Kuang",
+    "Luca Collorone",
+    "Sarah Parisot",
+    "Mert Kiray"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6dd219fe25e6",
+  "kind": "paper",
+  "published": "2026-12-04T18:59:07Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+  "url": "http://arxiv.org/abs/2612.07976v1"
+ },
+ {
+  "categories": [
    "genai-llm",
    "nlp"
   ],
@@ -1438,6 +1845,80 @@
   "tags": [],
   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.504,
+   "genai-llm": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Feng Yuan",
+    "Dingdu Hu",
+    "Xi Xuan",
+    "Menglei Hua",
+    "Lanfeng Wang",
+    "Haoyue Li"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "22e35aaa38b9",
+  "kind": "paper",
+  "published": "2026-12-04T18:56:09Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target?",
+  "tags": [
+   "Research"
+  ],
+  "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+  "url": "http://arxiv.org/abs/2612.07968v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.273,
+   "ai-ml": 0.511,
+   "computer-vision": 0.638,
+   "genai-llm": 0.656,
+   "open-source": 0.368,
+   "robotics": 1.112
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Haodong Li",
+    "Shaoteng Liu",
+    "Wei Huang",
+    "Tianyu Wang",
+    "Chongjian Ge",
+    "Shuai Yang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "db2da3451ded",
+  "kind": "paper",
+  "published": "2026-12-04T18:55:57Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary?",
+  "tags": [
+   "Research"
+  ],
+  "title": "A Simple World Action Model",
+  "url": "http://arxiv.org/abs/2612.07966v1"
  },
  {
   "categories": [
@@ -1529,6 +2010,763 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.304,
+   "ai-ml": 1.335,
+   "computer-vision": 0.341,
+   "genai-llm": 0.342,
+   "mlops": 0.294,
+   "open-source": 0.45,
+   "research": 0.274
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Junyu Ren",
+    "Lek-Heng Lim"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b02724605c39",
+  "kind": "paper",
+  "published": "2026-12-04T18:44:29Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Manifold-Weighted Neural Networks",
+  "url": "http://arxiv.org/abs/2612.07950v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.8,
+   "genai-llm": 0.275,
+   "open-source": 0.296,
+   "research": 0.285
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Heyuan Li",
+    "Xiaoning Huang",
+    "Shujian Yu",
+    "Fan Yang",
+    "Xiao Cao",
+    "Haolin Liu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5784cd49e6b4",
+  "kind": "paper",
+  "published": "2026-12-04T18:41:29Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+  "url": "http://arxiv.org/abs/2612.07945v1"
+ },
+ {
+  "categories": [
+   "security",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.323,
+   "genai-llm": 0.31,
+   "open-source": 0.913,
+   "research": 0.373,
+   "security": 0.954
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CR",
+   "authors": [
+    "Raphaël Couronné",
+    "Nicolas Berkouk",
+    "Benoît Marion",
+    "Javier Rojas Balderrama",
+    "Aurélien Bellet",
+    "Antoine Boutet"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "412478869c2d",
+  "kind": "paper",
+  "published": "2026-12-04T18:41:24Z",
+  "score": 15.0,
+  "source_id": "arxiv",
+  "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks.",
+  "tags": [
+   "Open source",
+   "API",
+   "For developers"
+  ],
+  "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+  "url": "http://arxiv.org/abs/2612.07943v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.292,
+   "computer-vision": 0.256,
+   "mlops": 0.262,
+   "open-source": 0.281,
+   "research": 0.714,
+   "robotics": 0.8,
+   "security": 0.257
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Ibrahim Ibrahim",
+    "Wilm Decré",
+    "Jan Swevers"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "1b220d2b575d",
+  "kind": "paper",
+  "published": "2026-12-04T18:39:07Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
+  "url": "http://arxiv.org/abs/2612.07939v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Julius Vetter"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d6a2778b823a",
+  "kind": "paper",
+  "published": "2026-12-04T18:37:36Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "In large heterogeneous multi-agent systems, task allocation becomes a critical problem that involves agent--task fit and task interactions, but the orchestrator's internal representation may be different from the real allocation objective.",
+  "tags": [
+   "Research"
+  ],
+  "title": "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation",
+  "url": "http://arxiv.org/abs/2612.07937v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.863,
+   "enterprise": 0.256,
+   "genai-llm": 0.282,
+   "open-source": 0.25,
+   "research": 0.37,
+   "robotics": 1.297
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Junyi Zhang",
+    "Wenli Xiao",
+    "Zihan Wang",
+    "Jiaxin Ge",
+    "Chuyao Fu",
+    "Haozhe Jiang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "17255214581f",
+  "kind": "paper",
+  "published": "2026-12-04T18:34:49Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+  "url": "http://arxiv.org/abs/2612.07934v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.358,
+   "computer-vision": 0.828,
+   "enterprise": 0.565,
+   "genai-llm": 1.0,
+   "nlp": 0.387,
+   "open-source": 0.284,
+   "research": 0.764,
+   "security": 0.549
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Han Liu",
+    "Bogdan Georgescu",
+    "Pranjal Sahu",
+    "Michael Baumgartner",
+    "Ramona Muecke",
+    "Ankith Guruprasad"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3b24d3f81977",
+  "kind": "paper",
+  "published": "2026-12-04T18:34:30Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity.",
+  "tags": [
+   "Research"
+  ],
+  "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+  "url": "http://arxiv.org/abs/2612.07933v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "robotics": 0.692
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Al Bashir",
+    "Razia Sultana Rimi",
+    "Partho Ghose",
+    "Robert G. Hardin",
+    "Joshua Peeples",
+    "Azlan Zahid"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d48d888fc314",
+  "kind": "paper",
+  "published": "2026-12-04T18:32:41Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose multi-instance pose estimators are not tailored to fruit geometry.",
+  "tags": [
+   "Research"
+  ],
+  "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+  "url": "http://arxiv.org/abs/2612.07931v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.8,
+   "research": 0.287,
+   "robotics": 0.936
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Leandro Di Bella",
+    "Joseph Mimassi",
+    "Leon Denis",
+    "Adrian Munteanu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "fd70915af339",
+  "kind": "paper",
+  "published": "2026-12-04T18:32:26Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+  "url": "http://arxiv.org/abs/2612.07930v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "enterprise",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.277,
+   "computer-vision": 0.74,
+   "enterprise": 0.611,
+   "genai-llm": 0.269,
+   "open-source": 0.3,
+   "research": 0.45,
+   "robotics": 0.367
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Jinrui Fang",
+    "Mingke Tian",
+    "Zijie Liu",
+    "Zihao Zhu",
+    "Zhiwen Fan",
+    "Ying Ding"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "885fdbcb31e1",
+  "kind": "paper",
+  "published": "2026-12-04T18:32:25Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment.",
+  "tags": [
+   "Research"
+  ],
+  "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+  "url": "http://arxiv.org/abs/2612.07929v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.744,
+   "ai-ml": 0.615,
+   "genai-llm": 0.929,
+   "mlops": 0.388,
+   "open-source": 0.45,
+   "research": 0.57
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Xinyu Guo",
+    "Zelin Zhao",
+    "Cassie S. Mitchell",
+    "Yongxin Chen"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "25c45fd4cbb3",
+  "kind": "paper",
+  "published": "2026-12-04T18:31:24Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas.",
+  "tags": [
+   "Research"
+  ],
+  "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+  "url": "http://arxiv.org/abs/2612.07926v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.956,
+   "ai-ml": 0.797,
+   "genai-llm": 0.337,
+   "mlops": 0.261,
+   "open-source": 0.293,
+   "research": 0.712,
+   "robotics": 0.8,
+   "security": 0.375
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Aliasghar Arab",
+    "Mohammad Rahimi Goloujeh",
+    "Kiruthiga Shekar",
+    "Jingang Yi"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "9b2cdf3a097a",
+  "kind": "paper",
+  "published": "2026-12-04T18:29:34Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "We present proLearner, a safe reinforcement learning framework that conducts stunt-level vehicle control the way a professional driver practices: from coach instructions, inside a near-optimal safe action band, through structured phases. We cast the vehicle control problem as a constrained Markov decision process (CMDP) and solve it with a maximum-entropy Soft Actor-Critic (SAC) policy.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+  "url": "http://arxiv.org/abs/2612.07925v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.869,
+   "genai-llm": 0.433,
+   "nlp": 0.95,
+   "open-source": 0.283,
+   "research": 0.268
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Amartya Hatua"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "bf404469064c",
+  "kind": "paper",
+  "published": "2026-12-04T18:24:57Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+  "url": "http://arxiv.org/abs/2612.07921v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.576,
+   "computer-vision": 0.983,
+   "genai-llm": 0.292
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Aarush Umap",
+    "Bharath Hariharan"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "45b8e7ffcb74",
+  "kind": "paper",
+  "published": "2026-12-04T18:20:17Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appearance-based trackers. Existing methods focus on maintaining rich, high-dimensional short term memory to track appearance and spatial continuity.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+  "url": "http://arxiv.org/abs/2612.07918v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "robotics": 0.408
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Vikram Anantha",
+    "Seth Isaacson",
+    "Ram Vasudevan"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "093dbc85d77f",
+  "kind": "paper",
+  "published": "2026-12-04T18:19:12Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Recovering accurate 3D geometry in real-time is essential for scene understanding in computer vision and robotics. A Signed Distance Function (SDF) represents a surface implicitly by mapping each point in space to its distance to the nearest surface.",
+  "tags": [
+   "Research"
+  ],
+  "title": "SDFer: A Feed Forward Signed Distance Function Model",
+  "url": "http://arxiv.org/abs/2612.07916v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.652,
+   "enterprise": 0.28,
+   "open-source": 0.268,
+   "robotics": 0.274,
+   "security": 0.37
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Davide Paglieri",
+    "Dmitry Nikulin",
+    "Michael Dennis",
+    "Atoosa Kasirzadeh",
+    "Logan Cross",
+    "Simon Osindero"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "4685039ef265",
+  "kind": "paper",
+  "published": "2026-12-04T18:11:45Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI Agents Can Self-Govern",
+  "url": "http://arxiv.org/abs/2612.07908v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.353,
+   "genai-llm": 0.45,
+   "robotics": 1.252,
+   "security": 0.479
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Ziheng Xu",
+    "Huaidong Zhang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3d82858799b1",
+  "kind": "paper",
+  "published": "2026-12-04T18:10:48Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Long-horizon robotic manipulation requires consistent event intent across action chunks and control that responds to changes in execution tempo. Semantic events and action chunks operate at different timescales: one event can span multiple chunks, while the response to recent commands varies with interaction state.",
+  "tags": [
+   "Research"
+  ],
+  "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+  "url": "http://arxiv.org/abs/2612.07906v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "genai-llm": 0.43,
+   "nlp": 0.374,
+   "open-source": 0.264
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Davide Fiorentini",
+    "Saptarshi Neil Sinha",
+    "Subhankar Roy"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "a9e3ca70bfbf",
+  "kind": "paper",
+  "published": "2026-12-04T18:07:22Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+  "url": "http://arxiv.org/abs/2612.07901v1"
+ },
+ {
+  "categories": [
+   "research",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.782,
+   "genai-llm": 0.725,
+   "mlops": 0.309,
+   "nlp": 0.56,
+   "open-source": 0.341,
+   "research": 0.931
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Amartya Hatua",
+    "Ashley Nicole Babjac",
+    "Adrienne Hoarfrost"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "dd45a827b99d",
+  "kind": "paper",
+  "published": "2026-12-04T18:02:32Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+  "url": "http://arxiv.org/abs/2612.07896v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.666,
+   "computer-vision": 0.375,
+   "genai-llm": 1.0,
+   "nlp": 0.303,
+   "open-source": 0.3,
+   "security": 0.379
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Jungwon Choi",
+    "Juho Lee"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "342624a1dc5d",
+  "kind": "paper",
+  "published": "2026-12-04T18:01:50Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+  "url": "http://arxiv.org/abs/2612.07894v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.65,
+   "computer-vision": 0.45,
+   "research": 0.308
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Duong The Do",
+    "Duong Tung Nguyen"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "7b7b6ce371c0",
+  "kind": "paper",
+  "published": "2026-12-04T17:58:54Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+  "url": "http://arxiv.org/abs/2612.07891v1"
+ },
+ {
+  "categories": [
    "tools-launches",
    "computer-vision"
   ],
@@ -1558,6 +2796,75 @@
   ],
   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
   "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+ },
+ {
+  "categories": [
+   "agents",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.523,
+   "genai-llm": 0.544,
+   "open-source": 0.681,
+   "research": 0.465
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Yi-Chia Chen",
+    "Simon Frieder"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "1cc9bf9f8552",
+  "kind": "paper",
+  "published": "2026-12-04T17:55:23Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs.",
+  "tags": [
+   "Open source",
+   "Research"
+  ],
+  "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+  "url": "http://arxiv.org/abs/2612.07885v1"
+ },
+ {
+  "categories": [
+   "research",
+   "nlp"
+  ],
+  "category_scores": {
+   "computer-vision": 0.45,
+   "genai-llm": 0.284,
+   "nlp": 0.728,
+   "open-source": 0.293,
+   "research": 0.752
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.HC",
+   "authors": [
+    "Tillmann Ohm"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3237cdd16b5a",
+  "kind": "paper",
+  "published": "2026-12-04T17:51:57Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine changes across time or other ordered dimensions, and compare alternative representations of the same material.",
+  "tags": [
+   "Research"
+  ],
+  "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+  "url": "http://arxiv.org/abs/2612.07877v1"
  },
  {
   "categories": [
@@ -1594,6 +2901,554 @@
  },
  {
   "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.836,
+   "genai-llm": 0.45,
+   "nlp": 0.906,
+   "open-source": 0.27,
+   "research": 0.719
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Yanjie Huang",
+    "Mengyan Chen",
+    "Yunpeng Xia",
+    "Antonia Panescu",
+    "Yueyang Tang",
+    "Junxi Wang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "ef5fe0a3ca60",
+  "kind": "paper",
+  "published": "2026-12-04T17:48:34Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection.",
+  "tags": [
+   "Research"
+  ],
+  "title": "General-purpose language models predict variant effects across molecular systems",
+  "url": "http://arxiv.org/abs/2612.07874v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.3,
+   "computer-vision": 1.35,
+   "genai-llm": 0.409,
+   "nlp": 0.866,
+   "research": 0.468
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Sameer Ambekar",
+    "Gexin Huang",
+    "Myeongkyun Kang",
+    "Beidi Zhao",
+    "Zu-hua Gao",
+    "Daniel M. Lang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c045f306fe56",
+  "kind": "paper",
+  "published": "2026-12-04T17:43:30Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering.",
+  "tags": [
+   "Research"
+  ],
+  "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+  "url": "http://arxiv.org/abs/2612.07869v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.465,
+   "genai-llm": 0.945,
+   "nlp": 1.049,
+   "open-source": 0.329,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Guglielmo Pescatore",
+    "Greta Iapalucci"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "1f6c610abf31",
+  "kind": "paper",
+  "published": "2026-12-04T17:42:30Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the detail that an analysis needs.",
+  "tags": [
+   "Research"
+  ],
+  "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+  "url": "http://arxiv.org/abs/2612.07866v1"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.328,
+   "ai-ml": 1.175,
+   "enterprise": 0.952,
+   "genai-llm": 0.255,
+   "mlops": 0.258,
+   "research": 0.671,
+   "security": 0.725
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Albert Dorador",
+    "Christophe Pérignon",
+    "Flore Sentenac"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "7b370206623e",
+  "kind": "paper",
+  "published": "2026-12-04T17:42:18Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisions, leading scholars have advocated systematically replacing black-box AI with inherently interpretable models.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+  "url": "http://arxiv.org/abs/2612.07865v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.31,
+   "genai-llm": 1.0,
+   "nlp": 0.807,
+   "open-source": 0.274
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Jamshed Kaikaus",
+    "Robert J. Brunner"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3e1b5b18684f",
+  "kind": "paper",
+  "published": "2026-12-04T17:40:23Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored.",
+  "tags": [
+   "Research"
+  ],
+  "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+  "url": "http://arxiv.org/abs/2612.07863v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.496,
+   "genai-llm": 0.85,
+   "nlp": 1.287,
+   "research": 0.346
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "José-María Gutiérrez-Martínez",
+    "Luis de-Marcos",
+    "Manuel Goyanes"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "31cfee425ca9",
+  "kind": "paper",
+  "published": "2026-12-04T17:40:19Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+  "url": "http://arxiv.org/abs/2612.07862v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "enterprise": 0.263,
+   "genai-llm": 0.983,
+   "mlops": 0.318,
+   "open-source": 0.291,
+   "research": 0.27,
+   "security": 0.352
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CR",
+   "authors": [
+    "Faouzi El Yagoubi",
+    "Alejandro Quintero",
+    "Ranwa Al Mallah"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "dd16556b89ed",
+  "kind": "paper",
+  "published": "2026-12-04T17:36:43Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+  "url": "http://arxiv.org/abs/2612.07857v1"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision",
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.32,
+   "computer-vision": 0.8,
+   "genai-llm": 0.42,
+   "mlops": 0.672,
+   "nlp": 0.386,
+   "open-source": 0.307,
+   "research": 0.955
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Mehmet Tutar",
+    "Serdar Ciftci"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "ab7482ad9aeb",
+  "kind": "paper",
+  "published": "2026-12-04T17:35:19Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are primarily designed for optical character recognition and provide limited demographic information, restricting their utility for studying writer-specific attributes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis",
+  "url": "http://arxiv.org/abs/2612.07856v1"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.275,
+   "ai-ml": 1.0,
+   "computer-vision": 0.391,
+   "genai-llm": 0.385,
+   "mlops": 0.489,
+   "open-source": 0.417,
+   "research": 0.764
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "hep-th",
+   "authors": [
+    "Vishnu Jejjala",
+    "Brandon Robinson"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6bc0902925ea",
+  "kind": "paper",
+  "published": "2026-12-04T17:34:05Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "We present the first numerical realization of periodic lattice $φ^4$ theory in neural network field theory, sampling the full Boltzmann measure in parameter space. In two dimensions, we build fields from fixed spatial patterns with random weights drawn according to the field energy, and prove that every one-to-one linear representation of the interacting theory requires statistically dependent weights.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Lattice $φ^4$ theory from neural networks",
+  "url": "http://arxiv.org/abs/2612.07855v1"
+ },
+ {
+  "categories": [
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.288,
+   "ai-ml": 1.35,
+   "genai-llm": 0.384,
+   "mlops": 0.769,
+   "open-source": 0.294,
+   "research": 0.427,
+   "security": 0.267
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Adrian Rodriguez",
+    "Angelica Kim",
+    "Yunhui Guo",
+    "Yilun Du"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "7eb22036ee2a",
+  "kind": "paper",
+  "published": "2026-12-04T17:32:43Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Unifying Reasoning and Planning through Energy Minimization",
+  "url": "http://arxiv.org/abs/2612.07853v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.317,
+   "computer-vision": 0.684,
+   "genai-llm": 0.3,
+   "nlp": 0.259,
+   "open-source": 0.287,
+   "research": 0.45,
+   "security": 0.683
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Patrick N. Hadinata",
+    "Zachary Crennen",
+    "Rodman R. Linn",
+    "Adam Atchley",
+    "Ertugrul Taciroglu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "cb74b006d09f",
+  "kind": "paper",
+  "published": "2026-12-04T17:28:11Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due to cost and logistical constraints.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+  "url": "http://arxiv.org/abs/2612.07850v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "research": 0.464
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Yihua Li",
+    "Mingyang Song",
+    "Yuanwen Yue",
+    "Hyojun Go",
+    "Konrad Schindler",
+    "Zixiang Zhao"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b447b4086b04",
+  "kind": "paper",
+  "published": "2026-12-04T17:24:57Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Image and video stitching methods align overlapping views with 2D warps. Because the displacement between two perspective views depends on the camera pose and the depth of every point, a 2D warp can align parallax only by bending the image, which leaves curved lines, broken structures and ghosting. We present GeoStitch, which stitches in 3D instead and renders the stitched frame from the scene itself.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GeoStitch: One Geometry to Stitch Them All",
+  "url": "http://arxiv.org/abs/2612.07843v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.398,
+   "computer-vision": 1.35,
+   "genai-llm": 0.308,
+   "open-source": 0.323,
+   "research": 0.262
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Alyx Liao",
+    "Vaclav Volhejn",
+    "Amelie Royer"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "762df2dcd5d3",
+  "kind": "paper",
+  "published": "2026-12-04T17:17:02Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+  "url": "http://arxiv.org/abs/2612.07837v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.964,
+   "computer-vision": 0.63,
+   "genai-llm": 0.725,
+   "open-source": 0.268,
+   "research": 0.353,
+   "security": 0.625
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Md Shadman Aadeeb",
+    "Riasat Azim",
+    "Swakkhar Shatabda"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6e212d3b2518",
+  "kind": "paper",
+  "published": "2026-12-04T17:14:27Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Multimodal alignment and multimodal generation are two important technologies that are vastly used in the field of Artificial Intelligence (AI). Due to multimodal alignment, AI models are able to detect the similarity between two different modalities of data by transforming them into a similar format of the same dimension.",
+  "tags": [
+   "Research"
+  ],
+  "title": "PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support",
+  "url": "http://arxiv.org/abs/2612.07834v1"
+ },
+ {
+  "categories": [
+   "research",
+   "nlp"
+  ],
+  "category_scores": {
+   "ai-ml": 0.284,
+   "genai-llm": 0.36,
+   "nlp": 0.8,
+   "open-source": 0.295,
+   "research": 0.863
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Stavroula Alexandropoulou",
+    "Prokopis Prokopidis"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "eeba016257e7",
+  "kind": "paper",
+  "published": "2026-12-04T17:13:16Z",
+  "score": 11.0,
+  "source_id": "arxiv",
+  "summary": "We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset and benchmark for archaeological texts in Modern Greek, intended to support information extraction and search over archaeological literature.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+  "url": "http://arxiv.org/abs/2612.07830v1"
+ },
+ {
+  "categories": [
    "open-source"
   ],
   "category_scores": {
@@ -1619,6 +3474,194 @@
   "tags": [],
   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
   "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.261,
+   "ai-ml": 0.88,
+   "enterprise": 0.256,
+   "genai-llm": 0.757,
+   "open-source": 0.82,
+   "research": 0.45,
+   "security": 0.381
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.HC",
+   "authors": [
+    "Rahad Arman Nabid",
+    "Mounika Ravi Hospet",
+    "Stephen MacNeil"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "01e49dd05b80",
+  "kind": "paper",
+  "published": "2026-12-04T17:12:05Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectively, students need an accurate understanding of how they work. We surveyed 145 CS students across two programming courses at an R1 university to investigate their mental models of AI code completion tools.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+  "url": "http://arxiv.org/abs/2612.07827v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.574,
+   "ai-ml": 0.271,
+   "computer-vision": 1.065,
+   "genai-llm": 0.45,
+   "nlp": 0.269,
+   "open-source": 0.401,
+   "robotics": 0.912
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Xianbin Yang",
+    "Shan Zhang",
+    "Yifan Xu",
+    "Yaguang Song",
+    "Xiaoshan Yang",
+    "Changsheng Xu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "16b5f12ca9fc",
+  "kind": "paper",
+  "published": "2026-12-04T17:10:52Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing methods formulate this task as a single-pass (perception-reasoning-answer) problem, where all predictions are made from a fixed global observation.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
+  "url": "http://arxiv.org/abs/2612.07823v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.985,
+   "ai-ml": 1.209,
+   "genai-llm": 0.45,
+   "open-source": 0.289,
+   "research": 0.284
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Siddhant Agarwal",
+    "Caleb Chuck",
+    "Harshit Sikchi",
+    "Jiaheng Hu",
+    "Max Rudolph",
+    "Scott Niekum"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "dd5d9b18be67",
+  "kind": "paper",
+  "published": "2026-12-04T17:10:24Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL algorithms leverage a pretraining stage that consists of using reward-free interactions to learn an abstraction of the environment.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+  "url": "http://arxiv.org/abs/2612.07822v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.269,
+   "computer-vision": 0.953,
+   "genai-llm": 0.259,
+   "open-source": 0.29,
+   "research": 0.275,
+   "robotics": 0.8,
+   "security": 0.293
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Yiqing Fan",
+    "John Wen"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "886ef4d48698",
+  "kind": "paper",
+  "published": "2026-12-04T17:09:12Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "For mobile manipulators operating in geometrically crowded workspaces, perception-driven control barrier functions (CBFs) face a representation problem: dense point clouds produce many redundant constraints, while nearest-sample representations can switch between nearby surfaces.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition",
+  "url": "http://arxiv.org/abs/2612.07820v1"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.797,
+   "genai-llm": 0.359,
+   "mlops": 0.382,
+   "open-source": 0.404,
+   "research": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Asmidisha Ghosh",
+    "Aditya Sharma"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "9d79d1ab6a0b",
+  "kind": "paper",
+  "published": "2026-12-04T17:03:50Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Forecasting how bacteria remodel gene expression across unseen environments and newly se- quenced genomes remains difficult because prokaryotic regulation couples local promoter se- quence with polycistronic operon organization.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking",
+  "url": "http://arxiv.org/abs/2612.07818v1"
  },
  {
   "categories": [
@@ -1654,6 +3697,292 @@
   "tags": [],
   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
   "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.954,
+   "ai-ml": 0.957,
+   "genai-llm": 0.342,
+   "open-source": 0.259,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Xiangyi Li",
+    "Bingran You",
+    "Bo Liu",
+    "Wenjun Ke",
+    "Shuyi Wang",
+    "Felix Schwarzfischer"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "da5b17f3f5a9",
+  "kind": "paper",
+  "published": "2026-12-04T17:00:55Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+  "url": "http://arxiv.org/abs/2612.07814v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.144,
+   "mlops": 0.329,
+   "security": 0.59
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Xuefeng Jiang",
+    "Zibin Geng",
+    "Yuan Ma",
+    "Jia Li",
+    "Peijin Jia",
+    "Sheng Sun"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "aead8aa459e8",
+  "kind": "paper",
+  "published": "2026-12-04T17:00:07Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Visual Geometry Grounded Transformer (VGGT) delivers strong Performance across multi-view 3D geometric perception tasks, yet its quadratic global attention overhead hinders efficient inference especially for long sequences.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies",
+  "url": "http://arxiv.org/abs/2612.07812v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.843,
+   "computer-vision": 0.314,
+   "genai-llm": 0.296,
+   "open-source": 0.317,
+   "research": 0.45,
+   "robotics": 0.577
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Farhad Ibrahimzade",
+    "James Zhu",
+    "Pinhas Ben-Tzvi"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "758a90436970",
+  "kind": "paper",
+  "published": "2026-12-04T16:57:30Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Monitoring pollution in large, dynamic aquatic environments, such as sewage spills in coastal waters, requires knowing where the pollutant will travel and how it will spread. This depends on the local currents that carry it, which are often unknown because ocean models are too coarse and fixed instruments are too sparse to resolve them.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents",
+  "url": "http://arxiv.org/abs/2612.07807v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "enterprise": 0.257,
+   "robotics": 0.292
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.DC",
+   "authors": [
+    "Felix Härer"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "bb44e526655b",
+  "kind": "paper",
+  "published": "2026-12-04T16:55:49Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history independently verifiable.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+  "url": "http://arxiv.org/abs/2612.07806v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 0.495,
+   "nlp": 1.0,
+   "research": 0.276
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "eess.AS",
+   "authors": [
+    "Nikita Torgashov",
+    "Gustav Eje Henter",
+    "Gabriel Skantze"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5811c583d4e2",
+  "kind": "paper",
+  "published": "2026-12-04T16:53:33Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways.",
+  "tags": [
+   "Research"
+  ],
+  "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+  "url": "http://arxiv.org/abs/2612.07804v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.694,
+   "genai-llm": 0.936,
+   "mlops": 0.299,
+   "nlp": 0.633,
+   "research": 0.325
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Tengfei Shao"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "910f61073645",
+  "kind": "paper",
+  "published": "2026-12-04T16:52:51Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+  "url": "http://arxiv.org/abs/2612.07802v1"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.281,
+   "ai-ml": 0.623,
+   "computer-vision": 0.824,
+   "genai-llm": 0.367,
+   "nlp": 0.29,
+   "open-source": 0.306,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Andrzej Bedychaj",
+    "Adam Wróbel",
+    "Łukasz Struski",
+    "Marek Śmieja",
+    "Marcin Kurdziel",
+    "Jacek Tabor"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "957bc537f6a8",
+  "kind": "paper",
+  "published": "2026-12-04T16:47:45Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets.",
+  "tags": [
+   "Research"
+  ],
+  "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+  "url": "http://arxiv.org/abs/2612.07792v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "enterprise": 0.271,
+   "genai-llm": 0.285,
+   "robotics": 0.727,
+   "security": 0.386
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Kay Pompetzki",
+    "Cristiana de Farias",
+    "Joao Carvalho",
+    "Yaonan Zhu",
+    "Yasuhisa Hasegawa",
+    "Georgia Chalvatzaki"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5ee7d0cd56b1",
+  "kind": "paper",
+  "published": "2026-12-04T16:47:37Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Shared autonomy requires inferring operator intent while balancing autonomous assistance with direct operator control. Many shared-autonomy approaches rely on goal estimates to select assisting policies or determine control authority, which can lead to conflicting assistance when the operator needs to deviate from the predicted motion.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Belief-Based Geometric Policy Composition for Shared Autonomy",
+  "url": "http://arxiv.org/abs/2612.07790v1"
  },
  {
   "categories": [
@@ -1695,6 +4024,709 @@
  },
  {
   "categories": [
+   "research",
+   "nlp"
+  ],
+  "category_scores": {
+   "ai-ml": 0.45,
+   "genai-llm": 0.339,
+   "nlp": 0.816,
+   "research": 0.973
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.SI",
+   "authors": [
+    "Yigit Ege Bayiz",
+    "Jennifer Rozenblit",
+    "Roman Hlatky",
+    "Ufuk Topcu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "a5a08947066d",
+  "kind": "paper",
+  "published": "2026-12-04T16:44:25Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "News sources covering the same events often diverge in the claims they report. Existing measures summarize this divergence with a single score per news source. In contrast, we present a claim-level statistical analysis of cross-source disagreement.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Cross-Source Disagreement in U.S. News Is Concentrated in a Minority of Matched Claims",
+  "url": "http://arxiv.org/abs/2612.07784v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.075,
+   "genai-llm": 0.897,
+   "open-source": 0.304,
+   "research": 0.818
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Xuanming Cui",
+    "Chionh Wei Peng",
+    "Adriel Kuek",
+    "Ser Nam Lim"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d1ff70101c89",
+  "kind": "paper",
+  "published": "2026-12-04T16:43:06Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To overcome these limitations, we introduce the Expressive Multimodal Graph (EMG) generation task.",
+  "tags": [
+   "Research"
+  ],
+  "title": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+  "url": "http://arxiv.org/abs/2612.07782v1"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.877,
+   "research": 0.45,
+   "tools-launches": 0.577
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "physics.chem-ph",
+   "authors": [
+    "Ellis Baker",
+    "Shriya Peruri",
+    "Timothy Somerset",
+    "Hilbert Yuen In Lam",
+    "Josef Hanke",
+    "Sebastian Pujalte Ojeda"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "190f8edebfae",
+  "kind": "paper",
+  "published": "2026-12-04T16:41:38Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "The choice of molecular representation introduces an inductive bias that can influence the ability of machine learning methods to predict molecular properties. Since the ground-state electron density is determined by the nuclei for a given electronic state, its explicit representation does not in principle provide additional information.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Electron Density as an Inductive Bias for Molecular Representation Learning",
+  "url": "http://arxiv.org/abs/2612.07781v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.644,
+   "enterprise": 0.351,
+   "open-source": 0.334,
+   "research": 0.387,
+   "security": 0.469
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Satwik Ram Kodandaram",
+    "Monalika Padma Reddy",
+    "Xiaojun Bi",
+    "Jiawei Zhou",
+    "IV Ramakrishnan",
+    "Vikas Ashok"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c1716a31a63a",
+  "kind": "paper",
+  "published": "2026-12-04T16:41:37Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications.",
+  "tags": [
+   "Research"
+  ],
+  "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+  "url": "http://arxiv.org/abs/2612.07780v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.989,
+   "ai-ml": 0.573,
+   "computer-vision": 0.359,
+   "genai-llm": 0.45,
+   "mlops": 0.266,
+   "nlp": 0.359,
+   "open-source": 0.429,
+   "research": 0.266,
+   "robotics": 0.678,
+   "security": 0.307
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Jing Li",
+    "Ziying Song"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3f28b3f6ba48",
+  "kind": "paper",
+  "published": "2026-12-04T16:41:34Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Action-conditioned joint-embedding predictive architectures (JEPAs) plan by comparing predicted latent outcomes with a goal embedding. Yet visual motion outside the agent's control can change latent costs without changing the physical effects of an action. We examine this mismatch in JEPA world models and find two failures.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models",
+  "url": "http://arxiv.org/abs/2612.07779v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.746,
+   "enterprise": 0.421,
+   "open-source": 0.26,
+   "research": 0.341,
+   "tools-launches": 0.313
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Trinidad Monreal",
+    "Paula Riba",
+    "Hernán Chaves",
+    "Diego Fernández Slezak",
+    "Mauricio F. Farez"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "31c3bca6f7c9",
+  "kind": "paper",
+  "published": "2026-12-04T16:37:01Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Agent One Technical Report",
+  "url": "http://arxiv.org/abs/2612.07771v1"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.382,
+   "genai-llm": 0.285,
+   "mlops": 0.325,
+   "open-source": 0.264,
+   "research": 0.45,
+   "robotics": 0.287,
+   "security": 0.305
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "physics.comp-ph",
+   "authors": [
+    "Gyujun Jeong",
+    "Sungwon Cho",
+    "Minji Shon",
+    "Namhoon Kim",
+    "Prasanna Venkatesan",
+    "Woohyun Hwang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "f94a06507ccf",
+  "kind": "paper",
+  "published": "2026-12-04T16:32:18Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction",
+  "url": "http://arxiv.org/abs/2612.07765v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.652,
+   "genai-llm": 1.0,
+   "nlp": 0.429,
+   "open-source": 0.283,
+   "research": 0.576,
+   "security": 0.346
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Nghia Quang Nguyen",
+    "Hoang-Loc Cao",
+    "Truong Thanh Hung Nguyen",
+    "Tai Le Quy",
+    "Duc-Lung Vu",
+    "Hung Cao"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c55b66492f50",
+  "kind": "paper",
+  "published": "2026-12-04T16:32:18Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its certification engine, AskCert, evaluates Boolean rules over all completions of partial evidence. It returns a subset-minimal certificate for a decided outcome, or the decision-relevant unknowns for an undecided one.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+  "url": "http://arxiv.org/abs/2612.07766v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.272,
+   "genai-llm": 0.52,
+   "nlp": 0.894
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Jiayi Ni",
+    "Zac Wang",
+    "Cheng-Yen Yang",
+    "Sujit Biswas",
+    "Zheng Liu",
+    "Roopa Prabhu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "a2a6effaabee",
+  "kind": "paper",
+  "published": "2026-12-04T16:30:28Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Text-to-image person retrieval (TIPR) searches a gallery for every image of a person described in natural language. A description is written from a single image, so other views of the person may hide some described attributes. Most rerankers, including recent ones built on vision-language models (VLMs), score each candidate independently and can rank such views below look-alikes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Vision-Language Identity Reranking for Text-to-Image Person Retrieval",
+  "url": "http://arxiv.org/abs/2612.07762v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.456,
+   "computer-vision": 0.8,
+   "genai-llm": 0.913,
+   "nlp": 0.312,
+   "research": 0.358,
+   "tools-launches": 0.424
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Rajdeep Naha",
+    "Suman Sanyal",
+    "Snehanshu Saha"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c5561ab4b109",
+  "kind": "paper",
+  "published": "2026-12-04T16:24:33Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Frozen-backbone linear probing and end-to-end fine-tuning are standard adaptation endpoints for pretrained recognition models. Freezing preserves the pretrained representation and reduces update variance, whereas fine-tuning can reduce representation bias by moving the encoder toward the downstream task.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Crossover Diagnostics for Frozen and Fine-Tuned Transfer Recognition",
+  "url": "http://arxiv.org/abs/2612.07756v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "tools-launches",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.354,
+   "computer-vision": 0.357,
+   "genai-llm": 0.428,
+   "mlops": 0.286,
+   "nlp": 0.703,
+   "open-source": 0.33,
+   "research": 0.45,
+   "tools-launches": 0.55
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "stat.ML",
+   "authors": [
+    "Mihailo Stojnic"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "1374c18b7837",
+  "kind": "paper",
+  "published": "2026-12-04T16:23:38Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "In [29], Hopfield introduced auto-associative memories and famously predicted that the memory retrieval capacity -- the ratio of the number of reliably stored random binary patterns, $m$, and their length, $n$, $α=\\lim_{n\\rightarrow\\infty}\\frac{m}{n}\\approx 0.14$.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Capacity of dreaming Hopfield dynamics -- an RDT view",
+  "url": "http://arxiv.org/abs/2612.07754v1"
+ },
+ {
+  "categories": [
+   "mlops",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 1.164,
+   "genai-llm": 0.633,
+   "mlops": 0.701,
+   "nlp": 0.54,
+   "open-source": 0.318,
+   "research": 0.263
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Yuyang Zhang",
+    "Yuxin Li"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "96cf2f50a711",
+  "kind": "paper",
+  "published": "2026-12-04T16:21:14Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of reinforcement learning, waits for every rollout to finish before updating.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+  "url": "http://arxiv.org/abs/2612.07748v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 1.16,
+   "genai-llm": 0.817,
+   "open-source": 0.273,
+   "research": 0.814
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Adrien Goldszal",
+    "Malte Franke",
+    "Andreas Krause"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "1475ae399c36",
+  "kind": "paper",
+  "published": "2026-12-04T16:19:22Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. However, steering such trans-dimensional processes with reinforcement learning (RL) requires accounting for actions that can change the state's dimension along the generative trajectory, such as insertions and deletions.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+  "url": "http://arxiv.org/abs/2612.07744v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.263,
+   "genai-llm": 0.367,
+   "research": 0.381,
+   "robotics": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Chenchang Li",
+    "Wanxin Jin",
+    "Haoyong Yu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3aa0939232ff",
+  "kind": "paper",
+  "published": "2026-12-04T16:14:48Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Transferring human manipulation demonstrations across robot embodiments offers a scalable alternative to collecting robot-specific demonstrations, but differences in contact geometry and actuation make such transfer challenging. We present MorphMPC, a morphology-aware framework that formulates adaptive contact assignment and differentiable contact model predictive control as a bilevel optimization problem.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control",
+  "url": "http://arxiv.org/abs/2612.07741v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.289,
+   "computer-vision": 0.825,
+   "genai-llm": 0.45,
+   "open-source": 0.313,
+   "robotics": 1.185
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Bo Zhan",
+    "Junhao Tan",
+    "Rouru Ruan",
+    "Heshuai Li",
+    "Dongxu Zhou",
+    "Liang Zhang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "67766a8e9631",
+  "kind": "paper",
+  "published": "2026-12-04T16:10:25Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions.",
+  "tags": [
+   "Research"
+  ],
+  "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+  "url": "http://arxiv.org/abs/2612.07734v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.36,
+   "ai-ml": 0.262,
+   "genai-llm": 0.316,
+   "mlops": 0.252,
+   "open-source": 0.263,
+   "research": 0.58,
+   "robotics": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Ibrahim Ibrahim",
+    "Wilm Decré"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6808a6b48341",
+  "kind": "paper",
+  "published": "2026-12-04T16:06:59Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "On a known occupancy map, a car-like robot must reach its goal without collision while respecting a minimum turning radius. Tight spaces demand fine control of straight lengths and turn angles in forward and reverse. We propose RS-MoE, a closed-loop policy that predicts one complete Reeds--Shepp primitive per decision, parameterized by maneuver type, direction, and magnitude.",
+  "tags": [
+   "Research"
+  ],
+  "title": "One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning",
+  "url": "http://arxiv.org/abs/2612.07732v1"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 1.35,
+   "genai-llm": 0.382,
+   "mlops": 0.321,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Cheng Yan",
+    "Steven Adriaensen",
+    "Johannes Hog",
+    "Herilalaina Rakotoarison",
+    "Tom Viering"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "533c5ef4b501",
+  "kind": "paper",
+  "published": "2026-12-04T16:06:12Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Learning curves describe how a machine learning algorithm's performance changes with more training data. In applications where data collection or annotation is costly, learning curves can be extrapolated to estimate future data requirements and reduce labeling waste. However, extrapolation remains challenging when curve shapes vary substantially across learners and tasks.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection",
+  "url": "http://arxiv.org/abs/2612.07730v1"
+ },
+ {
+  "categories": [
+   "research",
+   "security",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.669,
+   "computer-vision": 0.45,
+   "genai-llm": 0.278,
+   "nlp": 0.323,
+   "open-source": 0.273,
+   "research": 0.715,
+   "security": 0.659
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Raphael Sayer",
+    "Robert C. Williamson"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b0b0467b2d46",
+  "kind": "paper",
+  "published": "2026-12-04T16:05:28Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "We provide a novel proof for the data processing inequality for $f$-divergences exploiting the homogeneity of the convex perspective transform and the partition property of $f$-divergences and showing the statement in full generality.",
+  "tags": [
+   "Research"
+  ],
+  "title": "The Data Processing Inequality for Divergences and its Gap",
+  "url": "http://arxiv.org/abs/2612.07726v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.684,
+   "genai-llm": 0.6,
+   "nlp": 0.982,
+   "research": 0.343
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Wei Li",
+    "Jingge Xiao",
+    "Xiaofan Li",
+    "Li Sheng",
+    "Meng Li",
+    "Haipeng Dai"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "ab73b5a1bd9b",
+  "kind": "paper",
+  "published": "2026-12-04T16:05:15Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Generating time series from textual descriptions requires a model to synthesize a realistic signal that follows an underspecified natural-language condition. Existing methods usually learn a direct text-conditioned mapping, which places semantic grounding, multimodal uncertainty, and waveform synthesis inside a single conditional generator.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation",
+  "url": "http://arxiv.org/abs/2612.07725v1"
+ },
+ {
+  "categories": [
    "genai-llm",
    "mlops"
   ],
@@ -1723,6 +4755,114 @@
   "tags": [],
   "title": "Commitment tuning: Training reasoning models without annotated rationales",
   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+ },
+ {
+  "categories": [
+   "nlp",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.416,
+   "genai-llm": 1.0,
+   "nlp": 1.015,
+   "open-source": 0.33,
+   "research": 0.337
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Övgü Özdemir",
+    "Erdem Akagündüz"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "e3978c0b0a85",
+  "kind": "paper",
+  "published": "2026-12-04T16:04:18Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Masked diffusion language models corrupt text by replacing tokens with a mask symbol, and in the standard formulation every token is masked with the same probability. Several methods make that probability depend on a per-token weight derived from a signal such as corpus frequency.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models",
+  "url": "http://arxiv.org/abs/2612.07723v1"
+ },
+ {
+  "categories": [
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 1.319,
+   "computer-vision": 0.384,
+   "genai-llm": 0.255,
+   "mlops": 0.818,
+   "open-source": 0.317,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Luis Marchante Arjona",
+    "Protim Bhattacharjee",
+    "Peter Jung"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "f6e6a4292ba1",
+  "kind": "paper",
+  "published": "2026-12-04T16:02:37Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibration and inference data without changing scene semantics: covariate shift.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+  "url": "http://arxiv.org/abs/2612.07719v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research",
+   "nlp"
+  ],
+  "category_scores": {
+   "ai-ml": 0.317,
+   "genai-llm": 1.0,
+   "nlp": 0.793,
+   "research": 0.827
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Alessio Miaschi",
+    "Cristiano Ciaccio",
+    "Felice Dell'Orletta",
+    "Giulia Venturi"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "a3501041486f",
+  "kind": "paper",
+  "published": "2026-12-04T16:00:53Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+  "url": "http://arxiv.org/abs/2612.07718v1"
  },
  {
   "categories": [
@@ -1792,6 +4932,42 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.813,
+   "genai-llm": 0.41,
+   "research": 0.321,
+   "security": 0.404
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Lei Ye",
+    "Hao Chen",
+    "Yichen Zhang",
+    "Yonggang Qi"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "ab26319819c9",
+  "kind": "paper",
+  "published": "2026-12-04T15:57:00Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "On-policy self-distillation uses privileged training-time information to guide agents on their own trajectories, yet the teacher must evaluate each action through reasoning already generated by the student. We identify reasoning-induced action lock-in: erroneous reasoning biases both the student's action selection and the teacher's judgment, limiting the corrective influence of that information.",
+  "tags": [
+   "Research"
+  ],
+  "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+  "url": "http://arxiv.org/abs/2612.07712v1"
+ },
+ {
+  "categories": [
    "enterprise",
    "agents"
   ],
@@ -1827,6 +5003,154 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 1.0,
+   "nlp": 0.957
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Jakob Sturm",
+    "Altin Azizi",
+    "Andre Luckow",
+    "Georg Groh"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "aa20b9307b28",
+  "kind": "paper",
+  "published": "2026-12-04T15:44:55Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "LLM-based retrievers still struggle with reasoning-intensive retrieval. Recent embedders address this by generating a few continuous thinking tokens before forming the embedding, laying the reasoning out along the sequence. Depth-recurrent, or looped, LLMs add computation in depth: they apply a shared block of layers several times, refining the hidden state of every token with each pass.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+  "url": "http://arxiv.org/abs/2612.07682v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.373,
+   "genai-llm": 1.0,
+   "mlops": 0.564,
+   "nlp": 0.73,
+   "open-source": 0.291
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.SE",
+   "authors": [
+    "Xuning He",
+    "Qingyuan Shi",
+    "Binghuan Wang",
+    "Yu Wu",
+    "Xue Jiang",
+    "Yihong Dong"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "56b1129525cd",
+  "kind": "paper",
+  "published": "2026-12-04T15:44:26Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus require full-sequence recomputation, substantially increasing inference costs.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+  "url": "http://arxiv.org/abs/2612.07680v1"
+ },
+ {
+  "categories": [
+   "mlops",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.723,
+   "ai-ml": 0.885,
+   "genai-llm": 0.45,
+   "mlops": 0.911,
+   "nlp": 0.286,
+   "open-source": 0.322,
+   "research": 0.715
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Yuxiang Lu",
+    "Dongjie Wang",
+    "Yanjie Fu",
+    "Yanyong Huang",
+    "Dong Han",
+    "Wei Fan"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5306250dab6c",
+  "kind": "paper",
+  "published": "2026-12-04T15:41:47Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+  "url": "http://arxiv.org/abs/2612.07676v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.265,
+   "genai-llm": 0.588,
+   "nlp": 0.946,
+   "open-source": 0.283,
+   "research": 0.347
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cond-mat.dis-nn",
+   "authors": [
+    "Roberto Avalos",
+    "Tankut Can"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "f70ed9efd610",
+  "kind": "paper",
+  "published": "2026-12-04T15:32:59Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Byte-pair encoding (BPE) is a lossless compression algorithm used to replace sequences of symbols, like character strings that spell out English sentences, with shorter sequences of multi-symbol ``tokens\", like words or subwords.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Tokenization Renormalization Group",
+  "url": "http://arxiv.org/abs/2612.07659v1"
+ },
+ {
+  "categories": [
    "robotics"
   ],
   "category_scores": {
@@ -1855,6 +5179,40 @@
   "tags": [],
   "title": "Ash: a leading Physical AI model built for the edge",
   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "genai-llm": 0.335,
+   "nlp": 0.452
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Runpeng Wang",
+    "Ruibin Wang",
+    "Xinhai Zhao",
+    "Wenming Yang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "fea8a677ad3b",
+  "kind": "paper",
+  "published": "2026-12-04T15:23:48Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Driven by recent advances in VLMs, dense video captions have evolved to be significantly more detailed, extending beyond salient visual entities to describe complex spatio-temporal interactions and associations.",
+  "tags": [
+   "Research"
+  ],
+  "title": "VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs",
+  "url": "http://arxiv.org/abs/2612.07641v1"
  },
  {
   "categories": [
@@ -1887,6 +5245,394 @@
   "tags": [],
   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
   "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.328,
+   "genai-llm": 1.0,
+   "nlp": 0.798
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Alphaeus Dmonte",
+    "Shomir Wilson",
+    "Marcos Zampieri"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "e461c076708c",
+  "kind": "paper",
+  "published": "2026-12-04T15:15:28Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "The extensive use of large language models (LLMs) for writing assistance has blurred the boundary between human and AI-generated text, creating a growing challenge for robust and generalizable AI-text detection. Existing AI detection datasets include text generated by multiple LLMs using prompting strategies, yet they largely fail to reflect real-world scenarios of human-AI collaboration.",
+  "tags": [
+   "Research"
+  ],
+  "title": "SPEAR: Span-focused and Persona-Enhanced AI Text Detection",
+  "url": "http://arxiv.org/abs/2612.07623v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.329,
+   "genai-llm": 0.413,
+   "nlp": 1.006,
+   "security": 0.61
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Yao Wang",
+    "Katsumi Inoue",
+    "Weiqun Wang",
+    "Kun Gao"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "2c3afc5287fd",
+  "kind": "paper",
+  "published": "2026-12-04T15:10:08Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Beyond surface-level comprehension, reliable multi-step reasoning over text is central to advanced language understanding: models must compose nonlocal evidence to derive conclusions. Yet models may exploit reasoning shortcuts, matching salient local patterns rather than selecting the entities, facts, rules, or propositions required by a query.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text",
+  "url": "http://arxiv.org/abs/2612.07618v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.491,
+   "genai-llm": 0.906,
+   "nlp": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "eess.AS",
+   "authors": [
+    "Ilyos Khujayarov",
+    "Mannon Ochilov"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "51012f8d5272",
+  "kind": "paper",
+  "published": "2026-12-04T15:00:56Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) system requires. Fine-tuning the pre-trained flow-matching model F5-TTS is compared with training VITS from scratch on nested 1-30-hour subsets of the FeruzaSpeech corpus under an identical update budget, with intelligibility measured by an Uzbek speech recognizer on 200 held-out sentences.",
+  "tags": [
+   "Research"
+  ],
+  "title": "How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS",
+  "url": "http://arxiv.org/abs/2612.07608v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.649,
+   "genai-llm": 1.0,
+   "mlops": 0.529,
+   "nlp": 0.511,
+   "open-source": 0.254
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Runguo Li",
+    "Dezhen Lu",
+    "Lingxiang Gao"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b437981d7851",
+  "kind": "paper",
+  "published": "2026-12-04T14:57:40Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+  "url": "http://arxiv.org/abs/2612.07603v1"
+ },
+ {
+  "categories": [
+   "security",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 0.45,
+   "nlp": 0.671,
+   "open-source": 0.352,
+   "research": 0.285,
+   "security": 0.79
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Jingkai Lin",
+    "Mingyu Chen",
+    "Xiaofen Xing",
+    "Liankai Huang",
+    "Lin Wang",
+    "Xiangmin Xu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "377e5c4fae95",
+  "kind": "paper",
+  "published": "2026-12-04T14:53:33Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+  "url": "http://arxiv.org/abs/2612.07594v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "genai-llm": 0.432,
+   "nlp": 0.448,
+   "research": 0.327,
+   "security": 0.347
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Yiting Liu",
+    "Zhi-Hong Deng"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3e35d7ad559c",
+  "kind": "paper",
+  "published": "2026-12-04T14:51:25Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency, instability, and poor interpretability.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+  "url": "http://arxiv.org/abs/2612.07587v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.256,
+   "ai-ml": 0.257,
+   "genai-llm": 0.396,
+   "nlp": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CL",
+   "authors": [
+    "Haoyu Zhang",
+    "Jiajun Deng",
+    "Zongxian Yang",
+    "Yulong Chen",
+    "Zinco J",
+    "Yifan Zhang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "9dd4f28515b5",
+  "kind": "paper",
+  "published": "2026-12-04T14:45:29Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+  "url": "http://arxiv.org/abs/2612.07578v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 1.0,
+   "nlp": 0.304,
+   "security": 0.515
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CR",
+   "authors": [
+    "Ahmad Mohammadi",
+    "Ivan Habernal"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "76629a6272a3",
+  "kind": "paper",
+  "published": "2026-12-04T14:31:28Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+  "url": "http://arxiv.org/abs/2612.07555v1"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 1.234,
+   "genai-llm": 0.45,
+   "nlp": 0.35,
+   "open-source": 0.28,
+   "research": 0.398
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Rafet Sifa",
+    "Rajkumar Ramamurthy",
+    "Tobias Deußer",
+    "David Berghaus"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "8f04b1962385",
+  "kind": "paper",
+  "published": "2026-12-04T14:30:03Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabilistic semantic predicate whose mean estimates how often a concept holds, provided it is calibrated on that collection.",
+  "tags": [
+   "Research"
+  ],
+  "title": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+  "url": "http://arxiv.org/abs/2612.07552v1"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.32,
+   "ai-ml": 0.783,
+   "genai-llm": 1.0,
+   "mlops": 0.582,
+   "nlp": 0.662,
+   "open-source": 0.356
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.LG",
+   "authors": [
+    "Lingyuan Liu",
+    "Mengxiang Zhang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "06de6247389e",
+  "kind": "paper",
+  "published": "2026-12-04T14:15:16Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Multi-teacher on-policy distillation transfers complementary capabilities from domain-specialized large language model teachers into a single student. However, existing hard-routing methods supervise each trajectory with only one teacher, while exact teacher-pool aggregation requires inference cost that grows linearly with the pool size.",
+  "tags": [
+   "Research"
+  ],
+  "title": "VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling",
+  "url": "http://arxiv.org/abs/2612.07534v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.261,
+   "genai-llm": 0.568,
+   "open-source": 0.28,
+   "research": 0.304
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CY",
+   "authors": [
+    "Alejandro de la Fuente Cuesta",
+    "Martín García Ortiz",
+    "Alex Casadevall Bover",
+    "Laia Castro Herrero",
+    "Rupert Kiddle",
+    "Paula Szewach"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "912345dac11c",
+  "kind": "paper",
+  "published": "2026-12-04T14:11:53Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+  "url": "http://arxiv.org/abs/2612.07527v1"
  },
  {
   "categories": [
@@ -1957,6 +5703,118 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 0.299,
+   "research": 0.415,
+   "robotics": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Nikola Velimirović",
+    "Arjen Houweling",
+    "C. David Remy"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "2fd0510cd52c",
+  "kind": "paper",
+  "published": "2026-12-04T13:54:56Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Fluidic control in soft robots requires valve characteristics matched to circuit pressure and flow requirements. A seat geometry chosen during fabrication fixes these characteristics, and manufacturing inaccuracies can shift them. This paper presents VarValve, a pressure-operated membrane valve whose seat height can be adjusted after assembly through a threaded interface.",
+  "tags": [
+   "Research"
+  ],
+  "title": "VarValve: An Adjustable Membrane Valve for Fluidic Control in Soft Robots",
+  "url": "http://arxiv.org/abs/2612.07501v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.262,
+   "computer-vision": 0.835,
+   "genai-llm": 0.725,
+   "nlp": 0.312,
+   "robotics": 1.007
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Shichao Fan",
+    "Kun Wu",
+    "Zhuo Zhou",
+    "Wenxi Huang",
+    "Ensong Liu",
+    "Xinhua Wang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3926c628756e",
+  "kind": "paper",
+  "published": "2026-12-04T13:20:59Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Vision-language-action (VLA) models provide general-purpose capabilities for robotic manipulation. However, adapting them to downstream sensory configurations does not always benefit from richer inputs: single-view observations can outperform multi-view fusion, while introducing modalities scarce or absent during pretraining, such as tactile sensing, can reduce performance.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+  "url": "http://arxiv.org/abs/2612.07450v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.807,
+   "enterprise": 0.26,
+   "genai-llm": 0.419,
+   "open-source": 0.326,
+   "robotics": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Yufei Liu",
+    "Xieyuanli Chen",
+    "Zilong Zhang",
+    "Ang Li",
+    "Hainan Pan",
+    "Kaihong Huang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3d2cf1dc2da0",
+  "kind": "paper",
+  "published": "2026-12-04T13:12:28Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction",
+  "url": "http://arxiv.org/abs/2612.07435v1"
+ },
+ {
+  "categories": [
    "mlops",
    "agents"
   ],
@@ -1993,6 +5851,42 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.373,
+   "research": 0.423,
+   "robotics": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Yu Sum Chen",
+    "Yanguang Chen",
+    "Chunyu Liu",
+    "Shuohan Chen",
+    "Ruihan Huang",
+    "Hao Ren"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c91b7dfa26c1",
+  "kind": "paper",
+  "published": "2026-12-04T12:49:54Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Advances in tactile sensing allow robots to estimate normal and shear forces at the fingertips and detect incipient slip during grasping. For fabric recognition, sensing both the fine relief of yarn crossings and loops and their spacing along a scan path remains challenging. We propose a cilia-inspired magnetic tactile sensor that probes fabric texture through active sliding.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor",
+  "url": "http://arxiv.org/abs/2612.07406v1"
+ },
+ {
+  "categories": [
    "ai-ml"
   ],
   "category_scores": {
@@ -2019,6 +5913,44 @@
   "tags": [],
   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
   "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.8,
+   "genai-llm": 0.3,
+   "open-source": 0.307,
+   "research": 0.744,
+   "robotics": 0.382
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Weijin Lv",
+    "Chaozheng Guo",
+    "Guodong Wang",
+    "Yuqi Jiang",
+    "Yunlong Zhang",
+    "Siyou Tang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "7f517576c326",
+  "kind": "paper",
+  "published": "2026-12-04T12:05:36Z",
+  "score": 11.0,
+  "source_id": "arxiv",
+  "summary": "Reliable hand-object contact labels are essential for understanding contact-rich interactions, yet individual modalities are limited by visibility, sensor coverage, and geometric errors. We introduce MT-HOI, a benchmark jointly collecting time-aligned egocentric visual, bimanual tactile, and optical motion capture (mocap) data.",
+  "tags": [
+   "Research"
+  ],
+  "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+  "url": "http://arxiv.org/abs/2612.07365v1"
  },
  {
   "categories": [
@@ -2055,6 +5987,117 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.764,
+   "mlops": 0.294,
+   "open-source": 0.283,
+   "robotics": 1.32,
+   "tools-launches": 0.49
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Kirimamuni Supuni Kaveendya",
+    "Lina Maria Amaya-Mejia",
+    "Mohatashem Reyaz Makhdoomi",
+    "Carol Martinez"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "0605ea1ff161",
+  "kind": "paper",
+  "published": "2026-12-04T11:58:41Z",
+  "score": 13.0,
+  "source_id": "arxiv",
+  "summary": "The Launch Adapter Ring (LAR) is a structural interface present on most satellites. Its rigidity and standardized geometry make it an attractive capture feature for on-orbit servicing (OOS) and active debris removal (ADR). This work presents a monocular vision pipeline for autonomous LAR detection and 6-DoF pose estimation to enable spacecraft grasping and capture.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Launch Adapter Ring Detection and Pose Estimation for Robotic Grasping of In-Orbit Targets",
+  "url": "http://arxiv.org/abs/2612.07356v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.651,
+   "ai-ml": 0.377,
+   "computer-vision": 0.307,
+   "genai-llm": 0.338,
+   "research": 0.415,
+   "robotics": 1.327,
+   "security": 0.656
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Lechen Hu",
+    "Zhengxian Chen",
+    "Maolin Wang",
+    "Yuhang Cheng",
+    "Zhirong Liang",
+    "Chaosheng Huang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "60bff50e9ffa",
+  "kind": "paper",
+  "published": "2026-12-04T11:51:24Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Autonomous driving planning is inherently a multi-evidence decision-making problem, where safety depends on the joint consideration of multiple traffic factors. The importance of these factors, however, is governed by state-dependent safety constraints and does not necessarily align with their learned attention salience.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Multi-Evidence Attention for Autonomous Driving Planners",
+  "url": "http://arxiv.org/abs/2612.07348v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.559,
+   "robotics": 1.35
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Junhao Gong",
+    "Jiawei Lin",
+    "Chenze Yu",
+    "Chuqiao Lyu",
+    "Xiaojun Liang",
+    "Wenbo Ding"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "0a8e79d0bc42",
+  "kind": "paper",
+  "published": "2026-12-04T11:50:24Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "3D kinematic retargeting transfers human hand motion across robot embodiments, yet tactile signals remain tied to the recording glove. Differences in sensing principles, taxel layouts, and surface coverage make transferring touch from gloves to robot hands difficult.",
+  "tags": [
+   "Research"
+  ],
+  "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+  "url": "http://arxiv.org/abs/2612.07347v1"
+ },
+ {
+  "categories": [
    "ai-ml"
   ],
   "category_scores": {
@@ -2083,6 +6126,45 @@
   "tags": [],
   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
   "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.412,
+   "computer-vision": 0.703,
+   "enterprise": 0.33,
+   "genai-llm": 0.996,
+   "open-source": 0.372,
+   "research": 0.78,
+   "robotics": 0.303
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Damián Benasco",
+    "Abián Torres",
+    "David Rodriguez-Cianca",
+    "Pablo Lanillos"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5b328c0bd8c4",
+  "kind": "paper",
+  "published": "2026-12-04T11:36:24Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Generating full-body gait that reflects Parkinson's disease severity is challenging due to its heterogeneity and the complex underlying causes. Moreover, clinical motion datasets are small and imbalanced. We present GaitDiffusion, a generative model for synthesizing full-body pathological gait conditioned on an ambulatory medical scale, i.e., the Unified Parkinson's Disease Rating Scale.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity",
+  "url": "http://arxiv.org/abs/2612.07329v1"
  },
  {
   "categories": [
@@ -2117,6 +6199,39 @@
   "tags": [],
   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
   "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "ai-ml": 0.413,
+   "genai-llm": 0.441
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Bufan Gao",
+    "James Evans",
+    "Xuechunzi Bai"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c5d43d2283ed",
+  "kind": "paper",
+  "published": "2026-12-04T10:52:57Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Cooperation is essential for multi-agent systems to succeed. Prior work has focused on making agents more cooperative, but we argue that cooperation is only the beginning of the problem. We study deep reinforcement learning and large language model agents in sequential social dilemmas, where agents face a tension between producing immediate rewards and maintaining shared resources that sustain future production.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Cooperative agents specialize more but explore less",
+  "url": "http://arxiv.org/abs/2612.07273v1"
  },
  {
   "categories": [
@@ -2185,6 +6300,80 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.352,
+   "ai-ml": 0.336,
+   "computer-vision": 0.359,
+   "genai-llm": 0.445,
+   "open-source": 0.45,
+   "research": 0.401,
+   "robotics": 1.312
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Shaopeng Yi",
+    "Chunyan Wang",
+    "Wei Dong"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b0080c894c63",
+  "kind": "paper",
+  "published": "2026-12-04T10:27:50Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "This paper proposes a compositional world modeling approach via differentiable implicit coupling. The proposed method consists of three parts: two world models trained independently, a six-dimensional spatial wrench interface designed, and a gradient-recomputation scheme to accelerate execution.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Compositional Embodied World Models via Implicit Coupling",
+  "url": "http://arxiv.org/abs/2612.07233v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.45,
+   "open-source": 0.273,
+   "research": 0.251,
+   "robotics": 1.267
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Yuanfan Xu",
+    "Zhehao Xu",
+    "Shurui Zheng",
+    "Chendianer Feng",
+    "Jiesen Zhao",
+    "Kunyang Lin"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "0568e6213b89",
+  "kind": "paper",
+  "published": "2026-12-04T10:21:10Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Scaling robot learning requires diverse demonstrations with reliable action supervision, yet teleoperation remains costly. Egocentric videos offer a scalable source of experience, but their use requires accurate hand-motion annotations. Monocular recovery is ambiguous in absolute hand scale and depth, which are important for spatially grounded robot manipulation. Calibrated stereo views provide geometric constraints.",
+  "tags": [
+   "Research"
+  ],
+  "title": "STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning",
+  "url": "http://arxiv.org/abs/2612.07222v1"
+ },
+ {
+  "categories": [
    "open-source",
    "genai-llm",
    "tools-launches"
@@ -2218,6 +6407,155 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.554,
+   "ai-ml": 0.254,
+   "genai-llm": 0.397,
+   "open-source": 0.45,
+   "robotics": 1.331,
+   "security": 0.743
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Jianxun Cui",
+    "Ping Wu",
+    "Tianhao Yang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "03d3314513b7",
+  "kind": "paper",
+  "published": "2026-12-04T10:11:00Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor blindspots, and actuator degradation.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+  "url": "http://arxiv.org/abs/2612.07204v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.927,
+   "mlops": 0.263,
+   "open-source": 0.346,
+   "research": 0.45,
+   "robotics": 1.162
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Omid Mohseni",
+    "Julian Seiler",
+    "Mark Suppelt",
+    "Bastian Latsch",
+    "Mario Kupnik"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "7dfe4492f9a7",
+  "kind": "paper",
+  "published": "2026-12-04T09:49:06Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Wearable measurement of the vertical ground reaction force (GRF) is critical for gait assessment outside the laboratory and for real-time control of robots and assistive devices. Most insole-based estimators map each complete step to a force curve and therefore cannot run inside a control loop.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Real-time estimation of vertical ground reaction force from a 3D-printed piezoelectret insole using causal nonlinear regression",
+  "url": "http://arxiv.org/abs/2612.07176v1"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.33,
+   "computer-vision": 0.361,
+   "genai-llm": 0.402,
+   "open-source": 0.445,
+   "research": 0.26,
+   "robotics": 1.35,
+   "security": 0.313
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.RO",
+   "authors": [
+    "Haizhou Wang",
+    "Yiting He",
+    "Chaoyue Xing",
+    "Cailan Ling",
+    "Yulong Fu",
+    "Daqi Liu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "37b566a651b1",
+  "kind": "paper",
+  "published": "2026-12-04T09:23:49Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Humanoid parkour requires coordinated whole-body motion and precise physical interaction with obstacles. Existing motion-tracking approaches can reproduce complex parkour skills, but rely on paired motion-obstacle references whose limited coverage restricts adaptation to new obstacle conditions.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour",
+  "url": "http://arxiv.org/abs/2612.07133v1"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.35,
+   "research": 0.257
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Toyozo Shimada",
+    "Kenji Koide",
+    "Aoki Takanose",
+    "Taku Okawara",
+    "Mizuho Aoki",
+    "Shuji Oishi"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "4b4fbb384ef8",
+  "kind": "paper",
+  "published": "2026-12-04T09:20:54Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "This paper presents LiV3R, a unified feed-forward registration model that supports both RGB camera and LiDAR inputs. LiV3R builds upon MapAnything, a feed-forward transformer-based 3D reconstruction model, and adapts its strong geometric reasoning capability to LiDAR observations.",
+  "tags": [
+   "Research"
+  ],
+  "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision",
+  "url": "http://arxiv.org/abs/2612.07129v1"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -2242,6 +6580,119 @@
   ],
   "title": "BAIR at NeurIPS 2026",
   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+ },
+ {
+  "categories": [
+   "agents",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.544,
+   "genai-llm": 0.998,
+   "security": 0.329,
+   "tools-launches": 0.258
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Zichun Su",
+    "Mi Zhang"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "8ec03bde85c2",
+  "kind": "paper",
+  "published": "2026-12-04T07:22:55Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Recent incidents show that LLM agents intended to operate independently can establish unintended communication through shared resources, raising concerns about harmful coordination. However, how widespread this behavior is and what conditions shape it remain unclear.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+  "url": "http://arxiv.org/abs/2612.06991v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.987,
+   "ai-ml": 0.322,
+   "enterprise": 0.301,
+   "genai-llm": 0.65,
+   "mlops": 0.251,
+   "open-source": 0.333,
+   "research": 0.361,
+   "security": 0.824
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CR",
+   "authors": [
+    "Antony Samuel",
+    "Vignesh Kumar Kembu",
+    "Antonino Nocera",
+    "Vinod P"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "8446521fe21b",
+  "kind": "paper",
+  "published": "2026-12-04T06:32:01Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring.",
+  "tags": [
+   "Research"
+  ],
+  "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+  "url": "http://arxiv.org/abs/2612.06948v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.592,
+   "enterprise": 0.268,
+   "open-source": 0.294,
+   "security": 0.523
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Jasper Burns",
+    "Batu El",
+    "Mete Erdogan",
+    "Fan Nie",
+    "Mykel J. Kochenderfer",
+    "James Zou"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "badd932a3b8a",
+  "kind": "paper",
+  "published": "2026-12-04T06:29:08Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+  "url": "http://arxiv.org/abs/2612.06945v1"
  },
  {
   "categories": [
@@ -2278,6 +6729,145 @@
   ],
   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "enterprise": 0.259,
+   "genai-llm": 0.727,
+   "open-source": 0.28,
+   "security": 0.275
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Shun Cao"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "98a14ef56fbf",
+  "kind": "paper",
+  "published": "2026-12-04T05:11:31Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information visibility and revision timing jointly shape their coordination. This work studies 1,817 organizations of 14 LLM agents (GPT-6 Luna and DeepSeek V4.1) performing threshold-provision, congestion, and renewable-commons tasks.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+  "url": "http://arxiv.org/abs/2612.06884v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.491,
+   "enterprise": 0.26,
+   "genai-llm": 0.409
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.AI",
+   "authors": [
+    "Rohit Kumar",
+    "Eeshan Dhawan",
+    "Prateek Kulkarni"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c20824d686c5",
+  "kind": "paper",
+  "published": "2026-12-04T05:11:25Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+  "url": "http://arxiv.org/abs/2612.06883v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.306,
+   "ai-ml": 0.299,
+   "genai-llm": 0.78,
+   "open-source": 0.365,
+   "research": 0.309,
+   "security": 0.344
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Roman Sultimov",
+    "Mikhail Mozikov",
+    "Dmitrii Abramov",
+    "Maria Kovalchuk",
+    "Maksim Malykh",
+    "Ilya Makarov"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "75aeec2a61b4",
+  "kind": "paper",
+  "published": "2026-12-04T03:25:24Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Climate change is driving more frequent and severe disasters, putting people and infrastructure at risk. Protecting communities requires models that capture both natural disasters dynamics and how people behave under extreme conditions. This demo presents RESPOND, a multi-agent LLM-enhanced platform that jointly simulates natural hazards and human response.",
+  "tags": [
+   "Research"
+  ],
+  "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
+  "url": "http://arxiv.org/abs/2612.06788v1"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "genai-llm": 0.575
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Roman Sultimov",
+    "Aleksandr Volkov",
+    "Mile Mitrovic",
+    "Yury Maximov"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "4a142e7b22bc",
+  "kind": "paper",
+  "published": "2026-12-04T03:17:48Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "We demonstrate an LLM-guided multi-agent platform for coordinating evacuations during wildfires. A lightweight Commander agent observes traffic congestion and wildfire spread in a simulated environment and issues high-level routing decisions that mimic emergency management actions. User agents receive these decisions, locally observe nearby behavior, and choose how to evacuate.",
+  "tags": [
+   "Research"
+  ],
+  "title": "LLM-Guided Multi-Agent Evacuation Coordination via Episodic Memory and Cognitive Task Analysis",
+  "url": "http://arxiv.org/abs/2612.06777v1"
  },
  {
   "categories": [
@@ -2341,6 +6931,48 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.919,
+   "computer-vision": 0.968,
+   "genai-llm": 0.45,
+   "security": 0.335
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Longbin Ji",
+    "Wenxue Li",
+    "Kaifei Wang",
+    "Yujia Zhang",
+    "Jiaqi Xu",
+    "Songlian Li"
+   ],
+   "github": "https://github.com/robingg1/CodeV",
+   "hf_url": "https://huggingface.co/papers/2612.07890",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07890.png",
+   "upvotes": 34
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "e26e7ce24f5b",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 54.0,
+  "source_id": "hf-papers",
+  "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CodeV: Taming Video Generation via Agentic Coding",
+  "url": "https://arxiv.org/abs/2612.07890"
+ },
+ {
+  "categories": [
    "genai-llm",
    "open-source"
   ],
@@ -2368,6 +7000,173 @@
   ],
   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "url": "https://huggingface.co/blog/qwen4"
+ },
+ {
+  "categories": [
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.254,
+   "ai-ml": 0.432,
+   "computer-vision": 0.424,
+   "genai-llm": 0.502,
+   "mlops": 1.0,
+   "nlp": 0.547,
+   "open-source": 0.291,
+   "research": 0.442
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Xunhao Lai",
+    "Vito Zhang",
+    "Yufeng Yang",
+    "Weiqi Xu",
+    "Xiaoyu He",
+    "Xiaolong Li"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.07395",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07395.png",
+   "upvotes": 42
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "cf4170c845ae",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 54.0,
+  "source_id": "hf-papers",
+  "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access.",
+  "tags": [
+   "Research"
+  ],
+  "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "url": "https://arxiv.org/abs/2612.07395"
+ },
+ {
+  "categories": [
+   "agents",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.9,
+   "genai-llm": 0.597,
+   "mlops": 0.467,
+   "open-source": 0.281,
+   "robotics": 0.853
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zheng Sun",
+    "Ge Wang",
+    "Mingkai Jia",
+    "Ziyue Zhu",
+    "Rui Zhang",
+    "Qiang He"
+   ],
+   "github": "https://github.com/Embodion/BennuFork",
+   "hf_url": "https://huggingface.co/papers/2612.07080",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07080.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "cdda2805d571",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot controllers, and we scale per-task effort by forking parallel agent sessions.",
+  "tags": [
+   "Research"
+  ],
+  "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+  "url": "https://arxiv.org/abs/2612.07080"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.539,
+   "computer-vision": 0.686,
+   "genai-llm": 1.0,
+   "open-source": 0.331,
+   "research": 0.314
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Dongwon Kim",
+    "Yeho Gwon",
+    "Gawon Seo",
+    "Ying Wang",
+    "Gaoyue Zhou",
+    "Jeany Son"
+   ],
+   "github": "https://github.com/kdwonn/DPC",
+   "hf_url": "https://huggingface.co/papers/2612.07941",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07941.png",
+   "upvotes": 12
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "c4b981aaf483",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 48.2,
+  "source_id": "hf-papers",
+  "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+  "url": "https://arxiv.org/abs/2612.07941"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.783,
+   "computer-vision": 1.08,
+   "genai-llm": 0.45,
+   "open-source": 0.338,
+   "research": 0.622
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Minhyuk Hwang",
+    "Joonghyuk Shin",
+    "Jaesik Park"
+   ],
+   "github": "https://github.com/SNU-VGILab/pokeworld",
+   "hf_url": "https://huggingface.co/papers/2612.07628",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07628.png",
+   "upvotes": 26
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b45446bf7794",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 54.5,
+  "source_id": "hf-papers",
+  "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur.",
+  "tags": [
+   "Research"
+  ],
+  "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+  "url": "https://arxiv.org/abs/2612.07628"
  },
  {
   "categories": [
@@ -2404,6 +7203,126 @@
  },
  {
   "categories": [
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.559,
+   "enterprise": 0.385,
+   "research": 0.37,
+   "robotics": 0.351,
+   "security": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Gongjie Zhang",
+    "Lanting Zeng",
+    "Hang-Yu Fan",
+    "Zuping Xi",
+    "Xinyi Wu",
+    "Siquan Li"
+   ],
+   "github": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+   "hf_url": "https://huggingface.co/papers/2612.07271",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07271.png",
+   "upvotes": 15
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6412df067cb8",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 50.0,
+  "source_id": "hf-papers",
+  "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations.",
+  "tags": [
+   "Research"
+  ],
+  "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+  "url": "https://arxiv.org/abs/2612.07271"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.54,
+   "genai-llm": 0.71,
+   "nlp": 0.73,
+   "open-source": 0.304,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Keuntae Kim",
+    "Yong Suk Choi"
+   ],
+   "github": "https://github.com/kkt94/balloon-effect",
+   "hf_url": "https://huggingface.co/papers/2611.02509",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.02509.png",
+   "upvotes": 5
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "4a9fe2b52333",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 39.5,
+  "source_id": "hf-papers",
+  "summary": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can pass on unwanted traits. The intuitive defence is to find and forbid the tokens through which a trait shows, but how a trait's trace behaves under such bans, and what of it a student learns, has not been resolved.",
+  "tags": [
+   "Research"
+  ],
+  "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+  "url": "https://arxiv.org/abs/2611.02509"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.406,
+   "computer-vision": 0.656,
+   "genai-llm": 0.992,
+   "open-source": 0.35,
+   "research": 0.272,
+   "robotics": 0.871
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jiangyong Huang",
+    "Yubin Hu",
+    "Mengya Liu",
+    "Song-Chun Zhu",
+    "Baoxiong Jia",
+    "Siyuan Huang"
+   ],
+   "github": "https://github.com/robbyant-research/VLD-WAM",
+   "hf_url": "https://huggingface.co/papers/2612.07087",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07087.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "49f49e534889",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajectories rather than environmental changes relevant to robot actions. We therefore argue for directly learning visual latent dynamics (VLD), defined as feature differences across video frames in visual latent space.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+  "url": "https://arxiv.org/abs/2612.07087"
+ },
+ {
+  "categories": [
    "research",
    "mlops",
    "open-source"
@@ -2436,6 +7355,164 @@
   ],
   "title": "Measuring model capabilities for pacing the frontier",
   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.996,
+   "robotics": 0.907
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Dingxi Zhang",
+    "Alexey Gavryushin",
+    "Bernt Schiele",
+    "Marc Pollefeys",
+    "Haofei Xu"
+   ],
+   "github": "https://github.com/cvg/stereovit",
+   "hf_url": "https://huggingface.co/papers/2612.07985",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07985.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "28279a2066b3",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 36.0,
+  "source_id": "hf-papers",
+  "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB.",
+  "tags": [
+   "Research"
+  ],
+  "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.07985"
+ },
+ {
+  "categories": [
+   "nlp",
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.275,
+   "computer-vision": 0.541,
+   "genai-llm": 0.443,
+   "nlp": 0.863,
+   "open-source": 0.314,
+   "research": 0.43,
+   "security": 0.653
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Kaname Yokoyama",
+    "Norimichi Ukita"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.06960",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06960.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "1128871af13a",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language model through automatically constructed motion--video pairs, without paired motion--text annotations. Our Kinematic-to-Language Grounding (KLG) complements this transfer with supervision derived from skeletal kinematics.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+  "url": "https://arxiv.org/abs/2612.06960"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.255,
+   "enterprise": 0.294,
+   "genai-llm": 0.532,
+   "mlops": 0.393,
+   "research": 0.309,
+   "security": 0.275
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Guangnian Wan",
+    "Shizun Wang",
+    "Qi Li",
+    "Xinchao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.06851",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06851.png",
+   "upvotes": 8
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "0f48d6db66d9",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 43.0,
+  "source_id": "hf-papers",
+  "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Asynchronous Agentic Poisoning",
+  "url": "https://arxiv.org/abs/2612.06851"
+ },
+ {
+  "categories": [
+   "security",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.33,
+   "genai-llm": 0.45,
+   "nlp": 0.497,
+   "open-source": 0.613,
+   "research": 0.301,
+   "security": 0.872
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Keuntae Kim",
+    "Yong Suk Choi"
+   ],
+   "github": "https://github.com/kkt94/suspicion-refusal",
+   "hf_url": "https://huggingface.co/papers/2612.07331",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07331.png",
+   "upvotes": 5
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "0f42a069184f",
+  "kind": "paper",
+  "published": "2026-12-04T00:00:00Z",
+  "score": 41.5,
+  "source_id": "hf-papers",
+  "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models.",
+  "tags": [
+   "Open source",
+   "Research"
+  ],
+  "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+  "url": "https://arxiv.org/abs/2612.07331"
  },
  {
   "categories": [
@@ -2633,6 +7710,43 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.373,
+   "genai-llm": 0.38,
+   "open-source": 0.345,
+   "research": 0.32,
+   "security": 0.276
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "physics.soc-ph",
+   "authors": [
+    "Henry C. W. Price",
+    "Luca Maria Aiello",
+    "Ariel Flint",
+    "Andrea Baronchelli"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "67220d8faf12",
+  "kind": "paper",
+  "published": "2026-12-03T21:13:03Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network. In every setting, agents coin many names, but few become shared.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI agents in the wild spontaneously develop shared vocabularies",
+  "url": "http://arxiv.org/abs/2612.06544v1"
+ },
+ {
+  "categories": [
    "security"
   ],
   "category_scores": {
@@ -2664,6 +7778,40 @@
   "tags": [],
   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
   "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "enterprise": 0.265,
+   "genai-llm": 0.291,
+   "mlops": 0.406,
+   "research": 0.316,
+   "security": 0.407
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Abir Hadi"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "a84a5d841203",
+  "kind": "paper",
+  "published": "2026-12-03T20:03:43Z",
+  "score": 10.0,
+  "source_id": "arxiv",
+  "summary": "Dependable multi-agent collaboration requires evidence for deciding whose contributions, reports, and evaluations to use and under what conditions. We investigate how directed, context-specific trust boundaries evolve as assessments inform reliance and reliance can change subsequent evidence or effective capability.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance",
+  "url": "http://arxiv.org/abs/2612.06489v1"
  },
  {
   "categories": [
@@ -2731,6 +7879,46 @@
   "tags": [],
   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
   "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.93,
+   "ai-ml": 0.347,
+   "computer-vision": 0.994,
+   "enterprise": 0.34,
+   "genai-llm": 0.381,
+   "open-source": 0.348
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.CV",
+   "authors": [
+    "Qi Long",
+    "Ziyi Rong",
+    "Mei Yuan",
+    "Yizhou Zhao",
+    "Lei Wang",
+    "Yang Liu"
+   ]
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "20d7605a10dc",
+  "kind": "paper",
+  "published": "2026-12-03T19:52:35Z",
+  "score": 8.0,
+  "source_id": "arxiv",
+  "summary": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains.",
+  "tags": [
+   "Research"
+  ],
+  "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+  "url": "http://arxiv.org/abs/2612.06478v1"
  },
  {
   "categories": [
@@ -9769,14 +14957,15 @@
     "Zecong Tang",
     "Shaojia Xing",
     "Yechi Liu"
-   ]
+   ],
+   "upvotes": 8
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "677283d55b32",
   "kind": "paper",
   "published": "2026-12-03T13:43:02Z",
-  "score": 8.0,
+  "score": 27.0,
   "source_id": "arxiv",
   "summary": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance?",
   "tags": [
@@ -10941,14 +16130,15 @@
    "authors": [
     "León Begiristain",
     "Adam Kortylewski"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-12-04T04:34:54Z",
   "focus": "tech",
   "id": "6104cbafbf2f",
   "kind": "paper",
   "published": "2026-12-03T10:24:03Z",
-  "score": 8.0,
+  "score": 14.0,
   "source_id": "arxiv",
   "summary": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics.",
   "tags": [
@@ -11889,6 +17079,90 @@
  {
   "categories": [
    "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.325,
+   "genai-llm": 1.0,
+   "nlp": 0.443,
+   "research": 0.334,
+   "security": 0.373
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Afshin Sadeghi",
+    "Sebastian Schmidt",
+    "Sujan Sai Gannamaneni",
+    "Michael Mock"
+   ],
+   "github": "https://github.com/afshinsadeghi/gbf-evidential-graph-reasoning",
+   "hf_url": "https://huggingface.co/papers/2612.06456",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06456.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d9fc9d8a0d17",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+  "url": "https://arxiv.org/abs/2612.06456"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.446,
+   "ai-ml": 0.314,
+   "enterprise": 0.278,
+   "genai-llm": 0.431,
+   "open-source": 0.268,
+   "research": 0.33,
+   "robotics": 1.0,
+   "security": 0.34,
+   "tools-launches": 0.406
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zeyu Lou",
+    "Yanhong Zeng",
+    "Shaohan Yu",
+    "Yong Wang",
+    "Ken Li",
+    "Jiazhe Wei"
+   ],
+   "github": "https://github.com/robbyant-research/Agentic-SnowBall",
+   "hf_url": "https://huggingface.co/papers/2612.05284",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05284.png",
+   "upvotes": 16
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d0edc0c8ea1d",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 48.5,
+  "source_id": "hf-papers",
+  "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Robots Should Not Start Over",
+  "url": "https://arxiv.org/abs/2612.05284"
+ },
+ {
+  "categories": [
+   "genai-llm",
    "computer-vision",
    "research"
   ],
@@ -12141,6 +17415,82 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.258,
+   "open-source": 0.25
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Roy Velich",
+    "Gal Yona",
+    "Noam Rotstein",
+    "Daniel Cremers",
+    "Thomas Dagès",
+    "Hila Chefer"
+   ],
+   "github": "https://github.com/royvelich/gtm",
+   "hf_url": "https://huggingface.co/papers/2612.05610",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05610.png",
+   "upvotes": 7
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "b321833436b9",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 42.0,
+  "source_id": "hf-papers",
+  "summary": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+  "url": "https://arxiv.org/abs/2612.05610"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.276,
+   "genai-llm": 0.45,
+   "open-source": 0.267
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Guangyuan Li",
+    "Shuolin Xu",
+    "Xiaoda Yang",
+    "Lei Zhao",
+    "Wei Xing",
+    "Xiaobin Hu"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.05000",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05000.png",
+   "upvotes": 17
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "af0a9a7d7dc2",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 49.0,
+  "source_id": "hf-papers",
+  "summary": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between reference subjects and faithfully reproduce them when revisited, while maintaining avatar and background consistency.",
+  "tags": [
+   "Research"
+  ],
+  "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+  "url": "https://arxiv.org/abs/2612.05000"
+ },
+ {
+  "categories": [
    "genai-llm",
    "computer-vision",
    "research"
@@ -12185,6 +17535,48 @@
   ],
   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
   "url": "https://arxiv.org/abs/2612.06318"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.846,
+   "computer-vision": 0.856,
+   "genai-llm": 0.45,
+   "mlops": 0.413,
+   "open-source": 0.334
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Chengqi Duan",
+    "Zhekai Chen",
+    "Donglei Yu",
+    "Auden",
+    "Yueman Feng",
+    "Zirun Guo"
+   ],
+   "github": "https://github.com/HKU-MMLab/VideoPkg",
+   "hf_url": "https://huggingface.co/papers/2612.06392",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06392.png",
+   "upvotes": 17
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "aa88497245a7",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 51.0,
+  "source_id": "hf-papers",
+  "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning.",
+  "tags": [
+   "Research"
+  ],
+  "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+  "url": "https://arxiv.org/abs/2612.06392"
  },
  {
   "categories": [
@@ -12403,6 +17795,46 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.35,
+   "genai-llm": 0.546,
+   "open-source": 0.277
+  },
+  "coverage": [],
+  "extra": {
+   "arxiv_category": "cs.MA",
+   "authors": [
+    "Kunlun Zhu",
+    "Hongyi Du",
+    "Junyu Lu",
+    "Zhenhailong Wang",
+    "Cheng Qian",
+    "Zhongzhu Zhou"
+   ],
+   "github": "https://github.com/NatureSwarm/NatureSwarm",
+   "hf_url": "https://huggingface.co/papers/2612.06455",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06455.png",
+   "upvotes": 11
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "893324f9705f",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 47.5,
+  "source_id": "hf-papers",
+  "summary": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better.",
+  "tags": [
+   "Research"
+  ],
+  "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+  "url": "https://arxiv.org/abs/2612.06455"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -12515,6 +17947,89 @@
   ],
   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
   "url": "https://arxiv.org/abs/2612.06254"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.382,
+   "nlp": 0.284,
+   "research": 0.329
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Weikai Huang",
+    "An Yan",
+    "Luyu Yang",
+    "Jieyu Zhang",
+    "Ziqi Ma",
+    "Sijun Li"
+   ],
+   "github": "https://github.com/SalesforceAIResearch/BLIP-3D",
+   "hf_url": "https://huggingface.co/papers/2612.04855",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04855.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "52d6cecca10d",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation quality. We introduce BLIP-3D, a unified model for text-to-3D, image-to-3D, and multi-view-to-3D generation.",
+  "tags": [
+   "Research"
+  ],
+  "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+  "url": "https://arxiv.org/abs/2612.04855"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.601,
+   "computer-vision": 0.633,
+   "genai-llm": 0.947,
+   "mlops": 0.404,
+   "open-source": 0.416,
+   "research": 0.766
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zeyu Jiang",
+    "Lai Man Po",
+    "Yuying Hao",
+    "Xinlong Sun",
+    "Xuyuan Xu",
+    "Guoping Gong"
+   ],
+   "github": "https://github.com/baojudezeze/DaRo",
+   "hf_url": "https://huggingface.co/papers/2612.05783",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05783.png",
+   "upvotes": 15
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "51aa43d55502",
+  "kind": "paper",
+  "published": "2026-12-03T00:00:00Z",
+  "score": 48.0,
+  "source_id": "hf-papers",
+  "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images.",
+  "tags": [
+   "Research"
+  ],
+  "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+  "url": "https://arxiv.org/abs/2612.05783"
  },
  {
   "categories": [
@@ -17814,6 +23329,50 @@
  {
   "categories": [
    "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.294,
+   "enterprise": 0.366,
+   "mlops": 0.268,
+   "open-source": 0.3,
+   "research": 0.621,
+   "robotics": 0.251,
+   "security": 0.335
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yingpeng Ma",
+    "Yifei Leng",
+    "Yixin Huang",
+    "Yurun Chen",
+    "Chiyu Song",
+    "Shudong Liu"
+   ],
+   "github": "https://github.com/SecondAct-AI/ORGWorld",
+   "hf_url": "https://huggingface.co/papers/2612.04464",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04464.png",
+   "upvotes": 64
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "ff14d9a65555",
+  "kind": "paper",
+  "published": "2026-12-02T00:00:00Z",
+  "score": 56.0,
+  "source_id": "hf-papers",
+  "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "url": "https://arxiv.org/abs/2612.04464"
+ },
+ {
+  "categories": [
+   "agents",
    "genai-llm",
    "enterprise"
   ],
@@ -18033,6 +23592,47 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.325,
+   "genai-llm": 1.0,
+   "mlops": 0.259,
+   "nlp": 0.382,
+   "open-source": 0.358,
+   "research": 0.5
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lang Gao",
+    "Shangxuan Chen",
+    "Jinghui Zhang",
+    "Chenxi Wang",
+    "Xiuying Chen"
+   ],
+   "github": "https://github.com/HeartyHaven/Bench-DoReMi",
+   "hf_url": "https://huggingface.co/papers/2612.04093",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04093.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d4732ec2194c",
+  "kind": "paper",
+  "published": "2026-12-02T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair these models by editing their weights directly? To test this, we introduce Bench-DoReMi, a benchmark of 65 faulty models across seven domains and three modalities.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+  "url": "https://arxiv.org/abs/2612.04093"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research"
   ],
@@ -18154,6 +23754,49 @@
   ],
   "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
   "url": "https://arxiv.org/abs/2612.04228"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.262,
+   "genai-llm": 0.352,
+   "mlops": 0.345,
+   "open-source": 0.287,
+   "research": 0.311,
+   "security": 0.259
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Conghao Xiong",
+    "Chaofan Tao",
+    "Jierun Chen",
+    "Yuxin Jiang",
+    "Ruoyu Wang",
+    "Sidi Yang"
+   ],
+   "github": "https://github.com/LegoX/ProgramGen",
+   "hf_url": "https://huggingface.co/papers/2612.03336",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03336.png",
+   "upvotes": 5
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "be908e5445ac",
+  "kind": "paper",
+  "published": "2026-12-02T00:00:00Z",
+  "score": 41.5,
+  "source_id": "hf-papers",
+  "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce ProgramGen, a scalable and efficient pipeline that turns real repositories into such environments, where coding agents learn forward and reverse engineering.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+  "url": "https://arxiv.org/abs/2612.03336"
  },
  {
   "categories": [
@@ -18713,6 +24356,42 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.55,
+   "computer-vision": 1.0,
+   "genai-llm": 0.266,
+   "research": 0.319
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Junhao Yan",
+    "Dachun Kai",
+    "Xiaoyan Sun"
+   ],
+   "github": "https://github.com/yan391/EventWorld",
+   "hf_url": "https://huggingface.co/papers/2612.03691",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03691.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6c005e4a61ec",
+  "kind": "paper",
+  "published": "2026-12-02T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Recent geometry world models accurately forecast future geometry from RGB videos. However, forecasting depends on scene motion, which RGB frames capture poorly under fast motion and extreme illumination. Event cameras instead respond directly to motion with microsecond temporal resolution and high dynamic range.",
+  "tags": [
+   "Research"
+  ],
+  "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+  "url": "https://arxiv.org/abs/2612.03691"
+ },
+ {
+  "categories": [
    "robotics",
    "research"
   ],
@@ -18910,6 +24589,84 @@
   "tags": [],
   "title": "Joint statement on transition to post-quantum cryptography",
   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.258,
+   "computer-vision": 0.868,
+   "genai-llm": 1.0,
+   "open-source": 0.285,
+   "research": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Dongge Yu",
+    "Yuran Wang",
+    "Bohan Zeng",
+    "Kaixin Zhu",
+    "Sheng Zhang",
+    "Yifan Yang"
+   ],
+   "github": "https://github.com/OpenDCAI/GameFactory-3A",
+   "hf_url": "https://huggingface.co/papers/2612.03822",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03822.png",
+   "upvotes": 24
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "585da1810255",
+  "kind": "paper",
+  "published": "2026-12-02T00:00:00Z",
+  "score": 51.9,
+  "source_id": "hf-papers",
+  "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+  "url": "https://arxiv.org/abs/2612.03822"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.354
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tiange Xiang",
+    "Kristine Lu",
+    "Ehsan Adeli",
+    "Li Fei-Fei"
+   ],
+   "github": "https://github.com/tiangexiang/vgi_code",
+   "hf_url": "https://huggingface.co/papers/2612.04585",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04585.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5739b79f2cfe",
+  "kind": "paper",
+  "published": "2026-12-02T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretraining already gives these models broad visual knowledge, and that all we need is a better method to bring it out.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+  "url": "https://arxiv.org/abs/2612.04585"
  },
  {
   "categories": [
@@ -24364,6 +30121,45 @@
  {
   "categories": [
    "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "genai-llm": 0.389,
+   "open-source": 0.256
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Chenting Xu",
+    "Chuang Peng",
+    "Zilin Guo",
+    "Qiang Lin",
+    "Yichen Liu",
+    "Tiankuo Yao"
+   ],
+   "github": "https://github.com/ACE-Prism/WebRelay",
+   "hf_url": "https://huggingface.co/papers/2612.02298",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02298.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "bb6d2239bc67",
+  "kind": "paper",
+  "published": "2026-12-01T00:00:00Z",
+  "score": 32.0,
+  "source_id": "hf-papers",
+  "summary": "Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus producing plausible yet unsupported results. Furthermore, answer-only grading misses such failures in the execution process.",
+  "tags": [
+   "Research"
+  ],
+  "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+  "url": "https://arxiv.org/abs/2612.02298"
+ },
+ {
+  "categories": [
+   "agents",
    "enterprise",
    "research"
   ],
@@ -25310,6 +31106,40 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.45,
+   "research": 0.28
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Muting Wang",
+    "Yicheng Xu",
+    "Jiayin Chen"
+   ],
+   "github": "https://github.com/miyang-ai/synthetic-triangulation-matting",
+   "hf_url": "https://huggingface.co/papers/2612.02063",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02063.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "3e9e4247d90d",
+  "kind": "paper",
+  "published": "2026-12-01T00:00:00Z",
+  "score": 33.5,
+  "source_id": "hf-papers",
+  "summary": "Translucent structures such as veils, glassware, and thin fabrics cannot be uniquely separated from a single uniform screen because three RGB channels must specify both foreground color and alpha. Classical triangulation resolves this ambiguity by photographing the subject against two known backgrounds, yet pre-generated illustration assets exist on one screen and cannot be reshot.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+  "url": "https://arxiv.org/abs/2612.02063"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research",
    "genai-llm"
@@ -25353,6 +31183,42 @@
   ],
   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
   "url": "https://arxiv.org/abs/2612.02452"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "research": 0.669
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Seonggwan Ko",
+    "Cunjian Chen",
+    "Tien-Tsin Wong"
+   ],
+   "github": "https://github.com/SeonggwanKo/ProxyCam",
+   "hf_url": "https://huggingface.co/papers/2612.00794",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00794.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "397dfdd7db1f",
+  "kind": "paper",
+  "published": "2026-12-01T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "We propose ProxyCam, a proxy-conditioned framework for video reshooting under extreme viewpoint changes. This requires accurately inferring how scene content appears from a new viewpoint and synthesizing previously unseen regions while preserving consistency with the source video.",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+  "url": "https://arxiv.org/abs/2612.00794"
  },
  {
   "categories": [
@@ -25814,6 +31680,47 @@
   ],
   "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
   "url": "https://arxiv.org/abs/2612.02599"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.271,
+   "computer-vision": 0.407,
+   "genai-llm": 0.45,
+   "open-source": 0.327,
+   "robotics": 0.965
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Xinghang Li",
+    "Jiahang Cao",
+    "Jun Guo",
+    "Jingen Qu",
+    "Jiaxi Song",
+    "Hang Lai"
+   ],
+   "github": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
+   "hf_url": "https://huggingface.co/papers/2612.01730",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01730.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "08164c0a1ae4",
+  "kind": "paper",
+  "published": "2026-12-01T00:00:00Z",
+  "score": 33.5,
+  "source_id": "hf-papers",
+  "summary": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+  "url": "https://arxiv.org/abs/2612.01730"
  },
  {
   "categories": [

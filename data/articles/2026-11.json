@@ -4299,6 +4299,42 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.273,
+   "computer-vision": 0.45,
+   "genai-llm": 0.359,
+   "open-source": 0.445,
+   "research": 0.757,
+   "robotics": 0.376
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Scott Baldridge",
+    "Paul Kirk"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.00541",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00541.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "e5780a514aa3",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Let B denote the simply connected minimal symplectic closed 4-manifold homeomorphic to CP^2#2mathbb{CP}^2 constructed in arXiv:2608.21997. We show that B contains a square-zero genus-two symplectic surface Σ with trivial normal bundle and simply connected complement.",
+  "tags": [
+   "Research"
+  ],
+  "title": "A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement",
+  "url": "https://arxiv.org/abs/2612.00541"
+ },
+ {
+  "categories": [
    "enterprise",
    "security"
   ],
@@ -4369,6 +4405,46 @@
   ],
   "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
   "url": "https://arxiv.org/abs/2611.41228"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.296,
+   "computer-vision": 0.329,
+   "genai-llm": 0.348,
+   "open-source": 0.266,
+   "robotics": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Angyuan Ma",
+    "Boyuan Wang",
+    "Bingyao Yu",
+    "Chaojun Ni",
+    "Fengnian Zhang",
+    "Guan Huang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.40739",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40739.png",
+   "upvotes": 13
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "d8e427485243",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 46.8,
+  "source_id": "hf-papers",
+  "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+  "url": "https://arxiv.org/abs/2611.40739"
  },
  {
   "categories": [
@@ -10920,6 +10996,49 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.424,
+   "ai-ml": 0.367,
+   "genai-llm": 0.344,
+   "open-source": 0.265,
+   "research": 0.309,
+   "robotics": 1.0,
+   "security": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Ahmet Berke Gokmen",
+    "Atakan Topcu",
+    "Fiona Ryan",
+    "Yutong Bai",
+    "Sergey Levine",
+    "Trevor Darrell"
+   ],
+   "github": "https://github.com/berkegokmen1/contrastive-direction-steering",
+   "hf_url": "https://huggingface.co/papers/2611.39249",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.39249.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "de821d96a11e",
+  "kind": "paper",
+  "published": "2026-11-29T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+  "url": "https://arxiv.org/abs/2611.39249"
+ },
+ {
+  "categories": [
    "genai-llm",
    "research"
   ],
@@ -12459,6 +12578,44 @@
  {
   "categories": [
    "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.25,
+   "computer-vision": 0.965,
+   "genai-llm": 0.45,
+   "mlops": 0.31,
+   "nlp": 0.449,
+   "open-source": 0.347
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Patricia Stöhr",
+    "Hannah Kniesel",
+    "Timo Ropinski"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38708",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38708.png",
+   "upvotes": 9
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "97798c4398e0",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 45.9,
+  "source_id": "hf-papers",
+  "summary": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads).",
+  "tags": [
+   "Research"
+  ],
+  "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2611.38708"
+ },
+ {
+  "categories": [
+   "computer-vision",
    "robotics",
    "research"
   ],
@@ -12562,6 +12719,43 @@
  },
  {
   "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.261,
+   "genai-llm": 0.45,
+   "nlp": 0.918
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jack Yu",
+    "Jiangtao Hu",
+    "Jamie",
+    "Leo Fung",
+    "Zhao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38824",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38824.png",
+   "upvotes": 14
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6e9a74ac7c79",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 47.4,
+  "source_id": "hf-papers",
+  "summary": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech limits joint speech-motion context modeling, while training only on reference motion histories leaves generators unprepared for their own prediction errors.",
+  "tags": [
+   "Research"
+  ],
+  "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+  "url": "https://arxiv.org/abs/2611.38824"
+ },
+ {
+  "categories": [
    "research",
    "security"
   ],
@@ -12644,6 +12838,43 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.797,
+   "computer-vision": 0.343,
+   "genai-llm": 1.0,
+   "nlp": 0.287
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Leo Fung",
+    "Jamie",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38624",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38624.png",
+   "upvotes": 14
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "461b114d4868",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 47.4,
+  "source_id": "hf-papers",
+  "summary": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+  "url": "https://arxiv.org/abs/2611.38624"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -12714,6 +12945,44 @@
   ],
   "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
   "url": "https://arxiv.org/abs/2611.38505"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.519,
+   "genai-llm": 0.273,
+   "open-source": 0.263,
+   "robotics": 0.973,
+   "security": 0.378
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jamie",
+    "Leo Fung",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38651",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38651.png",
+   "upvotes": 12
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "26a9600c8772",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 46.2,
+  "source_id": "hf-papers",
+  "summary": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+  "url": "https://arxiv.org/abs/2611.38651"
  },
  {
   "categories": [
@@ -18450,6 +18719,44 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "research": 0.275
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Suyun Lee",
+    "Minsoo Choi",
+    "Jihwan Gong",
+    "Unghui Nam",
+    "Minji Bae",
+    "Byonghyo Shim"
+   ],
+   "github": "https://github.com/lee-su-yun/DiVE",
+   "hf_url": "https://huggingface.co/papers/2611.36923",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36923.png",
+   "upvotes": 5
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "2605a6e36bca",
+  "kind": "paper",
+  "published": "2026-11-27T00:00:00Z",
+  "score": 39.5,
+  "source_id": "hf-papers",
+  "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+  "url": "https://arxiv.org/abs/2611.36923"
+ },
+ {
+  "categories": [
    "agents",
    "research"
   ],
@@ -20553,6 +20860,46 @@
   ],
   "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
   "url": "https://arxiv.org/abs/2611.35672"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.512,
+   "computer-vision": 0.725,
+   "genai-llm": 0.323,
+   "research": 0.737
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Heng Tian",
+    "Dequan Gong",
+    "Tingyi Chen",
+    "Shaobo Ma",
+    "Su Liu",
+    "Fubo Zhang"
+   ],
+   "github": "https://github.com/t1anhen9/one2multi-learning",
+   "hf_url": "https://huggingface.co/papers/2611.35696",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35696.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "5bd6d6b82960",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visual knowledge from a few single-object examples, we introduce one2multi learning: learning from single-object images with category labels to perform multiple visual tasks in multi-object scenes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "One2multi Learning",
+  "url": "https://arxiv.org/abs/2611.35696"
  },
  {
   "categories": [
@@ -27296,6 +27643,47 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.252,
+   "genai-llm": 1.0,
+   "nlp": 0.667,
+   "open-source": 0.265
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tianxiang Jiang",
+    "Sheng Xia",
+    "Yilin Long",
+    "Kanghui Tian",
+    "Linquan Wu",
+    "Yongheng Zhang"
+   ],
+   "github": "https://github.com/Tencent/WebVibe",
+   "hf_url": "https://huggingface.co/papers/2611.34292",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34292.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "a64f26372ef2",
+  "kind": "paper",
+  "published": "2026-11-25T00:00:00Z",
+  "score": 36.0,
+  "source_id": "hf-papers",
+  "summary": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions.",
+  "tags": [
+   "Research"
+  ],
+  "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+  "url": "https://arxiv.org/abs/2611.34292"
+ },
+ {
+  "categories": [
    "computer-vision",
    "mlops",
    "research"
@@ -27576,6 +27964,48 @@
   ],
   "title": "CONCOR: Benchmarking Contrastive Decoding for Visual Hallucination Mitigation Beyond Final-Output Performance",
   "url": "https://arxiv.org/abs/2611.30460"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.715,
+   "ai-ml": 0.468,
+   "computer-vision": 0.717,
+   "genai-llm": 0.398,
+   "open-source": 0.45,
+   "research": 0.287
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zoooo Team",
+    "Zeyu Zhang",
+    "Xianghao Kong",
+    "Songlin Yang",
+    "Longji Huang",
+    "Mingchen Li"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.35062",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35062.png",
+   "upvotes": 27
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "712dc397109b",
+  "kind": "paper",
+  "published": "2026-11-25T00:00:00Z",
+  "score": 54.8,
+  "source_id": "hf-papers",
+  "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "url": "https://arxiv.org/abs/2611.35062"
  },
  {
   "categories": [
@@ -47431,6 +47861,45 @@
   "tags": [],
   "title": "How to build and maintain an agentic evaluation",
   "url": "https://huggingface.co/blog/agentic-evals"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.322,
+   "computer-vision": 0.725,
+   "genai-llm": 0.424,
+   "nlp": 0.414,
+   "research": 0.798
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Hangke Sui",
+    "Chang Li",
+    "Yuyan Li",
+    "Mohammad Haris Baig",
+    "Daniel Ulbricht"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.31397",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31397.png",
+   "upvotes": 6
+  },
+  "fetched": "2026-12-07T13:51:47Z",
+  "focus": "tech",
+  "id": "6e443c8c54b4",
+  "kind": "paper",
+  "published": "2026-11-23T00:00:00Z",
+  "score": 40.8,
+  "source_id": "hf-papers",
+  "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+  "url": "https://arxiv.org/abs/2611.31397"
  },
  {
   "categories": [
