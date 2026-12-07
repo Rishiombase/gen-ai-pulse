@@ -1,211 +1,211 @@
 {
  "anthropic": {
-  "checked": "2026-12-06T18:00:23Z",
+  "checked": "2026-12-07T00:24:32Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:32Z",
   "ok": true,
-  "seconds": 0.6
+  "seconds": 0.2
  },
  "apple-ml": {
-  "checked": "2026-12-06T18:00:23Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.2
+  "seconds": 0.3
  },
  "ars": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
   "items": 20,
-  "last_success": "2026-12-06T18:00:24Z",
-  "ok": true,
-  "seconds": 0.4
- },
- "arxiv": {
-  "checked": "2026-12-06T18:00:40Z",
-  "items": 180,
-  "last_success": "2026-12-06T18:00:40Z",
-  "ok": true,
-  "seconds": 15.4
- },
- "aws-ml": {
-  "checked": "2026-12-06T18:00:24Z",
-  "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
-  "ok": true,
-  "seconds": 0.2
- },
- "bair": {
-  "checked": "2026-12-06T18:00:24Z",
-  "items": 10,
-  "last_success": "2026-12-06T18:00:24Z",
-  "ok": true,
-  "seconds": 1.0
- },
- "decoder": {
-  "checked": "2026-12-06T18:00:25Z",
-  "items": 10,
-  "last_success": "2026-12-06T18:00:25Z",
+  "last_success": "2026-12-07T00:24:34Z",
   "ok": true,
   "seconds": 0.7
  },
- "deepmind": {
-  "checked": "2026-12-06T18:00:23Z",
-  "items": 100,
-  "last_success": "2026-12-06T18:00:23Z",
+ "arxiv": {
+  "checked": "2026-12-07T00:24:50Z",
+  "items": 180,
+  "last_success": "2026-12-07T00:24:50Z",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 15.9
+ },
+ "aws-ml": {
+  "checked": "2026-12-07T00:24:34Z",
+  "items": 20,
+  "last_success": "2026-12-07T00:24:34Z",
+  "ok": true,
+  "seconds": 1.0
+ },
+ "bair": {
+  "checked": "2026-12-07T00:24:34Z",
+  "items": 10,
+  "last_success": "2026-12-07T00:24:34Z",
+  "ok": true,
+  "seconds": 1.5
+ },
+ "decoder": {
+  "checked": "2026-12-07T00:24:35Z",
+  "items": 0,
+  "last_success": "2026-12-07T00:24:35Z",
+  "ok": true,
+  "seconds": 0.9
+ },
+ "deepmind": {
+  "checked": "2026-12-07T00:24:33Z",
+  "items": 100,
+  "last_success": "2026-12-07T00:24:33Z",
+  "ok": true,
+  "seconds": 0.3
  },
  "github-ai": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 10,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.6
+  "seconds": 1.0
  },
  "google-ai": {
-  "checked": "2026-12-06T18:00:23Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 20,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 0.2
  },
  "google-research": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 100,
-  "last_success": "2026-12-06T18:00:24Z",
-  "ok": true,
-  "seconds": 0.5
- },
- "hf-papers": {
-  "checked": "2026-12-06T18:00:24Z",
-  "items": 78,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
   "seconds": 0.8
  },
- "huggingface": {
-  "checked": "2026-12-06T18:00:23Z",
+ "hf-papers": {
+  "checked": "2026-12-07T00:24:33Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:33Z",
+  "ok": true,
+  "seconds": 0.3
+ },
+ "huggingface": {
+  "checked": "2026-12-07T00:24:32Z",
+  "items": 0,
+  "last_success": "2026-12-07T00:24:32Z",
   "ok": true,
   "seconds": 0.1
  },
  "ieee": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.3
+  "seconds": 0.2
  },
  "import-ai": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed",
   "last_success": "2026-11-29T20:42:49Z",
   "ok": false
  },
  "last-week-ai": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:35Z",
   "items": 20,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:35Z",
   "ok": true,
-  "seconds": 0.4
+  "seconds": 0.8
  },
  "marktechpost": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:34Z",
   "ok": true,
-  "seconds": 0.2
+  "seconds": 0.3
  },
  "meta-eng": {
-  "checked": "2026-12-06T18:00:23Z",
+  "checked": "2026-12-07T00:24:32Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:32Z",
   "ok": true,
   "seconds": 0.1
  },
  "microsoft-ai": {
-  "checked": "2026-12-06T18:00:23Z",
+  "checked": "2026-12-07T00:24:32Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:32Z",
   "ok": true,
   "seconds": 0.1
  },
  "mit-news-ai": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
   "items": 50,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:34Z",
   "ok": true,
-  "seconds": 0.7
+  "seconds": 1.3
  },
  "mit-tr": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
   "seconds": 0.1
  },
  "msr": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.4
+  "seconds": 0.5
  },
  "nvidia": {
-  "checked": "2026-12-06T18:00:23Z",
+  "checked": "2026-12-07T00:24:32Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:23Z",
+  "last_success": "2026-12-07T00:24:32Z",
   "ok": true,
-  "seconds": 0.3
+  "seconds": 0.1
  },
  "nvidia-dev": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
   "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:34Z",
+  "ok": true,
+  "seconds": 0.5
+ },
+ "openai": {
+  "checked": "2026-12-07T00:24:33Z",
+  "items": 200,
+  "last_success": "2026-12-07T00:24:33Z",
+  "ok": true,
+  "seconds": 0.8
+ },
+ "pytorch": {
+  "checked": "2026-12-07T00:24:33Z",
+  "items": 10,
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
   "seconds": 0.6
  },
- "openai": {
-  "checked": "2026-12-06T18:00:23Z",
-  "items": 200,
-  "last_success": "2026-12-06T18:00:23Z",
-  "ok": true,
-  "seconds": 0.5
- },
- "pytorch": {
-  "checked": "2026-12-06T18:00:23Z",
-  "items": 10,
-  "last_success": "2026-12-06T18:00:23Z",
-  "ok": true,
-  "seconds": 0.5
- },
  "simon-willison": {
-  "checked": "2026-12-06T18:00:24Z",
-  "items": 0,
-  "last_success": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
+  "items": 30,
+  "last_success": "2026-12-07T00:24:34Z",
   "ok": true,
-  "seconds": 0.2
+  "seconds": 0.6
  },
  "techcrunch": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 20,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.2
+  "seconds": 0.3
  },
  "verge": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:34Z",
   "items": 10,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:34Z",
   "ok": true,
-  "seconds": 0.4
+  "seconds": 0.8
  },
  "wired": {
-  "checked": "2026-12-06T18:00:24Z",
+  "checked": "2026-12-07T00:24:33Z",
   "items": 10,
-  "last_success": "2026-12-06T18:00:24Z",
+  "last_success": "2026-12-07T00:24:33Z",
   "ok": true,
-  "seconds": 0.2
+  "seconds": 0.3
  }
 }

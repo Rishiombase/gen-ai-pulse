@@ -1,6 +1,134 @@
 [
  {
   "categories": [
+   "tools-launches",
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.259,
+   "ai-ml": 0.437,
+   "enterprise": 0.75,
+   "genai-llm": 0.285,
+   "open-source": 0.369,
+   "research": 0.253,
+   "robotics": 0.272,
+   "security": 0.342,
+   "tools-launches": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jagmeet Singh"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+  },
+  "fetched": "2026-12-07T00:24:31Z",
+  "focus": "off",
+  "id": "7e6dd98f875f",
+  "kind": "news",
+  "published": "2026-12-06T21:42:49Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+  "tags": [],
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "genai-llm": 0.279,
+   "research": 0.297,
+   "security": 0.309,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645"
+  },
+  "fetched": "2026-12-07T00:24:31Z",
+  "focus": "off",
+  "id": "57f715b73365",
+  "kind": "news",
+  "published": "2026-12-06T21:03:40Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.",
+  "tags": [],
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.324,
+   "open-source": 0.265,
+   "research": 0.306,
+   "security": 0.45,
+   "tools-launches": 0.263
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
+  },
+  "fetched": "2026-12-07T00:24:31Z",
+  "focus": "tech",
+  "id": "2a38e38936a2",
+  "kind": "news",
+  "published": "2026-12-06T20:29:22Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "tags": [],
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+ },
+ {
+  "categories": [
+   "agents",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.892,
+   "ai-ml": 0.281,
+   "enterprise": 0.509,
+   "genai-llm": 0.481,
+   "open-source": 0.362,
+   "robotics": 0.268,
+   "security": 0.33,
+   "tools-launches": 0.711
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-07T00:24:31Z",
+  "focus": "tech",
+  "id": "7f70ff4c5990",
+  "kind": "news",
+  "published": "2026-12-06T19:11:59Z",
+  "score": 22.0,
+  "source_id": "verge",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+  "tags": [],
+  "title": "Apple could build an App Store for AI agents",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -71,6 +199,39 @@
   "tags": [],
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 1.0,
+   "enterprise": 0.333,
+   "genai-llm": 0.431,
+   "open-source": 0.342,
+   "research": 0.379,
+   "robotics": 0.261,
+   "security": 0.389,
+   "tools-launches": 0.441
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-07T00:24:31Z",
+  "focus": "tech",
+  "id": "9c24bf945c0b",
+  "kind": "news",
+  "published": "2026-12-06T16:21:15Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+  "tags": [],
+  "title": "YouTube is demonetizing AI music",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
  },
  {
   "categories": [
@@ -329,6 +490,37 @@
   "tags": [],
   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.652,
+   "ai-ml": 0.256,
+   "enterprise": 0.258,
+   "genai-llm": 1.0,
+   "mlops": 0.271,
+   "open-source": 0.429,
+   "security": 0.317,
+   "tools-launches": 0.609
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-07T00:24:31Z",
+  "focus": "tech",
+  "id": "a388511cbc44",
+  "kind": "news",
+  "published": "2026-12-05T23:12:52Z",
+  "score": 14.0,
+  "source_id": "simon-willison",
+  "summary": "Release: datasette-llm 0.2a0 . Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "datasette-llm 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
  },
  {
   "categories": [
