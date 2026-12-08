@@ -4934,6 +4934,46 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.297,
+   "ai-ml": 0.46,
+   "genai-llm": 1.0,
+   "open-source": 0.332,
+   "robotics": 0.277
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jingyu Hu",
+    "Haoxuan Cao",
+    "Zeyu Zhang",
+    "Mingju Gao",
+    "Hao Tang"
+   ],
+   "github": "https://github.com/AIGeeksGroup/Code2RSI",
+   "hf_url": "https://huggingface.co/papers/2611.40749",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40749.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T18:49:16Z",
+  "focus": "tech",
+  "id": "a2ceabb43c21",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Generative models have shown promise in constructing interactive world. However, these worlds can appear visually plausible and exhibit desired outcomes without faithfully modeling the underlying physical interactions that produce them. This gap between visual plausibility and satisfaction of task requirements remains a challenge for reliable Real-to-Sim.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+  "url": "https://arxiv.org/abs/2611.40749"
+ },
+ {
+  "categories": [
    "agents",
    "research"
   ],
@@ -8127,14 +8167,14 @@
     "Jiajun Liu",
     "King Hang Wong"
    ],
-   "upvotes": 1
+   "upvotes": 14
   },
   "fetched": "2026-12-01T05:55:16Z",
   "focus": "tech",
   "id": "9937d2e70e04",
   "kind": "paper",
   "published": "2026-11-29T16:03:25Z",
-  "score": 16.0,
+  "score": 33.4,
   "source_id": "arxiv",
   "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence.",
   "tags": [
@@ -18741,14 +18781,14 @@
    "github": "https://github.com/lee-su-yun/DiVE",
    "hf_url": "https://huggingface.co/papers/2611.36923",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36923.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "2605a6e36bca",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics.",
   "tags": [
@@ -19828,6 +19868,91 @@
   ],
   "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
   "url": "https://arxiv.org/abs/2611.36517"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.331,
+   "ai-ml": 0.26,
+   "computer-vision": 0.313,
+   "genai-llm": 0.45,
+   "mlops": 0.368,
+   "nlp": 0.447,
+   "open-source": 0.289,
+   "robotics": 0.889
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Shuaijun Liu",
+    "Feiyang You",
+    "Chenglong Zhang",
+    "Shuyang Hao",
+    "Chengyu Wu",
+    "Ningxin Su"
+   ],
+   "github": "https://github.com/NEBULIS-Lab/CarryQ",
+   "hf_url": "https://huggingface.co/papers/2611.35389",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35389.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-08T18:49:16Z",
+  "focus": "tech",
+  "id": "f77cbf87c365",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Accurately reconstructing individual robot actions does not necessarily preserve the motion commanded by their sequence. In fine manipulation, small quantization errors can reinforce across successive movements, producing substantial cumulative discrepancies that pointwise accuracy fails to capture.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+  "url": "https://arxiv.org/abs/2611.35389"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.345,
+   "computer-vision": 1.0,
+   "genai-llm": 0.329,
+   "nlp": 0.461,
+   "research": 0.419
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Isaac Chung",
+    "Bolin Pan",
+    "Chen Liang",
+    "Nawal Singh",
+    "Anas Khan",
+    "Daniel Del Castillo Llano"
+   ],
+   "github": "https://github.com/isaac-chung/mcvr",
+   "hf_url": "https://huggingface.co/papers/2611.35666",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35666.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T18:49:16Z",
+  "focus": "tech",
+  "id": "ebb537a7a695",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Video search often ranks videos by a short description that a vision-language model writes before any query arrives, and that description can omit what separates a full match from a near miss. This paper investigates whether splitting the query helps, or whether the system needs richer evidence.",
+  "tags": [
+   "Research"
+  ],
+  "title": "How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",
+  "url": "https://arxiv.org/abs/2611.35666"
  },
  {
   "categories": [
@@ -28856,14 +28981,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.34397",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34397.png",
-   "upvotes": 4
+   "upvotes": 13
   },
   "fetched": "2026-12-08T04:29:56Z",
   "focus": "tech",
   "id": "22f7d4fee307",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 37.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability integration largely to distillation itself.",
   "tags": [
@@ -37437,14 +37562,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.32548",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32548.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-08T04:29:56Z",
   "focus": "tech",
   "id": "e2142c1ceb12",
   "kind": "paper",
   "published": "2026-11-24T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting.",
   "tags": [
@@ -47969,14 +48094,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.31397",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31397.png",
-   "upvotes": 9
+   "upvotes": 13
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "6e443c8c54b4",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 43.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise.",
   "tags": [
@@ -51739,6 +51864,43 @@
   ],
   "title": "RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation",
   "url": "https://arxiv.org/abs/2611.03850"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.613,
+   "open-source": 0.748,
+   "security": 0.575
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zihao He",
+    "Songhua Liu"
+   ],
+   "github": "https://github.com/RedRoman/Omni-H3",
+   "hf_url": "https://huggingface.co/papers/2611.28836",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28836.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-08T18:49:16Z",
+  "focus": "tech",
+  "id": "bf99fc41964c",
+  "kind": "paper",
+  "published": "2026-11-21T00:00:00Z",
+  "score": 36.0,
+  "source_id": "hf-papers",
+  "summary": "Off-the-shelf unified image models such as 33B MiniMax-H3-Image, FLUX.1-Kontext, and Qwen-Image-Edit-2511 synthesize crisp textures yet collapse to 11.33-16.74 dB PSNR across 429 degraded public restoration scenes due to spatial drift, chromatic hallucination, and semantic fabrication.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration",
+  "url": "https://arxiv.org/abs/2611.28836"
  },
  {
   "categories": [
