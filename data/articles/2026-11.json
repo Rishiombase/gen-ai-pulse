@@ -4430,14 +4430,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.40739",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40739.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "d8e427485243",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 46.8,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity.",
   "tags": [
@@ -8126,14 +8126,15 @@
     "Lishan Yang",
     "Jiajun Liu",
     "King Hang Wong"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-12-01T05:55:16Z",
   "focus": "tech",
   "id": "9937d2e70e04",
   "kind": "paper",
   "published": "2026-11-29T16:03:25Z",
-  "score": 10.0,
+  "score": 16.0,
   "source_id": "arxiv",
   "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence.",
   "tags": [
@@ -12597,14 +12598,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.38708",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38708.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "97798c4398e0",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 45.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads).",
   "tags": [
@@ -16304,14 +16305,15 @@
     "Kaito Suzuki",
     "Youngwoon Lee",
     "Ke Li"
-   ]
+   ],
+   "upvotes": 3
   },
   "fetched": "2026-11-30T14:00:05Z",
   "focus": "tech",
   "id": "34e854130358",
   "kind": "paper",
   "published": "2026-11-27T16:10:02Z",
-  "score": 8.0,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment.",
   "tags": [
@@ -18739,14 +18741,14 @@
    "github": "https://github.com/lee-su-yun/DiVE",
    "hf_url": "https://huggingface.co/papers/2611.36923",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36923.png",
-   "upvotes": 5
+   "upvotes": 7
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "2605a6e36bca",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 39.5,
+  "score": 42.0,
   "source_id": "hf-papers",
   "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics.",
   "tags": [
@@ -27666,14 +27668,14 @@
    "github": "https://github.com/Tencent/WebVibe",
    "hf_url": "https://huggingface.co/papers/2611.34292",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34292.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "a64f26372ef2",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions.",
   "tags": [
@@ -27991,14 +27993,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.35062",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35062.png",
-   "upvotes": 27
+   "upvotes": 31
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "712dc397109b",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 54.8,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time.",
   "tags": [
@@ -28826,6 +28828,49 @@
   ],
   "title": "Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers",
   "url": "https://arxiv.org/abs/2611.34331"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.273,
+   "ai-ml": 0.326,
+   "enterprise": 0.483,
+   "genai-llm": 0.962,
+   "open-source": 0.817,
+   "research": 0.287,
+   "security": 0.342
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Wenzheng Chang",
+    "Taiqiang Wu",
+    "Yuqi Xu",
+    "Yongfu Zhu",
+    "Zelin Peng",
+    "Ji Zhao"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.34397",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34397.png",
+   "upvotes": 4
+  },
+  "fetched": "2026-12-08T04:29:56Z",
+  "focus": "tech",
+  "id": "22f7d4fee307",
+  "kind": "paper",
+  "published": "2026-11-25T00:00:00Z",
+  "score": 37.9,
+  "source_id": "hf-papers",
+  "summary": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability integration largely to distillation itself.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
+  "url": "https://arxiv.org/abs/2611.34397"
  },
  {
   "categories": [
@@ -37368,6 +37413,45 @@
   ],
   "title": "Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies",
   "url": "https://arxiv.org/abs/2611.33010"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.369,
+   "nlp": 0.554,
+   "open-source": 0.321,
+   "research": 0.362,
+   "robotics": 0.355,
+   "tools-launches": 0.297
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lennart Schiweck",
+    "Alaa Saleh",
+    "Cristóbal Curio"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.32548",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32548.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T04:29:56Z",
+  "focus": "tech",
+  "id": "e2142c1ceb12",
+  "kind": "paper",
+  "published": "2026-11-24T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting.",
+  "tags": [
+   "Research"
+  ],
+  "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+  "url": "https://arxiv.org/abs/2611.32548"
  },
  {
   "categories": [
@@ -47885,14 +47969,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.31397",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31397.png",
-   "upvotes": 6
+   "upvotes": 9
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "6e443c8c54b4",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 40.8,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise.",
   "tags": [
