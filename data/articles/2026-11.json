@@ -4430,14 +4430,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.40739",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40739.png",
-   "upvotes": 14
+   "upvotes": 15
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "d8e427485243",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 47.4,
+  "score": 48.0,
   "source_id": "hf-papers",
   "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity.",
   "tags": [
@@ -6646,6 +6646,47 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.396,
+   "mlops": 0.275,
+   "open-source": 0.363,
+   "research": 0.7
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Kailai Feng",
+    "Haoxiang Rao",
+    "Yuxiang Wei",
+    "Bo Chen",
+    "Junsong Li",
+    "Yang Pan"
+   ],
+   "github": "https://github.com/Carlofkl/MoI-Bench",
+   "hf_url": "https://huggingface.co/papers/2610.37599",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.37599.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-09T21:24:26Z",
+  "focus": "tech",
+  "id": "2166b89a9841",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 27.0,
+  "source_id": "hf-papers",
+  "summary": "Developing on-device image models requires considering practical user needs, task types and device resource constraints. However, existing benchmarks provide limited guidance on identifying capability gaps between on-device models and server-side models. We introduce MoI-Bench, a benchmark grounded in mobile user needs, comprising 64 subtasks and 1150 samples.",
+  "tags": [
+   "Research"
+  ],
+  "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+  "url": "https://arxiv.org/abs/2610.37599"
+ },
+ {
+  "categories": [
    "genai-llm",
    "research"
   ],
@@ -8203,14 +8244,14 @@
     "Jiajun Liu",
     "King Hang Wong"
    ],
-   "upvotes": 16
+   "upvotes": 17
   },
   "fetched": "2026-12-01T05:55:16Z",
   "focus": "tech",
   "id": "9937d2e70e04",
   "kind": "paper",
   "published": "2026-11-29T16:03:25Z",
-  "score": 34.5,
+  "score": 35.0,
   "source_id": "arxiv",
   "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence.",
   "tags": [
@@ -12592,14 +12633,14 @@
    "github": "https://github.com/ShaelynZ/gaublend",
    "hf_url": "https://huggingface.co/papers/2611.38753",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38753.png",
-   "upvotes": 1
+   "upvotes": 5
   },
   "fetched": "2026-12-09T05:56:16Z",
   "focus": "tech",
   "id": "d8bbefc78b9d",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 30.0,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under novel motions. Although recent feed-forward methods have advanced the field with large regression-based transformers, it remains challenging to efficiently model detailed, expression-dependent appearance from a single input image.",
   "tags": [
@@ -50577,6 +50618,44 @@
   ],
   "title": "GameAnything: From Any Inspirations to Playable Game Worlds",
   "url": "https://arxiv.org/abs/2611.29238"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.553,
+   "genai-llm": 0.902
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Song Jin",
+    "Jinmin Li",
+    "Chenglei Shen",
+    "Sai Wang",
+    "Haozhe Chi",
+    "Guangting Wang"
+   ],
+   "github": "https://github.com/jinsong8/RVGR",
+   "hf_url": "https://huggingface.co/papers/2612.11792",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11792.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-09T21:24:26Z",
+  "focus": "tech",
+  "id": "232351092e11",
+  "kind": "paper",
+  "published": "2026-11-22T00:00:00Z",
+  "score": 32.0,
+  "source_id": "hf-papers",
+  "summary": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+  "url": "https://arxiv.org/abs/2612.11792"
  },
  {
   "categories": [
