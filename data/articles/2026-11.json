@@ -7049,6 +7049,42 @@
  },
  {
   "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.355,
+   "computer-vision": 0.253,
+   "genai-llm": 0.45,
+   "nlp": 0.964,
+   "open-source": 0.277,
+   "research": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Sabber Ahamed"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.00324",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00324.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-09T05:56:16Z",
+  "focus": "tech",
+  "id": "020e478b4ef7",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 32.0,
+  "source_id": "hf-papers",
+  "summary": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+  "url": "https://arxiv.org/abs/2612.00324"
+ },
+ {
+  "categories": [
    "ai-ml"
   ],
   "category_scores": {
@@ -8167,14 +8203,14 @@
     "Jiajun Liu",
     "King Hang Wong"
    ],
-   "upvotes": 14
+   "upvotes": 16
   },
   "fetched": "2026-12-01T05:55:16Z",
   "focus": "tech",
   "id": "9937d2e70e04",
   "kind": "paper",
   "published": "2026-11-29T16:03:25Z",
-  "score": 33.4,
+  "score": 34.5,
   "source_id": "arxiv",
   "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence.",
   "tags": [
@@ -12535,6 +12571,45 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.662,
+   "open-source": 0.324,
+   "research": 0.369
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Shuling Zhao",
+    "Andrew Hung",
+    "Boyao Zhou",
+    "Dan Xu"
+   ],
+   "github": "https://github.com/ShaelynZ/gaublend",
+   "hf_url": "https://huggingface.co/papers/2611.38753",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38753.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-09T05:56:16Z",
+  "focus": "tech",
+  "id": "d8bbefc78b9d",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under novel motions. Although recent feed-forward methods have advanced the field with large regression-based transformers, it remains challenging to efficiently model detailed, expression-dependent appearance from a single input image.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
+  "url": "https://arxiv.org/abs/2611.38753"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -16346,14 +16421,14 @@
     "Youngwoon Lee",
     "Ke Li"
    ],
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2026-11-30T14:00:05Z",
   "focus": "tech",
   "id": "34e854130358",
   "kind": "paper",
   "published": "2026-11-27T16:10:02Z",
-  "score": 20.0,
+  "score": 23.5,
   "source_id": "arxiv",
   "summary": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment.",
   "tags": [
@@ -20077,6 +20152,43 @@
   ],
   "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
   "url": "https://arxiv.org/abs/2611.35909"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.61,
+   "genai-llm": 1.0,
+   "nlp": 0.313,
+   "research": 0.413
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Qingcheng Zhao",
+    "Karran Pandey",
+    "Or Patashnik",
+    "Karan Singh"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.35512",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35512.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-09T05:56:16Z",
+  "focus": "tech",
+  "id": "cb73ce7c7102",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, parameterized controls attached to prompt words, mapping meaningful attribute parameters to corresponding visual changes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+  "url": "https://arxiv.org/abs/2611.35512"
  },
  {
   "categories": [
@@ -48094,14 +48206,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.31397",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31397.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "6e443c8c54b4",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 46.8,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise.",
   "tags": [
