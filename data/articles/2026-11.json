@@ -4954,14 +4954,14 @@
    "github": "https://github.com/Charlie839242/StreamTAP3D",
    "hf_url": "https://huggingface.co/papers/2611.41415",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41415.png",
-   "upvotes": 2
+   "upvotes": 7
   },
   "fetched": "2026-12-10T14:37:36Z",
   "focus": "tech",
   "id": "a3b0172b6fa7",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 33.5,
+  "score": 42.0,
   "source_id": "hf-papers",
   "summary": "Perceiving 3D motion in live video calls for point tracking that responds to each frame as it arrives, without waiting for future observations. Many existing methods rely on offline full-video processing or multi-frame sliding windows, incurring lookahead latency or memory costs that grow with video length.",
   "tags": [
@@ -5286,6 +5286,41 @@
   ],
   "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
   "url": "https://arxiv.org/abs/2611.41412"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 1.0,
+   "mlops": 0.297,
+   "nlp": 0.554,
+   "open-source": 0.38
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthew Ritch"
+   ],
+   "github": "https://github.com/matthew-ritch/spanner",
+   "hf_url": "https://huggingface.co/papers/2611.41556",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41556.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-11T07:41:46Z",
+  "focus": "tech",
+  "id": "8b0786512c36",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly handle model symmetries. Output-based lineage measurements cannot distinguish weight descent from distillation.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+  "url": "https://arxiv.org/abs/2611.41556"
  },
  {
   "categories": [
@@ -6562,6 +6597,46 @@
   ],
   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
   "url": "https://arxiv.org/abs/2611.41909"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.94,
+   "computer-vision": 0.489,
+   "genai-llm": 0.45,
+   "open-source": 0.289,
+   "research": 0.542
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tianjun Gu",
+    "Shao Zeng",
+    "Ruixin Zhang",
+    "Chenghua Gong",
+    "Haoran Li",
+    "Haonan Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.40627",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40627.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-11T07:41:46Z",
+  "focus": "tech",
+  "id": "30496aef4cb2",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 38.0,
+  "source_id": "hf-papers",
+  "summary": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+  "url": "https://arxiv.org/abs/2611.40627"
  },
  {
   "categories": [
@@ -11699,14 +11774,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.40052",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40052.png",
-   "upvotes": 4
+   "upvotes": 8
   },
   "fetched": "2026-12-10T14:37:36Z",
   "focus": "tech",
   "id": "223794ac2640",
   "kind": "paper",
   "published": "2026-11-29T00:00:00Z",
-  "score": 37.9,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "AI monitoring is typically treated as either a control problem, where concerning behavior triggers intervention, or a diagnostic problem of detecting suspicious behavior. Passive monitoring may detect harm only after it occurs, while hard intervention can disrupt legitimate work. We propose interactive monitoring, where a monitor questions an agent during execution without taking control.",
   "tags": [
@@ -15263,14 +15338,15 @@
     "Dong Chen",
     "Xianhui Lin",
     "Xiaoming Li"
-   ]
+   ],
+   "upvotes": 2
   },
   "fetched": "2026-11-30T14:00:05Z",
   "focus": "tech",
   "id": "b64ab9978b25",
   "kind": "paper",
   "published": "2026-11-27T17:50:51Z",
-  "score": 8.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors can produce appealing outputs without realizing the requested photographic changes, and their single-image outputs make the extent of each adjustment hard to control.",
   "tags": [
@@ -18607,6 +18683,46 @@
    "research"
   ],
   "category_scores": {
+   "ai-ml": 0.402,
+   "computer-vision": 0.605,
+   "genai-llm": 0.964,
+   "open-source": 0.45,
+   "research": 0.382
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tianle Chen",
+    "Yuwen Tan",
+    "Wenqi Wang",
+    "Lingxiao Li",
+    "Jike Zhong",
+    "Jean Huang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.36977",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36977.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-12-11T07:41:46Z",
+  "focus": "tech",
+  "id": "6b3626e545a2",
+  "kind": "paper",
+  "published": "2026-11-27T00:00:00Z",
+  "score": 35.5,
+  "source_id": "hf-papers",
+  "summary": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
+  "url": "https://arxiv.org/abs/2611.36977"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
    "ai-ml": 0.347,
    "computer-vision": 0.326,
    "genai-llm": 1.0,
@@ -18866,14 +18982,14 @@
    "github": "https://github.com/lilf4p/graphsteer",
    "hf_url": "https://huggingface.co/papers/2611.37241",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37241.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-10T14:37:36Z",
   "focus": "tech",
   "id": "5414c8727999",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches tackle this problem using box-based guidance to enforce the desired relations. However, this requires defining the scene layout in advance, manually or using an LLM, for every prompt.",
   "tags": [
