@@ -4112,6 +4112,49 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.268,
+   "enterprise": 0.311,
+   "genai-llm": 0.373,
+   "open-source": 0.366,
+   "research": 0.679,
+   "robotics": 0.266,
+   "security": 0.336
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Weizhi Zhang",
+    "Wei-Chieh Huang",
+    "Yueqing Liang",
+    "Liwei Jiang",
+    "Zhengxiang Wang",
+    "Liangwei Yang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.40844",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40844.png",
+   "upvotes": 4
+  },
+  "fetched": "2026-12-12T02:37:43Z",
+  "focus": "tech",
+  "id": "fe87737a91ec",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 39.9,
+  "source_id": "hf-papers",
+  "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated.",
+  "tags": [
+   "Research"
+  ],
+  "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+  "url": "https://arxiv.org/abs/2611.40844"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research"
   ],
@@ -6622,14 +6665,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.40627",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40627.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-11T07:41:46Z",
   "focus": "tech",
   "id": "30496aef4cb2",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 38.0,
+  "score": 39.9,
   "source_id": "hf-papers",
   "summary": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations.",
   "tags": [
@@ -12840,6 +12883,48 @@
   ],
   "title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
   "url": "https://arxiv.org/abs/2611.38946"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.292,
+   "ai-ml": 0.594,
+   "computer-vision": 0.858,
+   "genai-llm": 0.404,
+   "open-source": 0.45,
+   "research": 0.372,
+   "robotics": 0.261
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jingyang Ou",
+    "Ziheng Chen",
+    "Hongzhou Zhu",
+    "Liangyu Yuan",
+    "Yicheng Ji",
+    "Wenbo Su"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38678",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38678.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-12-12T02:37:43Z",
+  "focus": "tech",
+  "id": "c33f122d75cf",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 35.5,
+  "source_id": "hf-papers",
+  "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+  "url": "https://arxiv.org/abs/2611.38678"
  },
  {
   "categories": [
