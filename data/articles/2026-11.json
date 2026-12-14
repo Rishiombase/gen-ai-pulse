@@ -18727,6 +18727,47 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.462,
+   "enterprise": 0.34,
+   "genai-llm": 0.583,
+   "open-source": 0.429,
+   "research": 0.374,
+   "security": 0.331,
+   "tools-launches": 0.306
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Xinye Yang",
+    "Yuli Wang",
+    "Harrison Bai"
+   ],
+   "github": "https://github.com/Yangxinyee/patient-wm-agent-repair",
+   "hf_url": "https://huggingface.co/papers/2612.13763",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13763.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-14T19:42:04Z",
+  "focus": "tech",
+  "id": "76f0676bdc6b",
+  "kind": "paper",
+  "published": "2026-11-27T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Can AI Agents Repair Patient World Models?",
+  "url": "https://arxiv.org/abs/2612.13763"
+ },
+ {
+  "categories": [
    "research",
    "computer-vision"
   ],
