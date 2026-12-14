@@ -1,6 +1,432 @@
 [
  {
   "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "research": 0.287,
+   "tools-launches": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "e92df6d02485",
+  "kind": "news",
+  "published": "2026-12-13T21:51:05Z",
+  "score": 25.0,
+  "source_id": "techcrunch",
+  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "tags": [],
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+ },
+ {
+  "categories": [
+   "security",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.512,
+   "ai-ml": 0.375,
+   "enterprise": 0.352,
+   "genai-llm": 0.799,
+   "open-source": 0.294,
+   "research": 0.304,
+   "robotics": 0.257,
+   "security": 1.0,
+   "tools-launches": 0.308
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "009ee34a540f",
+  "kind": "news",
+  "published": "2026-12-13T19:33:17Z",
+  "score": 24.0,
+  "source_id": "techcrunch",
+  "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "tags": [],
+  "title": "Claude users’ biggest request is AI safety",
+  "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.327,
+   "ai-ml": 0.492,
+   "enterprise": 0.314,
+   "genai-llm": 0.813,
+   "open-source": 0.368,
+   "research": 0.45,
+   "robotics": 0.255,
+   "security": 0.422
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "3e65dc8e5205",
+  "kind": "news",
+  "published": "2026-12-13T19:15:52Z",
+  "score": 4.0,
+  "source_id": "decoder",
+  "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves.",
+  "tags": [],
+  "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+  "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "enterprise": 0.305,
+   "genai-llm": 0.461,
+   "mlops": 0.394,
+   "open-source": 1.0,
+   "research": 0.256,
+   "tools-launches": 0.67
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Michal Sutter"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-1-scaled.png"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "5611fec15a28",
+  "kind": "news",
+  "published": "2026-12-13T16:54:20Z",
+  "score": 19.0,
+  "source_id": "marktechpost",
+  "summary": "Aleph Alpha has released Bienenelfe-Mini , a small English-German mixture-of-experts (MoE) model with open weights. It has 11.9B total parameters but activates only 0.65B per token. The license is Apache 2.0. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension . TL;DR .",
+  "tags": [
+   "Open source",
+   "Available now"
+  ],
+  "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+  "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.848,
+   "computer-vision": 0.316,
+   "genai-llm": 0.385,
+   "open-source": 0.45,
+   "research": 0.297,
+   "security": 0.285
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Amanda Silberling"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "off",
+  "id": "20e7485230e4",
+  "kind": "news",
+  "published": "2026-12-13T16:00:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+  "tags": [],
+  "title": "There’s more to the AI viking slop that’s circulating the internet",
+  "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+ },
+ {
+  "categories": [
+   "agents",
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.363,
+   "enterprise": 0.37,
+   "genai-llm": 0.332,
+   "mlops": 0.356,
+   "open-source": 0.81,
+   "research": 0.401,
+   "security": 0.31,
+   "tools-launches": 0.588
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "c2a75195b58c",
+  "kind": "news",
+  "published": "2026-12-13T15:08:42Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them.",
+  "tags": [
+   "Open source"
+  ],
+  "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+  "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+ },
+ {
+  "categories": [
+   "robotics",
+   "genai-llm",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.583,
+   "computer-vision": 0.264,
+   "genai-llm": 0.718,
+   "open-source": 0.406,
+   "research": 0.45,
+   "robotics": 0.842
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "78c63887b0d6",
+  "kind": "news",
+  "published": "2026-12-13T14:35:39Z",
+  "score": 18.0,
+  "source_id": "decoder",
+  "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives.",
+  "tags": [],
+  "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+  "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+ },
+ {
+  "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.34,
+   "ai-ml": 0.578,
+   "enterprise": 0.837,
+   "genai-llm": 0.316,
+   "open-source": 0.268,
+   "research": 0.45,
+   "security": 0.35
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "e312fcc5c2ec",
+  "kind": "news",
+  "published": "2026-12-13T13:22:12Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis.",
+  "tags": [],
+  "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+  "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.785,
+   "computer-vision": 0.659,
+   "genai-llm": 0.45,
+   "open-source": 0.284,
+   "research": 0.28,
+   "tools-launches": 0.323
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Reece Rogers"
+   ],
+   "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "93b9caf11b7c",
+  "kind": "news",
+  "published": "2026-12-13T11:30:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+  "tags": [],
+  "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+  "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.322,
+   "genai-llm": 1.0,
+   "mlops": 0.412,
+   "open-source": 0.315
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490.png"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "f8beef238b03",
+  "kind": "news",
+  "published": "2026-12-13T11:27:32Z",
+  "score": 6.0,
+  "source_id": "marktechpost",
+  "summary": "Every modern LLM is built in 2 phases: pretraining on trillions of tokens, then post-training to make it useful. Meta’s Llama 3 405B consumed 15.6T text tokens and 3.8×1025 FLOPs on up to 16,384 H100 GPUs. That base model was still not a chatbot.",
+  "tags": [],
+  "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+  "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.469,
+   "genai-llm": 0.271,
+   "open-source": 0.325,
+   "research": 1.0,
+   "tools-launches": 0.577
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "697858ac0b67",
+  "kind": "news",
+  "published": "2026-12-13T11:22:52Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+  "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.965,
+   "ai-ml": 0.428,
+   "enterprise": 0.392,
+   "mlops": 0.26,
+   "open-source": 0.28,
+   "research": 0.633,
+   "robotics": 0.258,
+   "security": 0.362
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tomislav Bezmalinović"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "82a31c464c3d",
+  "kind": "news",
+  "published": "2026-12-13T10:41:16Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own.",
+  "tags": [
+   "Research"
+  ],
+  "title": "How decades of human management research could guide the design of AI agent teams",
+  "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.325,
+   "genai-llm": 0.269,
+   "mlops": 0.273,
+   "open-source": 0.303,
+   "research": 1.0,
+   "tools-launches": 0.579
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-2-scaled.png"
+  },
+  "fetched": "2026-12-14T01:08:36Z",
+  "focus": "tech",
+  "id": "6e623c273c96",
+  "kind": "news",
+  "published": "2026-12-13T10:25:40Z",
+  "score": 19.0,
+  "source_id": "marktechpost",
+  "summary": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+  "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+ },
+ {
+  "categories": [
    "open-source"
   ],
   "category_scores": {
@@ -75,7 +501,14 @@
    "security": 1.0,
    "tools-launches": 0.261
   },
-  "coverage": [],
+  "coverage": [
+   {
+    "published": "2026-12-13T15:00:00Z",
+    "source_id": "techcrunch",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   }
+  ],
   "extra": {
    "authors": [
     "Terrence O’Brien"
@@ -87,7 +520,7 @@
   "id": "15f1b804cfa5",
   "kind": "news",
   "published": "2026-12-12T19:13:02Z",
-  "score": 20.0,
+  "score": 32.0,
   "source_id": "verge",
   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
   "tags": [
