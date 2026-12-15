@@ -18686,6 +18686,42 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.348,
+   "genai-llm": 1.0,
+   "nlp": 0.72,
+   "open-source": 0.251,
+   "research": 0.271
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Ruqiya Bin Safi"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.19103",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19103.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-15T15:29:59Z",
+  "focus": "tech",
+  "id": "80b033061a71",
+  "kind": "paper",
+  "published": "2026-11-27T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly to form, while 1-5 LLM-judge rubrics hit a ceiling on short synthetic stories.",
+  "tags": [
+   "Research"
+  ],
+  "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+  "url": "https://arxiv.org/abs/2612.19103"
+ },
+ {
+  "categories": [
    "robotics",
    "research"
   ],
