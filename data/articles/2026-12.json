@@ -1,6 +1,1038 @@
 [
  {
   "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.417,
+   "genai-llm": 0.45,
+   "nlp": 0.581,
+   "open-source": 0.374,
+   "research": 0.293,
+   "tools-launches": 0.997
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "f4110be563fa",
+  "kind": "news",
+  "published": "2026-12-17T17:52:43Z",
+  "score": 32.0,
+  "source_id": "huggingface",
+  "summary": "The Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1, showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+ },
+ {
+  "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.253,
+   "genai-llm": 0.369,
+   "mlops": 0.333,
+   "open-source": 0.43,
+   "research": 0.326,
+   "tools-launches": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "PyTorch Foundation"
+   ],
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/PyTorch-2.16-Release-Graphic-2.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "e8a381b62705",
+  "kind": "news",
+  "published": "2026-12-17T17:45:48Z",
+  "score": 35.0,
+  "source_id": "pytorch",
+  "summary": "We are excited to announce the release of PyTorch® 2.16 ( release notes )! . The PyTorch 2.16 release features the following changes: . Mooncake support in torch.distributed._transport, the new Mooncake backend can connect one endpoint to many peers.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "PyTorch 2.16 Release Blog",
+  "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.327,
+   "mlops": 0.819,
+   "research": 0.321,
+   "security": 0.45,
+   "tools-launches": 0.369
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "8a351246812d",
+  "kind": "news",
+  "published": "2026-12-17T17:42:57Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+  "tags": [],
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+ },
+ {
+  "categories": [
+   "robotics",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.704,
+   "ai-ml": 0.35,
+   "enterprise": 0.434,
+   "open-source": 0.345,
+   "research": 0.283,
+   "robotics": 1.0,
+   "security": 0.357,
+   "tools-launches": 0.278
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "dfab742cb574",
+  "kind": "news",
+  "published": "2026-12-17T17:41:20Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network.",
+  "tags": [],
+  "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+  "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Daniel Rodriguez"
+   ],
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/cccl-floating-point-featured-768x432.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "54cf4cc6580f",
+  "kind": "news",
+  "published": "2026-12-17T17:39:15Z",
+  "score": 14.0,
+  "source_id": "nvidia-dev",
+  "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits.",
+  "tags": [],
+  "title": "Flexible Floating Point Precision and Analysis in CCCL",
+  "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/"
+ },
+ {
+  "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "ai-ml": 0.476,
+   "enterprise": 0.915,
+   "genai-llm": 0.289,
+   "open-source": 0.273,
+   "research": 0.45,
+   "security": 0.251,
+   "tools-launches": 0.569
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/google_logo_wall-2.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "913f8a7777f6",
+  "kind": "news",
+  "published": "2026-12-17T17:00:48Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
+  "tags": [],
+  "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+  "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.622,
+   "enterprise": 0.574,
+   "tools-launches": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Ivan Mehta"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "c2e6e3b30e96",
+  "kind": "news",
+  "published": "2026-12-17T17:00:00Z",
+  "score": 27.0,
+  "source_id": "techcrunch",
+  "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+  "tags": [],
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+ },
+ {
+  "categories": [
+   "agents",
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.921,
+   "enterprise": 0.906,
+   "open-source": 0.29,
+   "tools-launches": 0.262
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Cameron Afzal"
+   ]
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "beb6613493e0",
+  "kind": "news",
+  "published": "2026-12-17T17:00:00Z",
+  "score": 16.0,
+  "source_id": "nvidia-dev",
+  "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the.",
+  "tags": [],
+  "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+  "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.477,
+   "genai-llm": 1.0,
+   "nlp": 0.338,
+   "open-source": 0.427,
+   "research": 0.437,
+   "security": 0.374,
+   "tools-launches": 0.303
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "7379159793ef",
+  "kind": "news",
+  "published": "2026-12-17T17:00:00Z",
+  "score": 30.0,
+  "source_id": "openai",
+  "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+  "tags": [],
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.341,
+   "enterprise": 0.868,
+   "genai-llm": 0.283,
+   "open-source": 0.308,
+   "research": 0.406,
+   "tools-launches": 0.725
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Barine Tee"
+   ],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "5004236b2894",
+  "kind": "news",
+  "published": "2026-12-17T17:00:00Z",
+  "score": 30.0,
+  "source_id": "google-ai",
+  "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+  "tags": [],
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.36,
+   "computer-vision": 0.442,
+   "genai-llm": 0.615,
+   "nlp": 0.375,
+   "open-source": 0.369,
+   "research": 0.402,
+   "tools-launches": 0.64
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Pranav Palleti",
+    "Shanfeng Zhang"
+   ],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "224080d5625f",
+  "kind": "news",
+  "published": "2026-12-17T17:00:00Z",
+  "score": 35.0,
+  "source_id": "google-ai",
+  "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.29,
+   "ai-ml": 0.362,
+   "genai-llm": 0.806,
+   "open-source": 0.323,
+   "research": 0.45,
+   "robotics": 0.261,
+   "tools-launches": 0.251
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Emily Mullin"
+   ],
+   "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "0f92e16de66d",
+  "kind": "news",
+  "published": "2026-12-17T17:00:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+  "tags": [],
+  "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+  "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.319,
+   "enterprise": 0.811,
+   "genai-llm": 0.317,
+   "mlops": 0.262,
+   "open-source": 0.414,
+   "research": 0.263,
+   "security": 0.252,
+   "tools-launches": 0.615
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_hardware.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "852dcf6fd3ce",
+  "kind": "news",
+  "published": "2026-12-17T16:53:32Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers.",
+  "tags": [],
+  "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+  "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.611,
+   "computer-vision": 0.28,
+   "genai-llm": 0.292,
+   "mlops": 1.0,
+   "open-source": 0.374,
+   "research": 0.32
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Andrew Smith"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part1-1.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "dfd8b8a6f0d9",
+  "kind": "news",
+  "published": "2026-12-17T16:07:20Z",
+  "score": 16.0,
+  "source_id": "aws-ml",
+  "summary": "When a training job spans more than one GPU node, part of every step waits on the network, and every GPU waits with it.",
+  "tags": [],
+  "title": "Where to split large models across GPU nodes, Part 1: Training",
+  "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
+ },
+ {
+  "categories": [
+   "mlops",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.345,
+   "genai-llm": 0.8,
+   "mlops": 0.885,
+   "nlp": 0.348,
+   "open-source": 0.348,
+   "research": 0.264
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Andrew Smith"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "e875584a2c41",
+  "kind": "news",
+  "published": "2026-12-17T16:07:06Z",
+  "score": 16.0,
+  "source_id": "aws-ml",
+  "summary": "When you serve large language models (LLMs) across GPU nodes, the microseconds the network adds reach your users, because generating each token waits on a chain of small messages.",
+  "tags": [],
+  "title": "Where to split large models across GPU nodes, Part 2: Inference",
+  "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "enterprise"
+  ],
+  "category_scores": {
+   "ai-ml": 0.386,
+   "enterprise": 0.656,
+   "genai-llm": 1.0,
+   "mlops": 0.565,
+   "nlp": 0.311,
+   "open-source": 0.387,
+   "tools-launches": 0.252
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Durga Sury"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22437-1.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "8cf416be3e8f",
+  "kind": "news",
+  "published": "2026-12-17T16:02:12Z",
+  "score": 16.0,
+  "source_id": "aws-ml",
+  "summary": "Customizing large language models (LLMs) and other foundation models (FMs) for particular domains or for specific tasks can increase performance, improve cost-efficiency, or support use cases with certain data and model sovereignty requirements.",
+  "tags": [],
+  "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+  "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
+ },
+ {
+  "categories": [
+   "agents",
+   "robotics"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.256,
+   "enterprise": 0.297,
+   "genai-llm": 0.274,
+   "mlops": 0.254,
+   "open-source": 0.366,
+   "research": 0.329,
+   "robotics": 0.824,
+   "security": 0.314,
+   "tools-launches": 0.301
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "William Markito Oliveira"
+   ],
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/03/agentic-ai-enterprise-agents-gtc26-press-1920x1080-1-768x432.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "f15986585cb4",
+  "kind": "news",
+  "published": "2026-12-17T16:00:00Z",
+  "score": 16.0,
+  "source_id": "nvidia-dev",
+  "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,.",
+  "tags": [],
+  "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+  "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
+ },
+ {
+  "categories": [
+   "mlops",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.398,
+   "computer-vision": 0.415,
+   "genai-llm": 0.569,
+   "mlops": 0.839,
+   "open-source": 0.377,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Victor Stone"
+   ],
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/torch-tensorrt-rtx-diffusion-featured-768x432.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "d1914c6140c3",
+  "kind": "news",
+  "published": "2026-12-17T16:00:00Z",
+  "score": 16.0,
+  "source_id": "nvidia-dev",
+  "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on.",
+  "tags": [],
+  "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+  "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+ },
+ {
+  "categories": [
+   "security",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.261,
+   "ai-ml": 0.37,
+   "enterprise": 0.298,
+   "genai-llm": 0.666,
+   "open-source": 0.355,
+   "research": 0.516,
+   "robotics": 0.272,
+   "security": 1.0,
+   "tools-launches": 0.285
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "dd7959584f00",
+  "kind": "news",
+  "published": "2026-12-17T15:21:16Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+  "tags": [],
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "research",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.441,
+   "enterprise": 0.666,
+   "genai-llm": 0.51,
+   "research": 0.633
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "off",
+  "id": "df0f0f3de217",
+  "kind": "news",
+  "published": "2026-12-17T15:19:58Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+  "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/"
+ },
+ {
+  "categories": [
+   "robotics"
+  ],
+  "category_scores": {
+   "ai-ml": 0.347,
+   "computer-vision": 0.313,
+   "genai-llm": 0.277,
+   "research": 0.45,
+   "robotics": 0.989
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "2c1440efaab0",
+  "kind": "news",
+  "published": "2026-12-17T15:06:45Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor.",
+  "tags": [],
+  "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+  "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.719,
+   "enterprise": 0.338,
+   "genai-llm": 0.368,
+   "mlops": 0.321,
+   "open-source": 0.383,
+   "research": 0.421,
+   "security": 0.45,
+   "tools-launches": 0.96
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Nilay Patel"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "2c57eeb72e34",
+  "kind": "news",
+  "published": "2026-12-17T15:00:00Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
+  "tags": [],
+  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+  "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+ },
+ {
+  "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "ai-ml": 0.282,
+   "enterprise": 0.659,
+   "genai-llm": 0.281,
+   "mlops": 0.315,
+   "research": 0.45,
+   "security": 0.407,
+   "tools-launches": 0.425
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "off",
+  "id": "37aec233da59",
+  "kind": "news",
+  "published": "2026-12-17T14:30:22Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+  "tags": [],
+  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.343,
+   "ai-ml": 0.342,
+   "enterprise": 0.284,
+   "genai-llm": 0.314,
+   "mlops": 0.252,
+   "open-source": 0.965,
+   "research": 0.45,
+   "tools-launches": 0.507
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-6-scaled.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "0b0e3345c227",
+  "kind": "news",
+  "published": "2026-12-17T14:14:33Z",
+  "score": 26.0,
+  "source_id": "marktechpost",
+  "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task.",
+  "tags": [
+   "Open source",
+   "Available now",
+   "For developers"
+  ],
+  "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+  "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.292,
+   "ai-ml": 0.959,
+   "enterprise": 0.351,
+   "genai-llm": 0.297,
+   "mlops": 0.353,
+   "open-source": 0.417,
+   "research": 0.436,
+   "robotics": 0.316,
+   "security": 0.45,
+   "tools-launches": 0.411
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jackie Snow"
+   ],
+   "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-computer-chip-glitching-against-a-dark-background-of-digital-static.jpg?id=68770359&width=980"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "off",
+  "id": "bf9c80cb95f6",
+  "kind": "news",
+  "published": "2026-12-17T14:00:01Z",
+  "score": 20.0,
+  "source_id": "ieee",
+  "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it.",
+  "tags": [],
+  "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+  "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.277,
+   "computer-vision": 0.25,
+   "genai-llm": 0.33,
+   "research": 0.337,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Mira Lane",
+    "Amit Sood"
+   ],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "c4b0537d737b",
+  "kind": "news",
+  "published": "2026-12-17T14:00:00Z",
+  "score": 32.0,
+  "source_id": "google-ai",
+  "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+  "tags": [],
+  "title": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+ },
+ {
+  "categories": [
+   "agents",
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.981,
+   "ai-ml": 0.388,
+   "enterprise": 0.633,
+   "open-source": 0.319,
+   "research": 0.269,
+   "security": 0.419,
+   "tools-launches": 0.388
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Mia Sato"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "8721139f5217",
+  "kind": "news",
+  "published": "2026-12-17T13:30:00Z",
+  "score": 22.0,
+  "source_id": "verge",
+  "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
+  "tags": [],
+  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+ },
+ {
+  "categories": [
+   "research",
+   "genai-llm",
+   "security"
+  ],
+  "category_scores": {
+   "genai-llm": 0.76,
+   "open-source": 0.329,
+   "research": 0.954,
+   "security": 0.615,
+   "tools-launches": 0.301
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "d2403e06c5c3",
+  "kind": "news",
+  "published": "2026-12-17T12:47:00Z",
+  "score": 18.0,
+  "source_id": "decoder",
+  "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+  "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "ai-ml": 0.301,
+   "open-source": 1.0,
+   "security": 0.266,
+   "tools-launches": 0.269
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "PyTorch Foundation"
+   ],
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/735597844-00a115e1-a2c3-48d8-8bea-dfb8f91317c0.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "10a6b5fbcbda",
+  "kind": "news",
+  "published": "2026-12-17T12:27:20Z",
+  "score": 30.0,
+  "source_id": "pytorch",
+  "summary": "PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community.",
+  "tags": [
+   "Open source"
+  ],
+  "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+  "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "ai-ml": 0.287,
+   "enterprise": 0.353,
+   "mlops": 0.262,
+   "open-source": 1.0,
+   "security": 0.251,
+   "tools-launches": 0.284
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Samuel Axon"
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "f4ca3f8ba477",
+  "kind": "news",
+  "published": "2026-12-17T12:00:05Z",
+  "score": 22.0,
+  "source_id": "ars",
+  "summary": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer.",
+  "tags": [
+   "Open source"
+  ],
+  "title": "Open models had a moment this year: Here's what you need to know about them",
+  "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.877,
+   "genai-llm": 0.344,
+   "open-source": 0.45,
+   "research": 0.377,
+   "security": 0.253,
+   "tools-launches": 0.33
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Ej Dickson"
+   ],
+   "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "off",
+  "id": "1c76b56be7bd",
+  "kind": "news",
+  "published": "2026-12-17T11:45:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+  "tags": [],
+  "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+  "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.329,
+   "enterprise": 0.299,
+   "mlops": 0.962,
+   "open-source": 0.328,
+   "research": 0.381,
+   "security": 0.449,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "c72a22ae8aa7",
+  "kind": "news",
+  "published": "2026-12-17T10:27:01Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban.",
+  "tags": [],
+  "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+  "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
+ },
+ {
+  "categories": [
    "ai-ml"
   ],
   "category_scores": {
@@ -311,6 +1343,34 @@
  },
  {
   "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.394,
+   "ai-ml": 0.478,
+   "genai-llm": 0.499,
+   "mlops": 0.385,
+   "open-source": 1.0,
+   "research": 0.294
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "824bc9422260",
+  "kind": "news",
+  "published": "2026-12-17T00:00:00Z",
+  "score": 30.0,
+  "source_id": "huggingface",
+  "summary": "We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction of the tokens.",
+  "tags": [],
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm"
+ },
+ {
+  "categories": [
    "agents",
    "genai-llm",
    "enterprise"
@@ -344,6 +1404,36 @@
   ],
   "title": "PerfectTed is making AI everyone’s advantage",
   "url": "https://openai.com/business/customer-stories/perfectted"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.302,
+   "ai-ml": 0.307,
+   "enterprise": 0.517,
+   "mlops": 0.376,
+   "open-source": 0.285,
+   "research": 0.294,
+   "security": 1.0,
+   "tools-launches": 0.273
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png"
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "2521eacaea28",
+  "kind": "news",
+  "published": "2026-12-17T00:00:00Z",
+  "score": 30.0,
+  "source_id": "huggingface",
+  "summary": "Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment.",
+  "tags": [],
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
  },
  {
   "categories": [
@@ -538,7 +1628,14 @@
    "research": 0.384,
    "tools-launches": 0.45
   },
-  "coverage": [],
+  "coverage": [
+   {
+    "published": "2026-12-17T11:56:38Z",
+    "source_id": "decoder",
+    "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+    "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/"
+   }
+  ],
   "extra": {
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -547,7 +1644,7 @@
   "id": "057414f2b5dc",
   "kind": "news",
   "published": "2026-12-16T20:03:38Z",
-  "score": 34.0,
+  "score": 46.0,
   "source_id": "deepmind",
   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
   "tags": [],
@@ -814,14 +1911,15 @@
    "authors": [
     "Or Tal",
     "Yossi Adi"
-   ]
+   ],
+   "upvotes": 12
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "2151a1329aa5",
   "kind": "paper",
   "published": "2026-12-16T18:59:00Z",
-  "score": 8.0,
+  "score": 30.2,
   "source_id": "arxiv",
   "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument.",
   "tags": [
@@ -2761,6 +3859,12 @@
     "source_id": "verge",
     "title": "Google scraps plan to force schools to allow AI summaries to use search",
     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+   },
+   {
+    "published": "2026-12-17T10:49:51Z",
+    "source_id": "decoder",
+    "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+    "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/"
    }
   ],
   "extra": {
@@ -2774,7 +3878,7 @@
   "id": "7df2261b845a",
   "kind": "news",
   "published": "2026-12-16T17:39:53Z",
-  "score": 32.0,
+  "score": 39.0,
   "source_id": "techcrunch",
   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
   "tags": [],
@@ -2800,14 +3904,15 @@
     "Samuel Yuan",
     "Hongning Wang",
     "Kaku Benti"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "19e0454ae29a",
   "kind": "paper",
   "published": "2026-12-16T17:37:31Z",
-  "score": 8.0,
+  "score": 14.0,
   "source_id": "arxiv",
   "summary": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming.",
   "tags": [
@@ -4761,6 +5866,40 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "genai-llm": 0.46
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Michael Dinzinger",
+    "Saber Zerhoudi",
+    "Michael Granitzer"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.26861",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26861.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "ea258fff4dba",
+  "kind": "paper",
+  "published": "2026-12-16T16:05:24Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses.",
+  "tags": [
+   "Research"
+  ],
+  "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+  "url": "https://arxiv.org/abs/2612.26861"
+ },
+ {
+  "categories": [
    "genai-llm"
   ],
   "category_scores": {
@@ -5781,6 +6920,46 @@
  },
  {
   "categories": [
+   "nlp",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.424,
+   "genai-llm": 0.75,
+   "nlp": 0.999,
+   "research": 0.514
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Benjamin Minixhofer",
+    "Clara Meister",
+    "Omer Goldman",
+    "Anna Korhonen",
+    "Edoardo M. Ponti"
+   ],
+   "github": "https://github.com/bminixhofer/implicit-neural-tokenizers",
+   "hf_url": "https://huggingface.co/papers/2612.26601",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26601.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "f10bf33b4b1f",
+  "kind": "paper",
+  "published": "2026-12-16T13:53:58Z",
+  "score": 36.0,
+  "source_id": "hf-papers",
+  "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Implicit Neural Tokenizers",
+  "url": "https://arxiv.org/abs/2612.26601"
+ },
+ {
+  "categories": [
    "robotics",
    "research"
   ],
@@ -6110,6 +7289,42 @@
  },
  {
   "categories": [
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.509,
+   "genai-llm": 0.45,
+   "mlops": 0.888,
+   "open-source": 0.402,
+   "research": 0.681
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jesper Derehag"
+   ],
+   "github": "https://github.com/MidbrainAI/online-context-distillation",
+   "hf_url": "https://huggingface.co/papers/2612.26372",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26372.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "67334ac6a744",
+  "kind": "paper",
+  "published": "2026-12-16T11:09:37Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Online Context Distillation: Learning from a Single Forward Pass",
+  "url": "https://arxiv.org/abs/2612.26372"
+ },
+ {
+  "categories": [
    "open-source"
   ],
   "category_scores": {
@@ -6389,7 +7604,7 @@
    "github": "https://github.com/DAGroup-PKU/PixVerse-Omni",
    "hf_url": "https://huggingface.co/papers/2612.25958",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25958.png",
-   "upvotes": 45
+   "upvotes": 53
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
@@ -6459,14 +7674,14 @@
    "github": "https://github.com/fanegg/NanoRelive",
    "hf_url": "https://huggingface.co/papers/2612.27224",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27224.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "e55350471b78",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction.",
   "tags": [
@@ -6536,14 +7751,14 @@
    "github": "https://github.com/NVlabs/fastgen",
    "hf_url": "https://huggingface.co/papers/2612.27215",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27215.png",
-   "upvotes": 6
+   "upvotes": 9
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "b539527721c0",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 40.8,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons.",
   "tags": [
@@ -6626,14 +7841,14 @@
    "github": "https://github.com/bijiaxihh/Toy-Challenge",
    "hf_url": "https://huggingface.co/papers/2612.26079",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26079.png",
-   "upvotes": 14
+   "upvotes": 16
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "a2a1fb96aed9",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 49.4,
+  "score": 50.5,
   "source_id": "hf-papers",
   "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed.",
   "tags": [
@@ -6668,14 +7883,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.26213",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26213.png",
-   "upvotes": 0
+   "upvotes": 6
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "a15fdc7c2c1e",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 26.0,
+  "score": 42.8,
   "source_id": "hf-papers",
   "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen.",
   "tags": [
@@ -6711,14 +7926,14 @@
    "github": "https://github.com/taoszhang/JevAgent",
    "hf_url": "https://huggingface.co/papers/2612.26255",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26255.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "95d3ac20fd1f",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 39.9,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses.",
   "tags": [
@@ -6752,14 +7967,14 @@
    "github": "https://github.com/iuiuJaon/Lorikeet",
    "hf_url": "https://huggingface.co/papers/2612.26249",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26249.png",
-   "upvotes": 10
+   "upvotes": 13
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "8961d8e84c05",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 46.8,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion).",
   "tags": [
@@ -6914,14 +8129,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.27231",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27231.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "5494e7859dc6",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 39.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier.",
   "tags": [
@@ -6980,14 +8195,14 @@
    "github": "https://github.com/NoizAI/AuraWorld",
    "hf_url": "https://huggingface.co/papers/2612.26709",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26709.png",
-   "upvotes": 16
+   "upvotes": 32
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "4939c6a75753",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 50.5,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design.",
   "tags": [
@@ -7020,7 +8235,7 @@
    "github": "https://github.com/PolyU-VCLab/StreamDuo",
    "hf_url": "https://huggingface.co/papers/2612.26075",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26075.png",
-   "upvotes": 34
+   "upvotes": 41
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
@@ -7196,14 +8411,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.25599",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25599.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "2cf0b6beb661",
   "kind": "paper",
   "published": "2026-12-15T23:06:26Z",
-  "score": 38.0,
+  "score": 39.9,
   "source_id": "hf-papers",
   "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps.",
   "tags": [
@@ -9533,7 +10748,14 @@
    "research": 0.339,
    "security": 0.924
   },
-  "coverage": [],
+  "coverage": [
+   {
+    "published": "2026-12-17T12:03:01Z",
+    "source_id": "decoder",
+    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+    "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/"
+   }
+  ],
   "extra": {
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&amp;h=900&amp;fit=fill"
   },
@@ -9542,7 +10764,7 @@
   "id": "4474ad40f155",
   "kind": "news",
   "published": "2026-12-15T18:00:00Z",
-  "score": 30.0,
+  "score": 42.0,
   "source_id": "openai",
   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
   "tags": [],
@@ -13600,14 +14822,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.23913",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23913.png",
-   "upvotes": 29
+   "upvotes": 31
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "e63d508cde81",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 55.4,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos.",
   "tags": [
@@ -13642,7 +14864,7 @@
    "github": "https://github.com/InternLM/Sage-Evolve",
    "hf_url": "https://huggingface.co/papers/2612.24800",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24800.png",
-   "upvotes": 37
+   "upvotes": 38
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -13798,6 +15020,52 @@
  },
  {
   "categories": [
+   "agents",
+   "enterprise",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.882,
+   "ai-ml": 0.451,
+   "enterprise": 0.847,
+   "genai-llm": 0.357,
+   "mlops": 0.7,
+   "open-source": 0.804,
+   "research": 0.467,
+   "tools-launches": 0.293
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Shruthan Radhakrishna",
+    "Esakkivel Esakkiraja",
+    "Masoud Hashemi",
+    "Khalil Slimi",
+    "Akintunde Oladipo",
+    "Pulkit Pattnaik"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.25636",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25636.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-17T17:58:38Z",
+  "focus": "tech",
+  "id": "88ff275a48ce",
+  "kind": "paper",
+  "published": "2026-12-15T00:00:00Z",
+  "score": 38.0,
+  "source_id": "hf-papers",
+  "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal.",
+  "tags": [
+   "Open source",
+   "Preview",
+   "Enterprise"
+  ],
+  "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+  "url": "https://arxiv.org/abs/2612.25636"
+ },
+ {
+  "categories": [
    "robotics",
    "computer-vision",
    "research"
@@ -13823,14 +15091,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.24271",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24271.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "6c3aba01c15f",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 45.0,
+  "score": 45.9,
   "source_id": "hf-papers",
   "summary": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts.",
   "tags": [
@@ -14058,7 +15326,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.21769",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21769.png",
-   "upvotes": 34
+   "upvotes": 38
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
@@ -14814,7 +16082,7 @@
     "Kunhao Liu",
     "Hao Chen"
    ],
-   "upvotes": 73
+   "upvotes": 77
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -20530,14 +21798,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.09218",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.09218.png",
-   "upvotes": 23
+   "upvotes": 26
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "ff235cf6df03",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 51.5,
+  "score": 52.5,
   "source_id": "hf-papers",
   "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address.",
   "tags": [
@@ -20763,14 +22031,14 @@
    "github": "https://github.com/choiszt/context-for-vla",
    "hf_url": "https://huggingface.co/papers/2612.23105",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23105.png",
-   "upvotes": 14
+   "upvotes": 17
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "b5c0df2c1f6b",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 49.4,
+  "score": 51.0,
   "source_id": "hf-papers",
   "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters.",
   "tags": [
@@ -20868,7 +22136,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.22573",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-   "upvotes": 248
+   "upvotes": 257
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -20939,14 +22207,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.21921",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21921.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-16T19:31:23Z",
   "focus": "tech",
   "id": "99f1beb8c442",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines.",
   "tags": [
@@ -21023,7 +22291,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.21936",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21936.png",
-   "upvotes": 34
+   "upvotes": 191
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
@@ -21065,7 +22333,7 @@
    "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
    "hf_url": "https://huggingface.co/papers/2612.21257",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21257.png",
-   "upvotes": 38
+   "upvotes": 39
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -21157,7 +22425,7 @@
    "github": "https://github.com/HiDream-ai/API-World",
    "hf_url": "https://huggingface.co/papers/2612.22396",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22396.png",
-   "upvotes": 143
+   "upvotes": 183
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -23351,14 +24619,14 @@
    "github": "https://github.com/ai-nuts/self-shot-code",
    "hf_url": "https://huggingface.co/papers/2612.20074",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20074.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "bb251d696dec",
   "kind": "paper",
   "published": "2026-12-12T00:00:00Z",
-  "score": 44.0,
+  "score": 45.0,
   "source_id": "hf-papers",
   "summary": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment.",
   "tags": [
@@ -23548,7 +24816,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.20313",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20313.png",
-   "upvotes": 101
+   "upvotes": 107
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -24182,14 +25450,14 @@
     "Shizhe Chen",
     "Cordelia Schmid"
    ],
-   "upvotes": 0
+   "upvotes": 5
   },
   "fetched": "2026-12-14T19:42:04Z",
   "focus": "tech",
   "id": "b61d9476aca7",
   "kind": "paper",
   "published": "2026-12-11T18:59:41Z",
-  "score": 10.0,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery.",
   "tags": [
@@ -29516,14 +30784,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.14252",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14252.png",
-   "upvotes": 8
+   "upvotes": 14
   },
   "fetched": "2026-12-17T01:50:21Z",
   "focus": "tech",
   "id": "faccb4f833e9",
   "kind": "paper",
   "published": "2026-12-11T00:00:00Z",
-  "score": 43.0,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views.",
   "tags": [
@@ -29597,7 +30865,7 @@
    "github": "https://github.com/YesianRohn/OpenOCRv2",
    "hf_url": "https://huggingface.co/papers/2612.19433",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19433.png",
-   "upvotes": 41
+   "upvotes": 42
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -29832,14 +31100,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.18018",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18018.png",
-   "upvotes": 4
+   "upvotes": 6
   },
   "fetched": "2026-12-16T19:31:23Z",
   "focus": "tech",
   "id": "d10d9a548525",
   "kind": "paper",
   "published": "2026-12-11T00:00:00Z",
-  "score": 39.9,
+  "score": 42.8,
   "source_id": "hf-papers",
   "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available.",
   "tags": [
@@ -29954,7 +31222,7 @@
    "github": "https://github.com/OpenRSI-Foundation/openphysics-bench",
    "hf_url": "https://huggingface.co/papers/2612.18501",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18501.png",
-   "upvotes": 149
+   "upvotes": 152
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -37303,14 +38571,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.16641",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16641.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "724c50a2652f",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Particle-based inference-time steering improves diffusion generation by reallocating computation according to intermediate rewards, but typically overlooks inter-particle geometry. Reward-driven replacement can therefore discard promising particles whose potential is not yet reflected in their scores.",
   "tags": [
@@ -48859,14 +50127,14 @@
     "Qingda Hu",
     "Yupeng Zheng"
    ],
-   "upvotes": 28
+   "upvotes": 30
   },
   "fetched": "2026-12-09T05:56:16Z",
   "focus": "tech",
   "id": "34df6729c4e1",
   "kind": "paper",
   "published": "2026-12-08T17:13:06Z",
-  "score": 39.1,
+  "score": 39.7,
   "source_id": "arxiv",
   "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure.",
   "tags": [
@@ -61810,7 +63078,7 @@
    "github": "https://github.com/Linxi000/attention-misalignment",
    "hf_url": "https://huggingface.co/papers/2612.11568",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11568.png",
-   "upvotes": 81
+   "upvotes": 97
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
@@ -62862,14 +64130,14 @@
    "github": "https://github.com/adamcwan/mathes",
    "hf_url": "https://huggingface.co/papers/2612.10899",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10899.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "3907e6687bbe",
   "kind": "paper",
   "published": "2026-12-07T00:00:00Z",
-  "score": 45.0,
+  "score": 45.9,
   "source_id": "hf-papers",
   "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap.",
   "tags": [
@@ -66087,14 +67355,14 @@
    "github": "https://github.com/k-Jayus/CLB",
    "hf_url": "https://huggingface.co/papers/2612.09835",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09835.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "97b40da89dc3",
   "kind": "paper",
   "published": "2026-12-06T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions.",
   "tags": [
@@ -76377,14 +77645,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.07094",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07094.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "e39f00e52e4d",
   "kind": "paper",
   "published": "2026-12-04T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models.",
   "tags": [
