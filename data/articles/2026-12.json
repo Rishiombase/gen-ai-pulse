@@ -1,6 +1,383 @@
 [
  {
   "categories": [
+   "computer-vision",
+   "agents",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.597,
+   "ai-ml": 0.32,
+   "computer-vision": 0.632,
+   "genai-llm": 0.45,
+   "open-source": 0.444,
+   "tools-launches": 0.485
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lucas Ropek"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "9c9a7a4a948b",
+  "kind": "news",
+  "published": "2026-12-17T01:09:22Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+  "tags": [],
+  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+  "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.363,
+   "genai-llm": 1.0,
+   "research": 0.389,
+   "tools-launches": 0.606
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-2-1-scaled.png"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "b255a6ed5b2d",
+  "kind": "news",
+  "published": "2026-12-17T01:08:19Z",
+  "score": 25.0,
+  "source_id": "marktechpost",
+  "summary": "Google has released Gemini Decision 2 , a decision model that scores fixed options instead of writing text. It natively reads text, images, audio, video and PDFs . Each answer comes back as a probability your code can branch on. For developers, that means routing, grading and policy checks with no output-token bill.",
+  "tags": [
+   "Available now",
+   "For developers"
+  ],
+  "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+  "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/"
+ },
+ {
+  "categories": [
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.263,
+   "ai-ml": 0.403,
+   "enterprise": 0.319,
+   "open-source": 0.316,
+   "research": 0.753,
+   "robotics": 0.279,
+   "security": 1.0,
+   "tools-launches": 0.263
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "578819d0083c",
+  "kind": "news",
+  "published": "2026-12-17T00:21:58Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.331,
+   "genai-llm": 1.0,
+   "open-source": 0.293,
+   "research": 0.327,
+   "security": 0.26
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "a4d92262a4cb",
+  "kind": "news",
+  "published": "2026-12-16T22:17:40Z",
+  "score": 14.0,
+  "source_id": "simon-willison",
+  "summary": "xkcd 3338: Internet Friends . Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs . Tags: internet-history , xkcd , ai , generative-ai , llms .",
+  "tags": [],
+  "title": "xkcd 3338: Internet Friends",
+  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "mlops": 0.265,
+   "research": 0.65,
+   "security": 0.346
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "fa3cb8f4cc19",
+  "kind": "news",
+  "published": "2026-12-16T21:50:44Z",
+  "score": 24.0,
+  "source_id": "google-research",
+  "summary": "Shravya Shetty, Distinguished Engineer, and Anna Carter, Global Health and Ecosystem Enablement Lead, Google Research",
+  "tags": [
+   "Research"
+  ],
+  "title": "Building planetary resilience against disease outbreaks",
+  "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.263,
+   "ai-ml": 0.43,
+   "genai-llm": 0.258,
+   "robotics": 0.262,
+   "security": 1.0,
+   "tools-launches": 0.298
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "off",
+  "id": "57e55e4fa5c8",
+  "kind": "news",
+  "published": "2026-12-16T20:48:54Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+  "tags": [],
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.394,
+   "enterprise": 0.334,
+   "genai-llm": 0.29,
+   "open-source": 0.264,
+   "research": 0.302,
+   "robotics": 0.295,
+   "security": 0.421,
+   "tools-launches": 0.364
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Will Knight"
+   ],
+   "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "47cfb2afdcb5",
+  "kind": "news",
+  "published": "2026-12-16T20:45:00Z",
+  "score": 22.0,
+  "source_id": "wired",
+  "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+  "tags": [],
+  "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+  "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.339,
+   "enterprise": 0.39,
+   "mlops": 0.35,
+   "open-source": 0.323,
+   "research": 0.45,
+   "security": 0.428,
+   "tools-launches": 0.96
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Amanda Silberling"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "off",
+  "id": "85874d110fab",
+  "kind": "news",
+  "published": "2026-12-16T20:40:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "tags": [],
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+ },
+ {
+  "categories": [
+   "agents",
+   "enterprise",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.848,
+   "enterprise": 0.812,
+   "genai-llm": 0.294,
+   "mlops": 0.276,
+   "open-source": 0.268,
+   "research": 0.306,
+   "security": 0.252,
+   "tools-launches": 0.633
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Allie Rawson"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-1.png"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "57752613ef62",
+  "kind": "news",
+  "published": "2026-12-16T20:36:31Z",
+  "score": 14.0,
+  "source_id": "aws-ml",
+  "summary": "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs. A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care about and why. Teams often A/B test the finished copy after launch.",
+  "tags": [],
+  "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+  "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "genai-llm": 0.907,
+   "research": 0.384,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "057414f2b5dc",
+  "kind": "news",
+  "published": "2026-12-16T20:03:38Z",
+  "score": 34.0,
+  "source_id": "deepmind",
+  "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+  "tags": [],
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.337,
+   "genai-llm": 0.932,
+   "nlp": 0.272,
+   "open-source": 0.45,
+   "research": 0.412,
+   "security": 0.373
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "546b3c64e6bb",
+  "kind": "news",
+  "published": "2026-12-16T20:00:42Z",
+  "score": 20.0,
+  "source_id": "decoder",
+  "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating.",
+  "tags": [],
+  "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+  "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
+ },
+ {
+  "categories": [
+   "agents",
+   "security",
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.994,
+   "enterprise": 0.708,
+   "genai-llm": 0.282,
+   "mlops": 0.574,
+   "open-source": 0.316,
+   "research": 0.274,
+   "robotics": 0.329,
+   "security": 0.756,
+   "tools-launches": 0.321
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Stephen Collins"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/Stephen-Headshot.jpg"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "691e64a24bee",
+  "kind": "news",
+  "published": "2026-12-16T19:53:32Z",
+  "score": 16.0,
+  "source_id": "aws-ml",
+  "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed.",
+  "tags": [],
+  "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+  "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+ },
+ {
+  "categories": [
    "security"
   ],
   "category_scores": {
@@ -142,7 +519,14 @@
    "research": 0.266,
    "tools-launches": 0.984
   },
-  "coverage": [],
+  "coverage": [
+   {
+    "published": "2026-12-16T20:38:07Z",
+    "source_id": "techcrunch",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+   }
+  ],
   "extra": {
    "authors": [
     "Stevie Bonifield"
@@ -154,7 +538,7 @@
   "id": "1bc2e8ce2296",
   "kind": "news",
   "published": "2026-12-16T18:30:00Z",
-  "score": 20.0,
+  "score": 32.0,
   "source_id": "verge",
   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [. ]",
   "tags": [
@@ -561,6 +945,12 @@
     "source_id": "deepmind",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+   },
+   {
+    "published": "2026-12-16T22:01:11Z",
+    "source_id": "techcrunch",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
    }
   ],
   "extra": {
@@ -574,7 +964,7 @@
   "id": "6d1aade10c4e",
   "kind": "news",
   "published": "2026-12-16T16:00:00Z",
-  "score": 34.0,
+  "score": 46.0,
   "source_id": "google-ai",
   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
   "tags": [
@@ -1373,6 +1763,34 @@
   "tags": [],
   "title": "How Brex is testing Daybreak to speed up security reviews",
   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.344,
+   "computer-vision": 1.0,
+   "genai-llm": 0.825,
+   "research": 0.411
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png"
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "3981d5143fdf",
+  "kind": "news",
+  "published": "2026-12-16T00:00:00Z",
+  "score": 30.0,
+  "source_id": "apple-ml",
+  "summary": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images.",
+  "tags": [
+   "Research"
+  ],
+  "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+  "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition"
  },
  {
   "categories": [
@@ -2836,14 +3254,14 @@
     "Aron Asefaw",
     "Léo Meynent"
    ],
-   "upvotes": 2
+   "upvotes": 4
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "39bc0dac01cb",
   "kind": "paper",
   "published": "2026-12-15T18:37:40Z",
-  "score": 19.5,
+  "score": 23.9,
   "source_id": "arxiv",
   "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly.",
   "tags": [
@@ -3416,14 +3834,15 @@
     "Trung Bui",
     "Branislav Kveton",
     "Yong Jae Lee"
-   ]
+   ],
+   "upvotes": 3
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "4a6e50b323d2",
   "kind": "paper",
   "published": "2026-12-15T18:10:24Z",
-  "score": 8.0,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes.",
   "tags": [
@@ -4321,14 +4740,15 @@
     "Feishi Wang",
     "Changhe Chen",
     "Xiangyu Shi"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "89921ab9d640",
   "kind": "paper",
   "published": "2026-12-15T17:29:15Z",
-  "score": 8.0,
+  "score": 14.0,
   "source_id": "arxiv",
   "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting.",
   "tags": [
@@ -7784,7 +8204,7 @@
    "github": "https://github.com/InternLM/Sage-Evolve",
    "hf_url": "https://huggingface.co/papers/2612.24800",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24800.png",
-   "upvotes": 32
+   "upvotes": 36
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -7857,14 +8277,14 @@
    "github": "https://github.com/EonHao/AgentEcho",
    "hf_url": "https://huggingface.co/papers/2612.24280",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24280.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "b3831b7b9a8d",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 42.8,
+  "score": 44.0,
   "source_id": "hf-papers",
   "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap.",
   "tags": [
@@ -7965,14 +8385,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.24271",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24271.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "6c3aba01c15f",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 44.0,
+  "score": 45.0,
   "source_id": "hf-papers",
   "summary": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts.",
   "tags": [
@@ -8001,14 +8421,14 @@
    "github": "https://github.com/af-74413592/looped-delta-ngram",
    "hf_url": "https://huggingface.co/papers/2612.24932",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24932.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "68b6ce77e3d5",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address.",
   "tags": [
@@ -8041,14 +8461,14 @@
    "github": "https://github.com/baidu/Unlimited-SVG",
    "hf_url": "https://huggingface.co/papers/2612.24780",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24780.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "62cf09eef4ed",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 40.8,
+  "score": 42.0,
   "source_id": "hf-papers",
   "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic.",
   "tags": [
@@ -8081,14 +8501,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.24835",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24835.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "619b826cdb8a",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 47.5,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline.",
   "tags": [
@@ -8119,14 +8539,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.24625",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24625.png",
-   "upvotes": 7
+   "upvotes": 9
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "615756968605",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 44.0,
+  "score": 45.9,
   "source_id": "hf-papers",
   "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value.",
   "tags": [
@@ -8159,14 +8579,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.24999",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24999.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "4eefb16fdcdb",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 46.8,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms.",
   "tags": [
@@ -8229,7 +8649,7 @@
    "github": "https://github.com/SeerRay-Lab/AV-DuplexBench",
    "hf_url": "https://huggingface.co/papers/2612.11004",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11004.png",
-   "upvotes": 37
+   "upvotes": 41
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -8379,14 +8799,14 @@
    "github": "https://github.com/Jeryi-Sun/ai-science-navigator",
    "hf_url": "https://huggingface.co/papers/2612.23625",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23625.png",
-   "upvotes": 19
+   "upvotes": 22
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "0dbbfb125ab7",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 49.9,
+  "score": 51.1,
   "source_id": "hf-papers",
   "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation.",
   "tags": [
@@ -8915,7 +9335,7 @@
     "Kunhao Liu",
     "Hao Chen"
    ],
-   "upvotes": 59
+   "upvotes": 65
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -12635,14 +13055,15 @@
     "Dahai Peng",
     "Lifan Zhao",
     "Jizhan Fang"
-   ]
+   ],
+   "upvotes": 2
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "7e4ca2e5437f",
   "kind": "paper",
   "published": "2026-12-14T16:34:10Z",
-  "score": 10.0,
+  "score": 19.5,
   "source_id": "arxiv",
   "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing.",
   "tags": [
@@ -14587,14 +15008,14 @@
    "github": "https://github.com/facebookresearch/ArtRL",
    "hf_url": "https://huggingface.co/papers/2612.21970",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21970.png",
-   "upvotes": 20
+   "upvotes": 22
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "ffdcfee4e9c7",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 50.4,
+  "score": 51.1,
   "source_id": "hf-papers",
   "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy.",
   "tags": [
@@ -14669,7 +15090,7 @@
    "github": "https://github.com/cvlab-kaist/TAM",
    "hf_url": "https://huggingface.co/papers/2612.22942",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22942.png",
-   "upvotes": 35
+   "upvotes": 36
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -14740,14 +15161,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.21946",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21946.png",
-   "upvotes": 19
+   "upvotes": 20
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "c9892f226ee1",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 51.9,
+  "score": 52.4,
   "source_id": "hf-papers",
   "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems.",
   "tags": [
@@ -14845,7 +15266,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.22573",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-   "upvotes": 218
+   "upvotes": 227
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -14956,14 +15377,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.24370",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24370.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "770a3054e282",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer.",
   "tags": [
@@ -14998,7 +15419,7 @@
    "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
    "hf_url": "https://huggingface.co/papers/2612.21257",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21257.png",
-   "upvotes": 34
+   "upvotes": 36
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
@@ -15090,7 +15511,7 @@
    "github": "https://github.com/HiDream-ai/API-World",
    "hf_url": "https://huggingface.co/papers/2612.22396",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22396.png",
-   "upvotes": 83
+   "upvotes": 98
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -15212,7 +15633,7 @@
    "github": "https://github.com/facebookresearch/flex",
    "hf_url": "https://huggingface.co/papers/2612.21487",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21487.png",
-   "upvotes": 54
+   "upvotes": 57
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -16257,14 +16678,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.21234",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21234.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "c3a6f5e2e882",
   "kind": "paper",
   "published": "2026-12-13T00:00:00Z",
-  "score": 44.8,
+  "score": 45.5,
   "source_id": "hf-papers",
   "summary": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution.",
   "tags": [
@@ -16529,14 +16950,14 @@
    "github": "https://github.com/pgg3/delta-softmax",
    "hf_url": "https://huggingface.co/papers/2612.20844",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20844.png",
-   "upvotes": 10
+   "upvotes": 12
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "161ec5281fdb",
   "kind": "paper",
   "published": "2026-12-13T00:00:00Z",
-  "score": 44.8,
+  "score": 46.2,
   "source_id": "hf-papers",
   "summary": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel.",
   "tags": [
@@ -17481,7 +17902,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.20313",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20313.png",
-   "upvotes": 98
+   "upvotes": 99
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
@@ -17496,6 +17917,46 @@
   ],
   "title": "NexTron: Next-Generation Training Engine for Frontier Models",
   "url": "https://arxiv.org/abs/2612.20313"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.275,
+   "genai-llm": 0.346,
+   "research": 0.437,
+   "robotics": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Denys Iliash",
+    "Weikun Peng",
+    "Qirui Wu",
+    "Sicheng He",
+    "Unnat Jain",
+    "Rao Fu"
+   ],
+   "github": "https://github.com/3dlg-hcvc/fulldexart",
+   "hf_url": "https://huggingface.co/papers/2612.19799",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19799.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "6cfff27fbe09",
+  "kind": "paper",
+  "published": "2026-12-12T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body dexterous manipulation of articulated objects in furnished scenes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+  "url": "https://arxiv.org/abs/2612.19799"
  },
  {
   "categories": [
@@ -17519,14 +17980,14 @@
    "github": "https://github.com/UTSA-VIRLab/EgoShift",
    "hf_url": "https://huggingface.co/papers/2612.20218",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20218.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-16T19:31:23Z",
   "focus": "tech",
   "id": "6072d0433701",
   "kind": "paper",
   "published": "2026-12-12T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They report one pooled accuracy per model, and guard against guessing with balanced answers, human references and text-only controls. By that measure the strongest models look close to solving the task.",
   "tags": [
@@ -17562,14 +18023,14 @@
    "github": "https://github.com/isLinXu/awesome-visual-reasoning",
    "hf_url": "https://huggingface.co/papers/2612.20089",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20089.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-16T19:31:23Z",
   "focus": "tech",
   "id": "5160e828d925",
   "kind": "paper",
   "published": "2026-12-12T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer.",
   "tags": [
@@ -17605,14 +18066,14 @@
    "github": "https://github.com/DanHrmti/TeLAWM",
    "hf_url": "https://huggingface.co/papers/2612.20272",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20272.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "4b8c6d534a76",
   "kind": "paper",
   "published": "2026-12-12T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon.",
   "tags": [
@@ -21503,14 +21964,14 @@
     "Seoung Wug Oh",
     "Seon Joo Kim"
    ],
-   "upvotes": 19
+   "upvotes": 20
   },
   "fetched": "2026-12-14T19:42:04Z",
   "focus": "tech",
   "id": "85d999dd453c",
   "kind": "paper",
   "published": "2026-12-11T15:32:14Z",
-  "score": 33.9,
+  "score": 34.4,
   "source_id": "arxiv",
   "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations.",
   "tags": [
@@ -23344,6 +23805,46 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.255,
+   "computer-vision": 0.45,
+   "genai-llm": 0.338,
+   "research": 0.469,
+   "robotics": 0.809
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Daniel Wang",
+    "Lan Wang",
+    "Yu-Jhe Li",
+    "Ayush Jain",
+    "Phillip Lee",
+    "Ruxiao Duan"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.14252",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14252.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-17T01:50:21Z",
+  "focus": "tech",
+  "id": "faccb4f833e9",
+  "kind": "paper",
+  "published": "2026-12-11T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+  "url": "https://arxiv.org/abs/2612.14252"
+ },
+ {
+  "categories": [
    "research",
    "nlp"
   ],
@@ -23601,14 +24102,14 @@
    "github": "https://github.com/PKU-VaLuE-Lab/CoGrow",
    "hf_url": "https://huggingface.co/papers/2612.18192",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18192.png",
-   "upvotes": 28
+   "upvotes": 29
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "df399de5c0a3",
   "kind": "paper",
   "published": "2026-12-11T00:00:00Z",
-  "score": 53.1,
+  "score": 53.4,
   "source_id": "hf-papers",
   "summary": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers.",
   "tags": [
@@ -23642,14 +24143,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.18018",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18018.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-16T19:31:23Z",
   "focus": "tech",
   "id": "d10d9a548525",
   "kind": "paper",
   "published": "2026-12-11T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available.",
   "tags": [
@@ -30797,14 +31298,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.15996",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15996.png",
-   "upvotes": 15
+   "upvotes": 17
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "a332dc06d19a",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 50.0,
+  "score": 51.0,
   "source_id": "hf-papers",
   "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference.",
   "tags": [
@@ -42669,14 +43170,14 @@
     "Qingda Hu",
     "Yupeng Zheng"
    ],
-   "upvotes": 27
+   "upvotes": 28
   },
   "fetched": "2026-12-09T05:56:16Z",
   "focus": "tech",
   "id": "34df6729c4e1",
   "kind": "paper",
   "published": "2026-12-08T17:13:06Z",
-  "score": 38.8,
+  "score": 39.1,
   "source_id": "arxiv",
   "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure.",
   "tags": [
@@ -47774,14 +48275,14 @@
    "github": "https://github.com/jiangLLM/Poisson-Init",
    "hf_url": "https://huggingface.co/papers/2612.12933",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12933.png",
-   "upvotes": 7
+   "upvotes": 9
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "d1268bb66319",
   "kind": "paper",
   "published": "2026-12-08T00:00:00Z",
-  "score": 42.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel.",
   "tags": [
@@ -48256,14 +48757,14 @@
    "github": "https://github.com/weikaih04/wildtrack3d",
    "hf_url": "https://huggingface.co/papers/2612.12963",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12963.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-16T19:31:23Z",
   "focus": "tech",
   "id": "827764edcebe",
   "kind": "paper",
   "published": "2026-12-08T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track 3D objects by combining 2D tracking methods with single-frame 3D detection, independently estimating geometry in each frame fails to exploit information accumulated across observations.",
   "tags": [
@@ -64976,14 +65477,14 @@
     "Xiao Cao",
     "Haolin Liu"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-07T13:51:47Z",
   "focus": "tech",
   "id": "5784cd49e6b4",
   "kind": "paper",
   "published": "2026-12-04T18:41:29Z",
-  "score": 17.5,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts.",
   "tags": [
@@ -80980,14 +81481,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.04978",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04978.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-16T08:43:10Z",
   "focus": "tech",
   "id": "d321d05ac816",
   "kind": "paper",
   "published": "2026-12-03T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible.",
   "tags": [
@@ -89980,7 +90481,7 @@
   "published": "2026-12-01T23:45:58Z",
   "score": 20.0,
   "source_id": "techcrunch",
-  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "summary": "",
   "tags": [],
   "title": "The unfolding Jensen Huang scandal: a timeline",
   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"

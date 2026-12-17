@@ -18704,14 +18704,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.19103",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19103.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-15T15:29:59Z",
   "focus": "tech",
   "id": "80b033061a71",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 26.0,
+  "score": 32.0,
   "source_id": "hf-papers",
   "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly to form, while 1-5 LLM-judge rubrics hit a ceiling on short synthetic stories.",
   "tags": [
