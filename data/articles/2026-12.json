@@ -1,6 +1,141 @@
 [
  {
   "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.33,
+   "ai-ml": 0.592,
+   "enterprise": 0.904,
+   "mlops": 0.253,
+   "research": 0.305,
+   "robotics": 0.295,
+   "security": 0.45,
+   "tools-launches": 0.385
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
+  },
+  "fetched": "2026-12-19T21:30:05Z",
+  "focus": "tech",
+  "id": "db3842156396",
+  "kind": "news",
+  "published": "2026-12-19T20:43:28Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "tags": [],
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.32,
+   "ai-ml": 0.459,
+   "enterprise": 0.325,
+   "genai-llm": 0.257,
+   "open-source": 0.358,
+   "research": 0.429,
+   "robotics": 0.353,
+   "security": 1.0,
+   "tools-launches": 0.307
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-19T21:30:05Z",
+  "focus": "tech",
+  "id": "a0810aa18a74",
+  "kind": "news",
+  "published": "2026-12-19T20:05:57Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”",
+  "tags": [],
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "ai-ml": 0.33,
+   "genai-llm": 0.538,
+   "mlops": 0.292,
+   "open-source": 1.0,
+   "research": 0.329
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6.png"
+  },
+  "fetched": "2026-12-19T21:30:05Z",
+  "focus": "tech",
+  "id": "e1a3b9661ce3",
+  "kind": "news",
+  "published": "2026-12-19T19:11:05Z",
+  "score": 16.0,
+  "source_id": "marktechpost",
+  "summary": "Amazon Ergo has 1.1T parameters, yet each token touches only 55B of them. That gap comes from mixture of experts (MoE). It is the design behind most large open-weight models of 2026. Examples include Ergo, MiniMax M4, Mistral 5 and Qwen4.",
+  "tags": [
+   "Open source"
+  ],
+  "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+  "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/"
+ },
+ {
+  "categories": [
+   "nlp",
+   "tools-launches",
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.352,
+   "ai-ml": 0.268,
+   "genai-llm": 0.45,
+   "nlp": 0.852,
+   "open-source": 0.713,
+   "tools-launches": 0.719
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-scaled.png"
+  },
+  "fetched": "2026-12-19T21:30:05Z",
+  "focus": "tech",
+  "id": "d19867008a83",
+  "kind": "news",
+  "published": "2026-12-19T18:34:00Z",
+  "score": 19.0,
+  "source_id": "marktechpost",
+  "summary": "Inworld AI has released Realtime STT-1.5 , a streaming speech-to-text model built for voice agents. Inworld Realtime STT-1.5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1.",
+  "tags": [
+   "Open source",
+   "Available now"
+  ],
+  "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+  "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/"
+ },
+ {
+  "categories": [
    "agents",
    "genai-llm"
   ],
@@ -3523,7 +3658,7 @@
     "Diaa Addeen Abuhani",
     "Mazen Hany"
    ],
-   "upvotes": 46
+   "upvotes": 47
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -5665,14 +5800,14 @@
    "github": "https://github.com/mazihan880/CodeVerifier",
    "hf_url": "https://huggingface.co/papers/2612.29253",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29253.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "1d154f8c830c",
   "kind": "paper",
   "published": "2026-12-17T17:52:14Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting.",
   "tags": [
@@ -5847,7 +5982,7 @@
     "Boxue Yang",
     "Hanqing Wang"
    ],
-   "upvotes": 57
+   "upvotes": 58
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -6271,7 +6406,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.29160",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
-   "upvotes": 64
+   "upvotes": 65
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -6676,7 +6811,7 @@
    "github": "https://github.com/LARK-AI-Lab/Recurva",
    "hf_url": "https://huggingface.co/papers/2612.29132",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
-   "upvotes": 48
+   "upvotes": 49
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
@@ -6715,14 +6850,14 @@
    "github": "https://github.com/IsraelBenDavid/StereoGraft",
    "hf_url": "https://huggingface.co/papers/2612.29130",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29130.png",
-   "upvotes": 21
+   "upvotes": 22
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "d11018ccbe80",
   "kind": "paper",
   "published": "2026-12-17T16:53:57Z",
-  "score": 50.8,
+  "score": 51.1,
   "source_id": "hf-papers",
   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge.",
   "tags": [
@@ -7095,7 +7230,7 @@
    "github": "https://github.com/czg1225/PEAR-Go",
    "hf_url": "https://huggingface.co/papers/2612.29072",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29072.png",
-   "upvotes": 43
+   "upvotes": 45
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -8310,7 +8445,7 @@
    "github": "https://github.com/Tulirous/ARC-AGI-3D",
    "hf_url": "https://huggingface.co/papers/2612.28817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28817.png",
-   "upvotes": 80
+   "upvotes": 82
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
@@ -8708,14 +8843,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.28528",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28528.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
   "id": "6a716ec07dee",
   "kind": "paper",
   "published": "2026-12-17T12:24:06Z",
-  "score": 42.8,
+  "score": 44.0,
   "source_id": "hf-papers",
   "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed.",
   "tags": [
@@ -10530,14 +10665,14 @@
     "Pan Li",
     "Ting Yu"
    ],
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "1731595f4e0b",
   "kind": "paper",
   "published": "2026-12-17T09:52:55Z",
-  "score": 31.5,
+  "score": 32.2,
   "source_id": "arxiv",
   "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves.",
   "tags": [
@@ -11021,14 +11156,14 @@
    "github": "https://github.com/tazolabs/DECIDE",
    "hf_url": "https://huggingface.co/papers/2612.28106",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28106.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
   "id": "dc55acf00cf5",
   "kind": "paper",
   "published": "2026-12-17T07:40:36Z",
-  "score": 36.5,
+  "score": 39.0,
   "source_id": "hf-papers",
   "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare.",
   "tags": [
@@ -11540,14 +11675,14 @@
    "github": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
    "hf_url": "https://huggingface.co/papers/2612.29142",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29142.png",
-   "upvotes": 16
+   "upvotes": 17
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "54d3a5cbbb0e",
   "kind": "paper",
   "published": "2026-12-17T00:00:00Z",
-  "score": 48.5,
+  "score": 49.0,
   "source_id": "hf-papers",
   "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety-critical decisions such as path planning and obstacle avoidance.",
   "tags": [
@@ -17980,14 +18115,14 @@
    "github": "https://github.com/Visionary-Laboratory/SceneCompiler",
    "hf_url": "https://huggingface.co/papers/2612.26210",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26210.png",
-   "upvotes": 20
+   "upvotes": 21
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "2d9ee2ef80be",
   "kind": "paper",
   "published": "2026-12-16T09:25:33Z",
-  "score": 50.4,
+  "score": 50.8,
   "source_id": "hf-papers",
   "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame.",
   "tags": [
@@ -25986,7 +26121,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.25628",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25628.png",
-   "upvotes": 50
+   "upvotes": 51
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
@@ -26416,14 +26551,14 @@
    "github": "https://github.com/facebookresearch/parry",
    "hf_url": "https://huggingface.co/papers/2612.23707",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23707.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-19T00:42:44Z",
   "focus": "tech",
   "id": "347f01edec09",
   "kind": "paper",
   "published": "2026-12-15T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates.",
   "tags": [
@@ -33356,14 +33491,14 @@
    "github": "https://github.com/MM-Speech/AudioGram",
    "hf_url": "https://huggingface.co/papers/2612.22854",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22854.png",
-   "upvotes": 19
+   "upvotes": 20
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "7b14e5a29422",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 51.9,
+  "score": 52.4,
   "source_id": "hf-papers",
   "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time.",
   "tags": [
@@ -36214,14 +36349,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.19947",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19947.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "4e4d78351414",
   "kind": "paper",
   "published": "2026-12-12T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the standard horizon.",
   "tags": [
