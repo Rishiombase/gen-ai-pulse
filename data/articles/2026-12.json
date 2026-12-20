@@ -1,6 +1,308 @@
 [
  {
   "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.293,
+   "ai-ml": 0.351,
+   "genai-llm": 0.45,
+   "open-source": 0.343,
+   "security": 0.93,
+   "tools-launches": 0.372
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "ca4e49265755",
+  "kind": "news",
+  "published": "2026-12-20T17:26:34Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+  "tags": [],
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.527,
+   "enterprise": 0.31,
+   "mlops": 0.536,
+   "open-source": 0.273,
+   "research": 0.327,
+   "security": 1.0,
+   "tools-launches": 0.34
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "d75d996ccc67",
+  "kind": "news",
+  "published": "2026-12-20T16:38:16Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone.",
+  "tags": [
+   "Preview"
+  ],
+  "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+  "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.426,
+   "ai-ml": 0.85,
+   "enterprise": 0.357,
+   "genai-llm": 0.365,
+   "mlops": 0.32,
+   "open-source": 0.45,
+   "research": 0.356,
+   "robotics": 0.393,
+   "security": 0.347,
+   "tools-launches": 0.333
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Julie Bort"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "42f62d9a9131",
+  "kind": "news",
+  "published": "2026-12-20T16:10:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+  "tags": [],
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.313,
+   "enterprise": 0.322,
+   "genai-llm": 0.299,
+   "mlops": 0.271,
+   "open-source": 0.433,
+   "research": 0.345,
+   "security": 0.34,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "8619b8e1c2e3",
+  "kind": "news",
+  "published": "2026-12-20T16:03:37Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined.",
+  "tags": [],
+  "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+  "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.324,
+   "ai-ml": 0.605,
+   "enterprise": 0.41,
+   "genai-llm": 0.251,
+   "mlops": 0.273,
+   "open-source": 0.272,
+   "research": 0.947,
+   "security": 0.45,
+   "tools-launches": 0.385
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "12ee28f2ffc3",
+  "kind": "news",
+  "published": "2026-12-20T15:54:23Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Tech companies are using terms of service to block independent AI tests",
+  "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.277,
+   "enterprise": 0.272,
+   "genai-llm": 0.294,
+   "open-source": 0.413,
+   "security": 0.281
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Michal Sutter"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-scaled.png"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "6b36f0ac120a",
+  "kind": "news",
+  "published": "2026-12-20T15:20:41Z",
+  "score": 19.0,
+  "source_id": "marktechpost",
+  "summary": "Key Takeaways . LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript.",
+  "tags": [
+   "API"
+  ],
+  "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+  "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"
+ },
+ {
+  "categories": [
+   "mlops",
+   "open-source"
+  ],
+  "category_scores": {
+   "ai-ml": 0.603,
+   "genai-llm": 0.504,
+   "mlops": 0.889,
+   "open-source": 0.681,
+   "research": 0.45,
+   "security": 0.256,
+   "tools-launches": 0.261
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "09001d967718",
+  "kind": "news",
+  "published": "2026-12-20T13:58:05Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent.",
+  "tags": [],
+  "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+  "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.854,
+   "ai-ml": 0.491,
+   "enterprise": 0.315,
+   "genai-llm": 0.411,
+   "nlp": 0.528,
+   "open-source": 0.45,
+   "research": 0.337,
+   "security": 0.303,
+   "tools-launches": 0.42
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "a3f8acc598e5",
+  "kind": "news",
+  "published": "2026-12-20T13:38:00Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off.",
+  "tags": [],
+  "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+  "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.313,
+   "enterprise": 0.281,
+   "genai-llm": 0.581,
+   "mlops": 0.296,
+   "open-source": 0.288,
+   "research": 0.405,
+   "security": 0.268
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png"
+  },
+  "fetched": "2026-12-20T19:24:56Z",
+  "focus": "tech",
+  "id": "d08b2d9f0869",
+  "kind": "news",
+  "published": "2026-12-20T13:15:42Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested.",
+  "tags": [],
+  "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+  "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -3931,7 +4233,7 @@
     "Diaa Addeen Abuhani",
     "Mazen Hany"
    ],
-   "upvotes": 47
+   "upvotes": 48
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -4221,14 +4523,14 @@
     "Kevin Chen",
     "Gordon Wetzstein"
    ],
-   "upvotes": 9
+   "upvotes": 11
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "dafeb131a46d",
   "kind": "paper",
   "published": "2026-12-17T18:51:00Z",
-  "score": 27.9,
+  "score": 29.5,
   "source_id": "arxiv",
   "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information.",
   "tags": [
@@ -6255,7 +6557,7 @@
     "Boxue Yang",
     "Hanqing Wang"
    ],
-   "upvotes": 58
+   "upvotes": 59
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -6679,7 +6981,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.29160",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
-   "upvotes": 67
+   "upvotes": 68
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -7503,7 +7805,7 @@
    "github": "https://github.com/czg1225/PEAR-Go",
    "hf_url": "https://huggingface.co/papers/2612.29072",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29072.png",
-   "upvotes": 48
+   "upvotes": 49
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -7929,7 +8231,7 @@
     "Pengyu Liu",
     "Meng Wang"
    ],
-   "upvotes": 42
+   "upvotes": 43
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -8718,7 +9020,7 @@
    "github": "https://github.com/Tulirous/ARC-AGI-3D",
    "hf_url": "https://huggingface.co/papers/2612.28817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28817.png",
-   "upvotes": 84
+   "upvotes": 87
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
@@ -19329,14 +19631,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.26425",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26425.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "45b8699f1d04",
   "kind": "paper",
   "published": "2026-12-16T00:00:00Z",
-  "score": 41.5,
+  "score": 42.8,
   "source_id": "hf-papers",
   "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted.",
   "tags": [
@@ -42909,14 +43211,14 @@
    "github": "https://github.com/DabiriAghdam/DashWorld",
    "hf_url": "https://huggingface.co/papers/2612.17885",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17885.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "9372f5d1fcca",
   "kind": "paper",
   "published": "2026-12-11T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filtering, selection, or navigation, before observing its outcome.",
   "tags": [
