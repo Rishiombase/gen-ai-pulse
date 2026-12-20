@@ -1,6 +1,35 @@
 [
  {
   "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.963,
+   "ai-ml": 0.542,
+   "enterprise": 0.427,
+   "genai-llm": 0.431,
+   "open-source": 0.299,
+   "research": 0.417,
+   "robotics": 0.26,
+   "security": 0.396,
+   "tools-launches": 0.306
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-20T05:20:29Z",
+  "focus": "tech",
+  "id": "4f6bc478807e",
+  "kind": "news",
+  "published": "2026-12-19T21:53:24Z",
+  "score": 14.0,
+  "source_id": "simon-willison",
+  "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
+  "tags": [],
+  "title": "Quoting Maciej Cegłowski",
+  "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+ },
+ {
+  "categories": [
    "enterprise"
   ],
   "category_scores": {
@@ -3094,14 +3123,14 @@
     "Fatih Porikli",
     "Pinar Yanardag"
    ],
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "48a46762ac31",
   "kind": "paper",
   "published": "2026-12-17T18:59:57Z",
-  "score": 28.8,
+  "score": 29.5,
   "source_id": "arxiv",
   "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another.",
   "tags": [
@@ -3247,14 +3276,14 @@
     "Andreas Bjerregaard",
     "Ole Winther"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "5ab13dedff9a",
   "kind": "paper",
   "published": "2026-12-17T18:59:35Z",
-  "score": 21.9,
+  "score": 23.5,
   "source_id": "arxiv",
   "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution.",
   "tags": [
@@ -4290,14 +4319,14 @@
     "Yulong Cao",
     "Chaowei Xiao"
    ],
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "e5a596c40e31",
   "kind": "paper",
   "published": "2026-12-17T18:44:06Z",
-  "score": 22.0,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios.",
   "tags": [
@@ -6406,7 +6435,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.29160",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
-   "upvotes": 65
+   "upvotes": 67
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -6811,7 +6840,7 @@
    "github": "https://github.com/LARK-AI-Lab/Recurva",
    "hf_url": "https://huggingface.co/papers/2612.29132",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
-   "upvotes": 49
+   "upvotes": 51
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
@@ -7230,7 +7259,7 @@
    "github": "https://github.com/czg1225/PEAR-Go",
    "hf_url": "https://huggingface.co/papers/2612.29072",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29072.png",
-   "upvotes": 45
+   "upvotes": 47
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -7695,14 +7724,14 @@
     "Zeyuan Ding",
     "Yi Zhang"
    ],
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "5dec9e4c4b5a",
   "kind": "paper",
   "published": "2026-12-17T15:52:42Z",
-  "score": 32.8,
+  "score": 33.4,
   "source_id": "arxiv",
   "summary": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly.",
   "tags": [
@@ -8445,7 +8474,7 @@
    "github": "https://github.com/Tulirous/ARC-AGI-3D",
    "hf_url": "https://huggingface.co/papers/2612.28817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28817.png",
-   "upvotes": 82
+   "upvotes": 83
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
@@ -32561,14 +32590,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.21694",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21694.png",
-   "upvotes": 16
+   "upvotes": 17
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "fa9133326294",
   "kind": "paper",
   "published": "2026-12-14T07:54:28Z",
-  "score": 48.5,
+  "score": 49.0,
   "source_id": "hf-papers",
   "summary": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content. However, existing data construction pipelines based on generative models may introduce unintended changes and limit the range of supported editing operations.",
   "tags": [
