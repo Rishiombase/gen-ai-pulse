@@ -1,6 +1,216 @@
 [
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.29,
+   "research": 1.0
+  },
+  "coverage": [
+   {
+    "published": "2026-12-20T11:15:08Z",
+    "source_id": "decoder",
+    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+    "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+   }
+  ],
+  "extra": {
+   "authors": [
+    "Robert Hart"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "78227ba9ce8c",
+  "kind": "news",
+  "published": "2026-12-20T11:59:15Z",
+  "score": 32.0,
+  "source_id": "verge",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+  "tags": [
+   "Research"
+  ],
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.331,
+   "ai-ml": 0.545,
+   "enterprise": 0.906,
+   "genai-llm": 0.279,
+   "open-source": 0.25,
+   "research": 0.817,
+   "robotics": 0.323,
+   "security": 0.3
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "53e94d2a8d4b",
+  "kind": "news",
+  "published": "2026-12-20T11:56:11Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+  "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.318,
+   "ai-ml": 0.651,
+   "enterprise": 0.325,
+   "genai-llm": 0.298,
+   "mlops": 0.31,
+   "nlp": 0.252,
+   "open-source": 0.948,
+   "research": 0.35,
+   "security": 0.372,
+   "tools-launches": 0.863
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "0369cc11a318",
+  "kind": "news",
+  "published": "2026-12-20T10:35:53Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem.",
+  "tags": [
+   "Open source",
+   "Available now"
+  ],
+  "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+  "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.811,
+   "enterprise": 0.327,
+   "open-source": 0.423,
+   "research": 0.268,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Reece Rogers"
+   ],
+   "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "aba737fd492e",
+  "kind": "news",
+  "published": "2026-12-20T10:30:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+  "tags": [],
+  "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+  "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+ },
+ {
+  "categories": [
+   "agents",
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.921,
+   "ai-ml": 0.348,
+   "enterprise": 0.318,
+   "genai-llm": 0.466,
+   "mlops": 0.502,
+   "open-source": 0.384,
+   "research": 0.474,
+   "security": 0.921
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "649347a52486",
+  "kind": "news",
+  "published": "2026-12-20T10:00:20Z",
+  "score": 19.0,
+  "source_id": "decoder",
+  "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module.",
+  "tags": [],
+  "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+  "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.766,
+   "ai-ml": 0.334,
+   "genai-llm": 1.0,
+   "nlp": 0.443,
+   "open-source": 0.356,
+   "research": 0.324,
+   "tools-launches": 0.541
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Michal Sutter"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-scaled.png"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "fdf09403e72f",
+  "kind": "news",
+  "published": "2026-12-20T06:17:58Z",
+  "score": 21.0,
+  "source_id": "marktechpost",
+  "summary": "Google Research has introduced Model Specializer , an experimental agent system for agentic LLM fine-tuning. It lets domain experts adapt foundation models to their own data through natural language. The agent checks data, picks metrics, and chooses between fine-tuning and prompt optimization.",
+  "tags": [
+   "Preview"
+  ],
+  "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+  "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+ },
+ {
+  "categories": [
    "agents"
   ],
   "category_scores": {
@@ -126,6 +336,40 @@
   ],
   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.918,
+   "ai-ml": 0.417,
+   "enterprise": 0.354,
+   "genai-llm": 0.274,
+   "mlops": 0.254,
+   "open-source": 0.318,
+   "research": 0.45,
+   "security": 0.316,
+   "tools-launches": 0.307
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
+  },
+  "fetched": "2026-12-20T12:39:12Z",
+  "focus": "tech",
+  "id": "f2e7b284d7e3",
+  "kind": "news",
+  "published": "2026-12-19T18:46:58Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions.",
+  "tags": [],
+  "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+  "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/"
  },
  {
   "categories": [
@@ -3977,14 +4221,14 @@
     "Kevin Chen",
     "Gordon Wetzstein"
    ],
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "dafeb131a46d",
   "kind": "paper",
   "published": "2026-12-17T18:51:00Z",
-  "score": 27.0,
+  "score": 27.9,
   "source_id": "arxiv",
   "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information.",
   "tags": [
@@ -6879,14 +7123,14 @@
    "github": "https://github.com/IsraelBenDavid/StereoGraft",
    "hf_url": "https://huggingface.co/papers/2612.29130",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29130.png",
-   "upvotes": 22
+   "upvotes": 24
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "d11018ccbe80",
   "kind": "paper",
   "published": "2026-12-17T16:53:57Z",
-  "score": 51.1,
+  "score": 51.9,
   "source_id": "hf-papers",
   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge.",
   "tags": [
@@ -7259,7 +7503,7 @@
    "github": "https://github.com/czg1225/PEAR-Go",
    "hf_url": "https://huggingface.co/papers/2612.29072",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29072.png",
-   "upvotes": 47
+   "upvotes": 48
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
@@ -8474,7 +8718,7 @@
    "github": "https://github.com/Tulirous/ARC-AGI-3D",
    "hf_url": "https://huggingface.co/papers/2612.28817",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28817.png",
-   "upvotes": 83
+   "upvotes": 84
   },
   "fetched": "2026-12-18T19:51:40Z",
   "focus": "tech",
@@ -18225,14 +18469,14 @@
    "github": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
    "hf_url": "https://huggingface.co/papers/2612.25928",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25928.png",
-   "upvotes": 18
+   "upvotes": 19
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "a34bb17f27f7",
   "kind": "paper",
   "published": "2026-12-16T05:24:25Z",
-  "score": 51.5,
+  "score": 51.9,
   "source_id": "hf-papers",
   "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB).",
   "tags": [
@@ -33140,14 +33384,14 @@
    "github": "https://github.com/Lydia-yang/ActAlign",
    "hf_url": "https://huggingface.co/papers/2612.21677",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21677.png",
-   "upvotes": 17
+   "upvotes": 19
   },
   "fetched": "2026-12-18T13:02:12Z",
   "focus": "tech",
   "id": "dba52e726d06",
   "kind": "paper",
   "published": "2026-12-14T00:00:00Z",
-  "score": 51.0,
+  "score": 51.9,
   "source_id": "hf-papers",
   "summary": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under out-of-domain distribution shifts.",
   "tags": [
@@ -42665,14 +42909,14 @@
    "github": "https://github.com/DabiriAghdam/DashWorld",
    "hf_url": "https://huggingface.co/papers/2612.17885",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17885.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "9372f5d1fcca",
   "kind": "paper",
   "published": "2026-12-11T00:00:00Z",
-  "score": 43.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filtering, selection, or navigation, before observing its outcome.",
   "tags": [

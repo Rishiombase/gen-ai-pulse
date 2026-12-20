@@ -1,210 +1,210 @@
 {
  "anthropic": {
-  "checked": "2026-12-20T05:20:30Z",
+  "checked": "2026-12-20T12:39:13Z",
   "items": 0,
-  "last_success": "2026-12-20T05:20:30Z",
-  "ok": true,
-  "seconds": 0.2
- },
- "apple-ml": {
-  "checked": "2026-12-20T05:20:30Z",
-  "items": 0,
-  "last_success": "2026-12-20T05:20:30Z",
-  "ok": true,
-  "seconds": 0.2
- },
- "ars": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 20,
-  "last_success": "2026-12-20T05:20:31Z",
+  "last_success": "2026-12-20T12:39:13Z",
   "ok": true,
   "seconds": 0.4
  },
- "arxiv": {
-  "checked": "2026-12-20T05:20:47Z",
-  "items": 180,
-  "last_success": "2026-12-20T05:20:47Z",
+ "apple-ml": {
+  "checked": "2026-12-20T12:39:13Z",
+  "items": 0,
+  "last_success": "2026-12-20T12:39:13Z",
   "ok": true,
-  "seconds": 15.4
+  "seconds": 0.1
+ },
+ "ars": {
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 20,
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 0.7
+ },
+ "arxiv": {
+  "checked": "2026-12-20T12:39:31Z",
+  "items": 180,
+  "last_success": "2026-12-20T12:39:31Z",
+  "ok": true,
+  "seconds": 15.9
  },
  "aws-ml": {
-  "checked": "2026-12-20T05:20:32Z",
+  "checked": "2026-12-20T12:39:15Z",
   "items": 0,
-  "last_success": "2026-12-20T05:20:32Z",
+  "last_success": "2026-12-20T12:39:15Z",
   "ok": true,
-  "seconds": 0.2
+  "seconds": 0.4
  },
  "bair": {
-  "checked": "2026-12-20T05:20:32Z",
+  "checked": "2026-12-20T12:39:15Z",
   "items": 10,
-  "last_success": "2026-12-20T05:20:32Z",
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 1.8
+ },
+ "decoder": {
+  "checked": "2026-12-20T12:39:16Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:16Z",
+  "ok": true,
+  "seconds": 0.7
+ },
+ "deepmind": {
+  "checked": "2026-12-20T12:39:14Z",
+  "items": 100,
+  "last_success": "2026-12-20T12:39:14Z",
+  "ok": true,
+  "seconds": 0.7
+ },
+ "github-ai": {
+  "checked": "2026-12-20T12:39:14Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:14Z",
   "ok": true,
   "seconds": 1.1
  },
- "decoder": {
-  "checked": "2026-12-20T05:22:01Z",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7f4ec2d402f0>, 'Connection to the-decoder.com timed out. (connect timeout=20)'))",
-  "last_success": "2026-12-19T17:13:06Z",
-  "ok": false
- },
- "deepmind": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 100,
-  "last_success": "2026-12-20T05:20:31Z",
-  "ok": true,
-  "seconds": 0.4
- },
- "github-ai": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 10,
-  "last_success": "2026-12-20T05:20:31Z",
-  "ok": true,
-  "seconds": 0.6
- },
  "google-ai": {
-  "checked": "2026-12-20T05:20:30Z",
+  "checked": "2026-12-20T12:39:13Z",
   "items": 20,
-  "last_success": "2026-12-20T05:20:30Z",
+  "last_success": "2026-12-20T12:39:13Z",
   "ok": true,
   "seconds": 0.2
  },
  "google-research": {
-  "checked": "2026-12-20T05:20:32Z",
+  "checked": "2026-12-20T12:39:14Z",
   "items": 100,
-  "last_success": "2026-12-20T05:20:32Z",
+  "last_success": "2026-12-20T12:39:14Z",
   "ok": true,
-  "seconds": 1.1
+  "seconds": 0.7
  },
  "hf-papers": {
-  "checked": "2026-12-20T05:20:32Z",
+  "checked": "2026-12-20T12:39:15Z",
   "items": 58,
-  "last_success": "2026-12-20T05:20:32Z",
+  "last_success": "2026-12-20T12:39:15Z",
   "ok": true,
-  "seconds": 0.8
+  "seconds": 1.2
  },
  "huggingface": {
-  "checked": "2026-12-20T05:20:30Z",
+  "checked": "2026-12-20T12:39:13Z",
   "items": 0,
-  "last_success": "2026-12-20T05:20:30Z",
+  "last_success": "2026-12-20T12:39:13Z",
   "ok": true,
   "seconds": 0.1
  },
  "ieee": {
-  "checked": "2026-12-20T05:20:31Z",
+  "checked": "2026-12-20T12:39:15Z",
   "items": 0,
-  "last_success": "2026-12-20T05:20:31Z",
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 0.6
+ },
+ "import-ai": {
+  "checked": "2026-12-20T12:39:15Z",
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed",
+  "last_success": "2026-12-20T05:20:32Z",
+  "ok": false
+ },
+ "last-week-ai": {
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 20,
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 0.3
+ },
+ "marktechpost": {
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 0.4
+ },
+ "meta-eng": {
+  "checked": "2026-12-20T12:39:13Z",
+  "items": 0,
+  "last_success": "2026-12-20T12:39:13Z",
   "ok": true,
   "seconds": 0.2
  },
- "import-ai": {
-  "checked": "2026-12-20T05:20:32Z",
-  "items": 20,
-  "last_success": "2026-12-20T05:20:32Z",
-  "ok": true,
-  "seconds": 0.4
- },
- "last-week-ai": {
-  "checked": "2026-12-20T05:20:32Z",
-  "items": 20,
-  "last_success": "2026-12-20T05:20:32Z",
-  "ok": true,
-  "seconds": 0.4
- },
- "marktechpost": {
-  "checked": "2026-12-20T05:20:32Z",
-  "items": 0,
-  "last_success": "2026-12-20T05:20:32Z",
-  "ok": true,
-  "seconds": 0.1
- },
- "meta-eng": {
-  "checked": "2026-12-20T05:20:30Z",
-  "items": 0,
-  "last_success": "2026-12-20T05:20:30Z",
-  "ok": true,
-  "seconds": 0.1
- },
  "microsoft-ai": {
-  "checked": "2026-12-20T05:20:32Z",
+  "checked": "2026-12-20T12:39:15Z",
   "error": "TooManyRedirects: Exceeded 30 redirects.",
   "last_success": "2026-12-19T21:30:06Z",
   "ok": false
  },
  "mit-news-ai": {
-  "checked": "2026-12-20T05:20:31Z",
+  "checked": "2026-12-20T12:39:15Z",
   "items": 50,
-  "last_success": "2026-12-20T05:20:31Z",
+  "last_success": "2026-12-20T12:39:15Z",
   "ok": true,
-  "seconds": 0.7
+  "seconds": 1.3
  },
  "mit-tr": {
-  "checked": "2026-12-20T05:20:31Z",
+  "checked": "2026-12-20T12:39:14Z",
   "items": 0,
-  "last_success": "2026-12-20T05:20:31Z",
+  "last_success": "2026-12-20T12:39:14Z",
+  "ok": true,
+  "seconds": 0.2
+ },
+ "msr": {
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 1.3
+ },
+ "nvidia": {
+  "checked": "2026-12-20T12:39:13Z",
+  "items": 0,
+  "last_success": "2026-12-20T12:39:13Z",
   "ok": true,
   "seconds": 0.1
  },
- "msr": {
-  "checked": "2026-12-20T05:20:31Z",
+ "nvidia-dev": {
+  "checked": "2026-12-20T12:39:15Z",
   "items": 0,
-  "last_success": "2026-12-20T05:20:31Z",
+  "last_success": "2026-12-20T12:39:15Z",
   "ok": true,
   "seconds": 0.5
  },
- "nvidia": {
-  "checked": "2026-12-20T05:20:30Z",
-  "items": 0,
-  "last_success": "2026-12-20T05:20:30Z",
-  "ok": true,
-  "seconds": 0.2
- },
- "nvidia-dev": {
-  "checked": "2026-12-20T05:20:32Z",
-  "items": 0,
-  "last_success": "2026-12-20T05:20:32Z",
-  "ok": true,
-  "seconds": 0.3
- },
  "openai": {
-  "checked": "2026-12-20T05:20:31Z",
+  "checked": "2026-12-20T12:39:14Z",
   "items": 200,
-  "last_success": "2026-12-20T05:20:31Z",
+  "last_success": "2026-12-20T12:39:14Z",
+  "ok": true,
+  "seconds": 0.8
+ },
+ "pytorch": {
+  "checked": "2026-12-20T12:39:14Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:14Z",
   "ok": true,
   "seconds": 0.6
  },
- "pytorch": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 10,
-  "last_success": "2026-12-20T05:20:31Z",
-  "ok": true,
-  "seconds": 0.4
- },
  "simon-willison": {
-  "checked": "2026-12-20T05:20:32Z",
-  "items": 30,
-  "last_success": "2026-12-20T05:20:32Z",
-  "ok": true,
-  "seconds": 0.4
- },
- "techcrunch": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 20,
-  "last_success": "2026-12-20T05:20:31Z",
-  "ok": true,
-  "seconds": 0.1
- },
- "verge": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 10,
-  "last_success": "2026-12-20T05:20:31Z",
-  "ok": true,
-  "seconds": 0.3
- },
- "wired": {
-  "checked": "2026-12-20T05:20:31Z",
-  "items": 10,
-  "last_success": "2026-12-20T05:20:31Z",
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 0,
+  "last_success": "2026-12-20T12:39:15Z",
   "ok": true,
   "seconds": 0.2
+ },
+ "techcrunch": {
+  "checked": "2026-12-20T12:39:14Z",
+  "items": 0,
+  "last_success": "2026-12-20T12:39:14Z",
+  "ok": true,
+  "seconds": 0.2
+ },
+ "verge": {
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 0.9
+ },
+ "wired": {
+  "checked": "2026-12-20T12:39:15Z",
+  "items": 10,
+  "last_success": "2026-12-20T12:39:15Z",
+  "ok": true,
+  "seconds": 0.3
  }
 }
