@@ -1,6 +1,71 @@
 [
  {
   "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.355,
+   "ai-ml": 0.865,
+   "enterprise": 0.373,
+   "genai-llm": 0.285,
+   "open-source": 0.441,
+   "research": 0.425,
+   "robotics": 0.398,
+   "security": 0.45,
+   "tools-launches": 0.375
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-21T00:31:21Z",
+  "focus": "tech",
+  "id": "bb3ff95e9434",
+  "kind": "news",
+  "published": "2026-12-20T21:48:42Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”",
+  "tags": [],
+  "title": "‘Dune’ director says ‘there’s no AI in the film’",
+  "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.316,
+   "enterprise": 0.333,
+   "mlops": 0.793,
+   "research": 0.343,
+   "security": 0.426,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-21T00:31:21Z",
+  "focus": "off",
+  "id": "bf6839663c61",
+  "kind": "news",
+  "published": "2026-12-20T21:05:06Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC.",
+  "tags": [],
+  "title": "US Senate passes new chip export controls",
+  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+ },
+ {
+  "categories": [
    "security"
   ],
   "category_scores": {
