@@ -20,7 +20,7 @@
   "last_modified": "Thu, 17 Dec 2026 22:11:16 GMT"
  },
  "https://deepmind.google/blog/rss.xml": {
-  "etag": "\"aXpupQ\"",
+  "etag": "\"wrJE8w\"",
   "last_modified": null
  },
  "https://developer.nvidia.com/blog/feed": {
@@ -40,11 +40,11 @@
   "last_modified": null
  },
  "https://importai.substack.com/feed": {
-  "etag": "W/\"689e9-h/jWlPOwgwZJcbfMfU+1aRR0LmA\"",
+  "etag": "W/\"689e9-6oDnrop3fZR57uAL2Mye9jm28DI\"",
   "last_modified": null
  },
  "https://lastweekin.ai/feed": {
-  "etag": "W/\"33bda-dxuHxP/bdOE7rfgCvs1XU4RiMto\"",
+  "etag": "W/\"33bda-7lySn+uY0D5ix3dSIVgmt4Sp6dQ\"",
   "last_modified": null
  },
  "https://machinelearning.apple.com/rss.xml": {
@@ -56,8 +56,8 @@
   "last_modified": "Tue, 22 Dec 2026 15:58:21 GMT"
  },
  "https://news.mit.edu/rss/topic/artificial-intelligence2": {
-  "etag": "\"1798246445\"",
-  "last_modified": "Sat, 26 Dec 2026 00:54:05 GMT"
+  "etag": "\"1798278886\"",
+  "last_modified": "Sat, 26 Dec 2026 09:54:46 GMT"
  },
  "https://openai.com/news/rss.xml": {
   "etag": null,
@@ -73,7 +73,7 @@
  },
  "https://simonwillison.net/atom/everything/": {
   "etag": null,
-  "last_modified": "Fri, 25 Dec 2026 15:45:33 GMT"
+  "last_modified": "Sat, 26 Dec 2026 05:10:47 GMT"
  },
  "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss": {
   "etag": "\"c4dc1107ed4c9b08efb7e295c207ea48\"",
@@ -92,15 +92,15 @@
   "last_modified": "Thu, 24 Dec 2026 13:59:20 GMT"
  },
  "https://www.microsoft.com/en-us/research/feed/": {
-  "etag": "\"4edb934cfef5da05e1fd441f8ba155a2\"",
-  "last_modified": "Fri, 25 Dec 2026 09:27:30 GMT"
+  "etag": "\"a3460dc6711e7278924819800b32918d\"",
+  "last_modified": "Sat, 26 Dec 2026 02:16:10 GMT"
  },
  "https://www.technologyreview.com/topic/artificial-intelligence/feed": {
   "etag": "W/\"ae69e122dca07e383222457145ed8999\"",
   "last_modified": "Fri, 25 Dec 2026 10:00:06 GMT"
  },
  "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-  "etag": "W/\"aa796fa68720e5f04623dc88f61a7fd6\"",
+  "etag": "W/\"38e3c15b0d75136088b9f7be24ecfc99\"",
   "last_modified": null
  },
  "https://www.wired.com/feed/tag/ai/latest/rss": {
