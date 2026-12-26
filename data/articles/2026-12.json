@@ -1,6 +1,208 @@
 [
  {
   "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.358,
+   "enterprise": 0.342,
+   "genai-llm": 0.395,
+   "mlops": 0.908,
+   "open-source": 0.292,
+   "research": 0.433,
+   "robotics": 0.253,
+   "security": 0.31,
+   "tools-launches": 0.553
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rahul Rao"
+   ],
+   "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "618dd4f1eb2f",
+  "kind": "news",
+  "published": "2026-12-26T15:00:02Z",
+  "score": 20.0,
+  "source_id": "ieee",
+  "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea.",
+  "tags": [],
+  "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+  "url": "https://spectrum.ieee.org/analog-ai-chips"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.369,
+   "enterprise": 0.329,
+   "genai-llm": 0.983,
+   "nlp": 0.296,
+   "open-source": 0.282,
+   "research": 0.537,
+   "security": 0.355,
+   "tools-launches": 0.322
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "6551f04a5d98",
+  "kind": "news",
+  "published": "2026-12-26T13:36:24Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish.",
+  "tags": [],
+  "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+  "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.89,
+   "genai-llm": 0.323,
+   "nlp": 0.721,
+   "open-source": 0.273,
+   "research": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "1857bbc8e206",
+  "kind": "news",
+  "published": "2026-12-26T11:32:50Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+  "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.597,
+   "ai-ml": 0.54,
+   "enterprise": 0.312,
+   "genai-llm": 0.404,
+   "mlops": 0.255,
+   "open-source": 1.0,
+   "research": 0.327,
+   "security": 0.339,
+   "tools-launches": 0.369
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-technologies-2026-01-decision-models.png"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "161f3c47fa7b",
+  "kind": "news",
+  "published": "2026-12-26T11:16:24Z",
+  "score": 16.0,
+  "source_id": "marktechpost",
+  "summary": "In 2025, the big question was which AI model to use. In 2026, the question changed. Which parts do you need around, under and instead of that model?. The numbers show the shift. On GitHub, agents now start more than 40% of pull requests , up from 17% in March. On OpenRouter, open-weight models handle 78% of tokens .",
+  "tags": [
+   "Open source"
+  ],
+  "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+  "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.364,
+   "ai-ml": 0.47,
+   "enterprise": 0.324,
+   "genai-llm": 0.906,
+   "open-source": 0.378,
+   "research": 0.37,
+   "robotics": 0.266,
+   "security": 0.269,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "David Nield"
+   ],
+   "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "fa6de52358d4",
+  "kind": "news",
+  "published": "2026-12-26T10:30:00Z",
+  "score": 24.0,
+  "source_id": "wired",
+  "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+  "tags": [],
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+ },
+ {
+  "categories": [
+   "nlp",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "ai-ml": 0.439,
+   "genai-llm": 0.45,
+   "nlp": 0.766,
+   "open-source": 0.325,
+   "tools-launches": 0.576
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "a841a80c1c0c",
+  "kind": "news",
+  "published": "2026-12-26T10:19:36Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+  "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+ },
+ {
+  "categories": [
    "tools-launches"
   ],
   "category_scores": {
@@ -32,6 +234,177 @@
   "tags": [],
   "title": "You’ll Need to Update Your Phone More Often Now",
   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "computer-vision": 0.276,
+   "genai-llm": 0.558,
+   "mlops": 0.299,
+   "open-source": 0.973,
+   "research": 0.345,
+   "tools-launches": 0.566
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "637c230c06d4",
+  "kind": "news",
+  "published": "2026-12-26T09:48:43Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+  "tags": [
+   "Open source",
+   "Available now"
+  ],
+  "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+  "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+ },
+ {
+  "categories": [
+   "security",
+   "research",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.355,
+   "enterprise": 0.254,
+   "genai-llm": 0.695,
+   "open-source": 0.302,
+   "research": 0.804,
+   "security": 0.853
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "8a11965a8a45",
+  "kind": "news",
+  "published": "2026-12-26T09:34:32Z",
+  "score": 18.0,
+  "source_id": "decoder",
+  "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+  "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.918,
+   "ai-ml": 0.316,
+   "genai-llm": 0.545,
+   "open-source": 0.543,
+   "research": 0.45,
+   "security": 0.329,
+   "tools-launches": 0.409
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "3bd2369a7208",
+  "kind": "news",
+  "published": "2026-12-26T09:34:13Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+  "tags": [],
+  "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+  "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "genai-llm",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.641,
+   "ai-ml": 0.304,
+   "enterprise": 0.499,
+   "genai-llm": 0.662,
+   "open-source": 1.0,
+   "research": 0.451,
+   "tools-launches": 0.369
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jonathan Kemper"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "4f31a417f18d",
+  "kind": "news",
+  "published": "2026-12-26T08:12:33Z",
+  "score": 21.0,
+  "source_id": "decoder",
+  "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38.",
+  "tags": [
+   "Open source"
+  ],
+  "title": "Researchers test AI agents on cloning popular open-source software without source code",
+  "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "research",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.354,
+   "genai-llm": 0.742,
+   "open-source": 0.938,
+   "research": 0.89,
+   "security": 0.278
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg"
+  },
+  "fetched": "2026-12-26T17:45:20Z",
+  "focus": "tech",
+  "id": "7223e1435775",
+  "kind": "news",
+  "published": "2026-12-26T08:00:06Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+  "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
  },
  {
   "categories": [
@@ -613,7 +986,7 @@
     "Hao Zhang",
     "Yiwen Xie"
    ],
-   "upvotes": 110
+   "upvotes": 177
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -5594,14 +5967,14 @@
    "github": "https://github.com/morphi-ai/MoRA-World",
    "hf_url": "https://huggingface.co/papers/2612.40964",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40964.png",
-   "upvotes": 17
+   "upvotes": 19
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "fca35c8fb238",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 49.0,
+  "score": 49.9,
   "source_id": "hf-papers",
   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes.",
   "tags": [
@@ -5768,7 +6141,7 @@
    "github": "https://github.com/suyoumo/3DGameAgentBench",
    "hf_url": "https://huggingface.co/papers/2612.41291",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
-   "upvotes": 136
+   "upvotes": 140
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -5811,14 +6184,14 @@
    "github": "https://github.com/wangyuchi369/CADFlow_Bench",
    "hf_url": "https://huggingface.co/papers/2612.41332",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41332.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "c946ff155ee2",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 45.0,
+  "score": 45.9,
   "source_id": "hf-papers",
   "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts.",
   "tags": [
@@ -5854,14 +6227,14 @@
    "github": "https://github.com/Enderfga/PixRenderer",
    "hf_url": "https://huggingface.co/papers/2612.41443",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
-   "upvotes": 24
+   "upvotes": 30
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "b9d01f8e96b6",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 51.9,
+  "score": 53.7,
   "source_id": "hf-papers",
   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes.",
   "tags": [
@@ -5890,14 +6263,14 @@
    "github": "https://github.com/hashgrid-labs/kvbits",
    "hf_url": "https://huggingface.co/papers/2612.40502",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40502.png",
-   "upvotes": 11
+   "upvotes": 13
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "b16705a682eb",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 45.5,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
   "tags": [
@@ -5978,14 +6351,14 @@
    "github": "https://github.com/callsys/NPO",
    "hf_url": "https://huggingface.co/papers/2612.41057",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41057.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "8c9ce31a5063",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 46.2,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text).",
   "tags": [
@@ -6136,7 +6509,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.41368",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368.png",
-   "upvotes": 31
+   "upvotes": 33
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -12085,14 +12458,14 @@
    "github": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
    "hf_url": "https://huggingface.co/papers/2612.38888",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38888.png",
-   "upvotes": 22
+   "upvotes": 23
   },
   "fetched": "2026-12-24T18:57:58Z",
   "focus": "tech",
   "id": "96c7632a28c2",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 51.1,
+  "score": 51.5,
   "source_id": "hf-papers",
   "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining.",
   "tags": [
@@ -12613,7 +12986,7 @@
    "github": "https://github.com/TIGER-AI-Lab/WebsiteBench",
    "hf_url": "https://huggingface.co/papers/2612.39766",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39766.png",
-   "upvotes": 230
+   "upvotes": 231
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
@@ -12657,7 +13030,7 @@
    "github": "https://github.com/inclusionAI/Agent-Venus",
    "hf_url": "https://huggingface.co/papers/2612.39625",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39625.png",
-   "upvotes": 56
+   "upvotes": 58
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
@@ -19447,7 +19820,7 @@
    "github": "https://github.com/ant-research/Touch-AoE",
    "hf_url": "https://huggingface.co/papers/2612.37032",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37032.png",
-   "upvotes": 33
+   "upvotes": 34
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
@@ -20848,7 +21221,7 @@
     "Bobo Li",
     "Shengqiong Wu"
    ],
-   "upvotes": 58
+   "upvotes": 62
   },
   "fetched": "2026-12-22T10:30:31Z",
   "focus": "tech",
