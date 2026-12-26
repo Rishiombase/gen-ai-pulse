@@ -1,6 +1,117 @@
 [
  {
   "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.31,
+   "ai-ml": 0.936,
+   "enterprise": 0.32,
+   "genai-llm": 0.271,
+   "mlops": 0.319,
+   "open-source": 0.343,
+   "research": 0.395,
+   "robotics": 0.277,
+   "security": 0.45,
+   "tools-launches": 0.342
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-26T22:05:52Z",
+  "focus": "tech",
+  "id": "91b43cc492d4",
+  "kind": "news",
+  "published": "2026-12-26T21:30:32Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "tags": [],
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+ },
+ {
+  "categories": [
+   "open-source",
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.404,
+   "ai-ml": 0.857,
+   "enterprise": 0.34,
+   "genai-llm": 0.34,
+   "open-source": 0.45,
+   "research": 0.404,
+   "robotics": 0.352,
+   "security": 0.441,
+   "tools-launches": 0.272
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png"
+  },
+  "fetched": "2026-12-26T22:05:52Z",
+  "focus": "tech",
+  "id": "62186e649009",
+  "kind": "news",
+  "published": "2026-12-26T19:10:36Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+  "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.393,
+   "ai-ml": 0.526,
+   "enterprise": 0.887,
+   "genai-llm": 0.817,
+   "open-source": 0.324,
+   "research": 0.682,
+   "robotics": 0.292,
+   "security": 0.424,
+   "tools-launches": 0.34
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+  },
+  "fetched": "2026-12-26T22:05:52Z",
+  "focus": "tech",
+  "id": "fc0b80cb7d7c",
+  "kind": "news",
+  "published": "2026-12-26T18:25:12Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+ },
+ {
+  "categories": [
    "mlops"
   ],
   "category_scores": {
@@ -986,7 +1097,7 @@
     "Hao Zhang",
     "Yiwen Xie"
    ],
-   "upvotes": 177
+   "upvotes": 180
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -5967,14 +6078,14 @@
    "github": "https://github.com/morphi-ai/MoRA-World",
    "hf_url": "https://huggingface.co/papers/2612.40964",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40964.png",
-   "upvotes": 19
+   "upvotes": 20
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "fca35c8fb238",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 49.9,
+  "score": 50.4,
   "source_id": "hf-papers",
   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes.",
   "tags": [
@@ -6010,14 +6121,14 @@
    "github": "https://github.com/iPPLab/WAM-vs-VLA",
    "hf_url": "https://huggingface.co/papers/2612.41454",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41454.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "f74b1e1641e9",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 46.8,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder.",
   "tags": [
@@ -6053,14 +6164,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.40749",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40749.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "f283c1bad598",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 40.8,
+  "score": 42.0,
   "source_id": "hf-papers",
   "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance.",
   "tags": [
@@ -6141,7 +6252,7 @@
    "github": "https://github.com/suyoumo/3DGameAgentBench",
    "hf_url": "https://huggingface.co/papers/2612.41291",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
-   "upvotes": 140
+   "upvotes": 142
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -6184,14 +6295,14 @@
    "github": "https://github.com/wangyuchi369/CADFlow_Bench",
    "hf_url": "https://huggingface.co/papers/2612.41332",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41332.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "c946ff155ee2",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 45.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts.",
   "tags": [
@@ -6227,14 +6338,14 @@
    "github": "https://github.com/Enderfga/PixRenderer",
    "hf_url": "https://huggingface.co/papers/2612.41443",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
-   "upvotes": 30
+   "upvotes": 32
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "b9d01f8e96b6",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 53.7,
+  "score": 54.0,
   "source_id": "hf-papers",
   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes.",
   "tags": [
@@ -6388,14 +6499,14 @@
    "github": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
    "hf_url": "https://huggingface.co/papers/2507.14503",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2507.14503.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-25T18:51:50Z",
   "focus": "tech",
   "id": "7f7dc6704487",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations.",
   "tags": [
@@ -6424,14 +6535,14 @@
    "github": "https://github.com/12869741/AIRBench",
    "hf_url": "https://huggingface.co/papers/2612.41229",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41229.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "7d185925fedf",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence.",
   "tags": [
@@ -6465,14 +6576,14 @@
    "github": "https://github.com/worldEngineDev/WEDex-Harness",
    "hf_url": "https://huggingface.co/papers/2612.40532",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40532.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "5aecf23524f1",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 38.0,
+  "score": 39.9,
   "source_id": "hf-papers",
   "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands.",
   "tags": [
@@ -6509,7 +6620,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.41368",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368.png",
-   "upvotes": 33
+   "upvotes": 34
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -6630,14 +6741,14 @@
    "github": "https://github.com/mbzuai-oryx/LoopedWSP",
    "hf_url": "https://huggingface.co/papers/2612.41432",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41432.png",
-   "upvotes": 8
+   "upvotes": 10
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "2e84f0552b9a",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 43.0,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming.",
   "tags": [
@@ -8807,7 +8918,7 @@
     "Yuyang Yin",
     "Junta Wu"
    ],
-   "upvotes": 36
+   "upvotes": 37
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
@@ -11254,14 +11365,14 @@
     "Haoran Qian",
     "Qin Zhao"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "aad0577e9525",
   "kind": "paper",
   "published": "2026-12-23T14:17:24Z",
-  "score": 23.9,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions.",
   "tags": [
@@ -12458,14 +12569,14 @@
    "github": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
    "hf_url": "https://huggingface.co/papers/2612.38888",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38888.png",
-   "upvotes": 23
+   "upvotes": 24
   },
   "fetched": "2026-12-24T18:57:58Z",
   "focus": "tech",
   "id": "96c7632a28c2",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 51.5,
+  "score": 51.9,
   "source_id": "hf-papers",
   "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining.",
   "tags": [
@@ -12500,7 +12611,7 @@
    "github": "https://github.com/biuboomc/Multivac-RSI",
    "hf_url": "https://huggingface.co/papers/2612.39353",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39353.png",
-   "upvotes": 47
+   "upvotes": 48
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -12986,7 +13097,7 @@
    "github": "https://github.com/TIGER-AI-Lab/WebsiteBench",
    "hf_url": "https://huggingface.co/papers/2612.39766",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39766.png",
-   "upvotes": 231
+   "upvotes": 232
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
@@ -13184,14 +13295,14 @@
    "github": "https://github.com/sizzziy/adaptive-gd-break-silver",
    "hf_url": "https://huggingface.co/papers/2612.38130",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-25T18:51:50Z",
   "focus": "tech",
   "id": "12c1c3f61e31",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716.",
   "tags": [
@@ -17100,14 +17211,14 @@
     "Fugui Fan",
     "Ningyuan Zhao"
    ],
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "2ee8659eeae3",
   "kind": "paper",
   "published": "2026-12-22T16:38:50Z",
-  "score": 26.0,
+  "score": 27.0,
   "source_id": "arxiv",
   "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives.",
   "tags": [
@@ -19316,7 +19427,7 @@
    "github": "https://github.com/netease-youdao/Confucius4-T3PO",
    "hf_url": "https://huggingface.co/papers/2612.36232",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36232.png",
-   "upvotes": 46
+   "upvotes": 51
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
@@ -21221,7 +21332,7 @@
     "Bobo Li",
     "Shengqiong Wu"
    ],
-   "upvotes": 62
+   "upvotes": 65
   },
   "fetched": "2026-12-22T10:30:31Z",
   "focus": "tech",
@@ -34005,7 +34116,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.32186",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186.png",
-   "upvotes": 75
+   "upvotes": 76
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
