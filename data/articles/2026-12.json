@@ -1,6 +1,75 @@
 [
  {
   "categories": [
+   "security",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.307,
+   "ai-ml": 0.56,
+   "enterprise": 0.324,
+   "genai-llm": 0.271,
+   "open-source": 0.251,
+   "research": 0.773,
+   "robotics": 0.347,
+   "security": 1.0,
+   "tools-launches": 0.341
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-26T01:23:13Z",
+  "focus": "tech",
+  "id": "c29ce0efef08",
+  "kind": "news",
+  "published": "2026-12-25T23:25:29Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "tags": [
+   "Research"
+  ],
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.617,
+   "ai-ml": 0.294,
+   "open-source": 1.0,
+   "research": 0.412,
+   "tools-launches": 0.371
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png"
+  },
+  "fetched": "2026-12-26T01:23:13Z",
+  "focus": "tech",
+  "id": "e020786751e1",
+  "kind": "news",
+  "published": "2026-12-25T19:35:47Z",
+  "score": 19.0,
+  "source_id": "decoder",
+  "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training.",
+  "tags": [
+   "Open source"
+  ],
+  "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+  "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+ },
+ {
+  "categories": [
    "open-source",
    "agents",
    "computer-vision"
@@ -481,14 +550,14 @@
     "Hao Zhang",
     "Yiwen Xie"
    ],
-   "upvotes": 26
+   "upvotes": 101
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "b68e38d59dea",
   "kind": "paper",
   "published": "2026-12-24T18:59:37Z",
-  "score": 38.5,
+  "score": 40.0,
   "source_id": "arxiv",
   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?",
   "tags": [
@@ -4240,7 +4309,8 @@
    "arxiv_category": "cs.LG",
    "authors": [
     "Lngel Kyo"
-   ]
+   ],
+   "upvotes": 0
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -5461,14 +5531,14 @@
    "github": "https://github.com/morphi-ai/MoRA-World",
    "hf_url": "https://huggingface.co/papers/2612.40964",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40964.png",
-   "upvotes": 15
+   "upvotes": 16
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "fca35c8fb238",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 48.0,
+  "score": 48.5,
   "source_id": "hf-papers",
   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes.",
   "tags": [
@@ -5547,14 +5617,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.40749",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40749.png",
-   "upvotes": 4
+   "upvotes": 6
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "f283c1bad598",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 37.9,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance.",
   "tags": [
@@ -5635,7 +5705,7 @@
    "github": "https://github.com/suyoumo/3DGameAgentBench",
    "hf_url": "https://huggingface.co/papers/2612.41291",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
-   "upvotes": 92
+   "upvotes": 97
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -5757,14 +5827,14 @@
    "github": "https://github.com/hashgrid-labs/kvbits",
    "hf_url": "https://huggingface.co/papers/2612.40502",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40502.png",
-   "upvotes": 8
+   "upvotes": 10
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "b16705a682eb",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 43.0,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
   "tags": [
@@ -5803,7 +5873,7 @@
    "github": "https://github.com/NoetixAI/awesome-org-agi",
    "hf_url": "https://huggingface.co/papers/2612.31967",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31967.png",
-   "upvotes": 77
+   "upvotes": 78
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -5845,14 +5915,14 @@
    "github": "https://github.com/callsys/NPO",
    "hf_url": "https://huggingface.co/papers/2612.41057",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41057.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "8c9ce31a5063",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text).",
   "tags": [
@@ -6085,14 +6155,14 @@
    "github": "https://github.com/VVeiCao/RetakeBench",
    "hf_url": "https://huggingface.co/papers/2612.41441",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41441.png",
-   "upvotes": 12
+   "upvotes": 15
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "3449ccec8bc5",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 48.2,
+  "score": 50.0,
   "source_id": "hf-papers",
   "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited.",
   "tags": [
@@ -6124,14 +6194,14 @@
    "github": "https://github.com/mbzuai-oryx/LoopedWSP",
    "hf_url": "https://huggingface.co/papers/2612.41432",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41432.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "2e84f0552b9a",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming.",
   "tags": [
@@ -6165,14 +6235,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.41084",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41084.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "14500c3de2c3",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers.",
   "tags": [
@@ -6773,14 +6843,14 @@
     "Zhibo Yang",
     "Shuai Bai"
    ],
-   "upvotes": 4
+   "upvotes": 7
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "dfbdbb273d94",
   "kind": "paper",
   "published": "2026-12-23T18:53:21Z",
-  "score": 21.9,
+  "score": 26.0,
   "source_id": "arxiv",
   "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates.",
   "tags": [
@@ -7913,14 +7983,14 @@
     "Zekai Wang",
     "Yingqiang Ge"
    ],
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "e2d5060354b9",
   "kind": "paper",
   "published": "2026-12-23T17:50:21Z",
-  "score": 32.2,
+  "score": 32.8,
   "source_id": "arxiv",
   "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning.",
   "tags": [
@@ -8094,14 +8164,14 @@
     "Pantea Zardoshti",
     "Zichao Yue"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "1ed9ae678374",
   "kind": "paper",
   "published": "2026-12-23T17:41:03Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation.",
   "tags": [
@@ -11666,14 +11736,14 @@
    "github": "https://github.com/Thrillcrazyer/SunyaWM",
    "hf_url": "https://huggingface.co/papers/2612.38982",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38982.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "c1ce58fb876d",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action.",
   "tags": [
@@ -11787,14 +11857,14 @@
    "github": "https://github.com/inclusionAI/Uni-merge",
    "hf_url": "https://huggingface.co/papers/2612.38977",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38977.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "a6666e59d27d",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 42.8,
+  "score": 44.0,
   "source_id": "hf-papers",
   "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions.",
   "tags": [
@@ -11912,14 +11982,14 @@
    "github": "https://github.com/script-Yang/SegScale",
    "hf_url": "https://huggingface.co/papers/2612.39464",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39464.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "9bc894c1f117",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models.",
   "tags": [
@@ -12077,14 +12147,14 @@
    "github": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
    "hf_url": "https://huggingface.co/papers/2612.38897",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38897.png",
-   "upvotes": 29
+   "upvotes": 31
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "89063081766c",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 53.4,
+  "score": 54.0,
   "source_id": "hf-papers",
   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation.",
   "tags": [
@@ -31090,14 +31160,14 @@
     "Xun Chen",
     "Jiamin Wang"
    ],
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-22T02:45:15Z",
   "focus": "tech",
   "id": "80dc9d8b13de",
   "kind": "paper",
   "published": "2026-12-19T03:47:06Z",
-  "score": 24.8,
+  "score": 26.0,
   "source_id": "arxiv",
   "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, with inactive channels and incomplete coverage further degrading reconstruction near the detector wall.",
   "tags": [
@@ -33499,7 +33569,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.32186",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186.png",
-   "upvotes": 71
+   "upvotes": 72
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -77014,14 +77084,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.20083",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20083.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "a8570e82dccf",
   "kind": "paper",
   "published": "2026-12-12T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints.",
   "tags": [
