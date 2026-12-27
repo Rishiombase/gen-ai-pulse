@@ -1,6 +1,196 @@
 [
  {
   "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.3,
+   "genai-llm": 0.553,
+   "research": 0.298,
+   "security": 1.0,
+   "tools-launches": 0.309
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+  },
+  "fetched": "2026-12-27T19:53:18Z",
+  "focus": "tech",
+  "id": "ee7dbe586347",
+  "kind": "news",
+  "published": "2026-12-27T19:32:22Z",
+  "score": 24.0,
+  "source_id": "techcrunch",
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "tags": [],
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "genai-llm",
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.361,
+   "genai-llm": 0.732,
+   "open-source": 0.26,
+   "research": 0.358,
+   "security": 0.646,
+   "tools-launches": 0.841
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png"
+  },
+  "fetched": "2026-12-27T19:53:18Z",
+  "focus": "tech",
+  "id": "22f3acf175fb",
+  "kind": "news",
+  "published": "2026-12-27T18:35:03Z",
+  "score": 23.0,
+  "source_id": "decoder",
+  "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+  "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "ai-ml": 0.326,
+   "research": 0.289,
+   "security": 1.0,
+   "tools-launches": 0.376
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Kate Park"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+  },
+  "fetched": "2026-12-27T19:53:18Z",
+  "focus": "tech",
+  "id": "1048b4170192",
+  "kind": "news",
+  "published": "2026-12-27T17:00:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "tags": [],
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.57,
+   "genai-llm": 0.932,
+   "open-source": 0.32,
+   "research": 0.588
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png"
+  },
+  "fetched": "2026-12-27T19:53:18Z",
+  "focus": "tech",
+  "id": "0f101249020f",
+  "kind": "news",
+  "published": "2026-12-27T15:09:44Z",
+  "score": 20.0,
+  "source_id": "decoder",
+  "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+  "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+ },
+ {
+  "categories": [
+   "security",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "genai-llm": 0.707,
+   "mlops": 0.347,
+   "research": 0.373,
+   "security": 0.725,
+   "tools-launches": 0.275
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+  },
+  "fetched": "2026-12-27T19:53:18Z",
+  "focus": "tech",
+  "id": "0f1ee0be9447",
+  "kind": "news",
+  "published": "2026-12-27T14:50:31Z",
+  "score": 30.0,
+  "source_id": "deepmind",
+  "summary": "Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure.",
+  "tags": [],
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research",
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.27,
+   "ai-ml": 0.758,
+   "genai-llm": 1.0,
+   "nlp": 0.371,
+   "open-source": 0.652,
+   "research": 0.808,
+   "security": 0.437
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg"
+  },
+  "fetched": "2026-12-27T19:53:18Z",
+  "focus": "tech",
+  "id": "04d20d947ae9",
+  "kind": "news",
+  "published": "2026-12-27T14:19:17Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.",
+  "tags": [
+   "Research"
+  ],
+  "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+  "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+ },
+ {
+  "categories": [
    "agents"
   ],
   "category_scores": {
@@ -1394,7 +1584,7 @@
     "Hao Zhang",
     "Yiwen Xie"
    ],
-   "upvotes": 185
+   "upvotes": 186
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -6461,14 +6651,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.40749",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40749.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "f283c1bad598",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance.",
   "tags": [
@@ -6549,7 +6739,7 @@
    "github": "https://github.com/suyoumo/3DGameAgentBench",
    "hf_url": "https://huggingface.co/papers/2612.41291",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
-   "upvotes": 226
+   "upvotes": 229
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -6592,14 +6782,14 @@
    "github": "https://github.com/wangyuchi369/CADFlow_Bench",
    "hf_url": "https://huggingface.co/papers/2612.41332",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41332.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "c946ff155ee2",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 46.8,
+  "score": 47.5,
   "source_id": "hf-papers",
   "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts.",
   "tags": [
@@ -6635,7 +6825,7 @@
    "github": "https://github.com/Enderfga/PixRenderer",
    "hf_url": "https://huggingface.co/papers/2612.41443",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
-   "upvotes": 34
+   "upvotes": 35
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
