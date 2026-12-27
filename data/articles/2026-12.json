@@ -1,6 +1,38 @@
 [
  {
   "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.255,
+   "ai-ml": 0.37,
+   "genai-llm": 0.897,
+   "mlops": 0.313,
+   "open-source": 0.36,
+   "research": 0.725,
+   "tools-launches": 0.256
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Michal Sutter"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-1-scaled.png"
+  },
+  "fetched": "2026-12-27T06:03:27Z",
+  "focus": "tech",
+  "id": "8ff0e2cc2de2",
+  "kind": "news",
+  "published": "2026-12-27T05:43:54Z",
+  "score": 14.0,
+  "source_id": "marktechpost",
+  "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.",
+  "tags": [],
+  "title": "Meet Orion: A New Superhuman Optimization Software",
+  "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
+ },
+ {
+  "categories": [
    "ai-ml"
   ],
   "category_scores": {
@@ -1097,7 +1129,7 @@
     "Hao Zhang",
     "Yiwen Xie"
    ],
-   "upvotes": 180
+   "upvotes": 181
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -6252,7 +6284,7 @@
    "github": "https://github.com/suyoumo/3DGameAgentBench",
    "hf_url": "https://huggingface.co/papers/2612.41291",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
-   "upvotes": 142
+   "upvotes": 158
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -6462,14 +6494,14 @@
    "github": "https://github.com/callsys/NPO",
    "hf_url": "https://huggingface.co/papers/2612.41057",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41057.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "8c9ce31a5063",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 46.8,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text).",
   "tags": [
@@ -12778,14 +12810,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.39800",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39800.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "84b608c40dc0",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions.",
   "tags": [
@@ -21332,7 +21364,7 @@
     "Bobo Li",
     "Shengqiong Wu"
    ],
-   "upvotes": 65
+   "upvotes": 66
   },
   "fetched": "2026-12-22T10:30:31Z",
   "focus": "tech",
@@ -33755,14 +33787,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.32047",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32047.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "f547ff23a583",
   "kind": "paper",
   "published": "2026-12-19T00:00:00Z",
-  "score": 45.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions.",
   "tags": [
@@ -34116,7 +34148,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.32186",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186.png",
-   "upvotes": 76
+   "upvotes": 77
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
