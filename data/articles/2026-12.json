@@ -1,6 +1,172 @@
 [
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.33,
+   "ai-ml": 0.608,
+   "enterprise": 0.372,
+   "mlops": 0.286,
+   "open-source": 0.299,
+   "research": 0.916,
+   "robotics": 0.274,
+   "security": 0.45,
+   "tools-launches": 0.261
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png"
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "a2afe7469b2a",
+  "kind": "news",
+  "published": "2026-12-28T11:11:06Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+  "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.299,
+   "ai-ml": 0.533,
+   "enterprise": 0.338,
+   "genai-llm": 0.323,
+   "open-source": 0.289,
+   "research": 0.989,
+   "robotics": 0.281,
+   "security": 0.45,
+   "tools-launches": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Paresh Dave, Isabella Ward"
+   ],
+   "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg"
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "off",
+  "id": "26d415c5631c",
+  "kind": "news",
+  "published": "2026-12-28T11:00:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+  "tags": [],
+  "title": "Math Drama Is Officially the Sexiest Drama",
+  "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.509,
+   "enterprise": 0.321,
+   "genai-llm": 0.305,
+   "open-source": 0.325,
+   "research": 0.632,
+   "security": 0.306,
+   "tools-launches": 0.266
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg"
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "496b5ec87a3c",
+  "kind": "news",
+  "published": "2026-12-28T10:24:36Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+  "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.866,
+   "research": 0.376,
+   "security": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "WIRED Staff"
+   ],
+   "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg"
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "b201f147c61e",
+  "kind": "news",
+  "published": "2026-12-28T10:00:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+  "tags": [],
+  "title": "The Most Dangerous People on the Internet in 2026",
+  "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.339,
+   "ai-ml": 0.725,
+   "enterprise": 0.262,
+   "genai-llm": 0.989,
+   "open-source": 0.383,
+   "research": 0.445,
+   "security": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning.png"
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "45e43d86287e",
+  "kind": "news",
+  "published": "2026-12-28T09:55:58Z",
+  "score": 16.0,
+  "source_id": "marktechpost",
+  "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.",
+  "tags": [],
+  "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+  "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
+ },
+ {
+  "categories": [
    "mlops"
   ],
   "category_scores": {
@@ -11,7 +177,14 @@
    "security": 0.442,
    "tools-launches": 0.45
   },
-  "coverage": [],
+  "coverage": [
+   {
+    "published": "2026-12-28T09:00:37Z",
+    "source_id": "decoder",
+    "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+    "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/"
+   }
+  ],
   "extra": {
    "authors": [
     "Anthony Ha"
@@ -23,7 +196,7 @@
   "id": "d8e8d9067c21",
   "kind": "news",
   "published": "2026-12-27T22:15:00Z",
-  "score": 20.0,
+  "score": 32.0,
   "source_id": "techcrunch",
   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
   "tags": [],
@@ -1533,14 +1706,15 @@
     "Pei Fu",
     "Zhenbo Luo",
     "Jian Luan"
-   ]
+   ],
+   "upvotes": 68
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "63b6c8c94c04",
   "kind": "paper",
   "published": "2026-12-24T18:59:56Z",
-  "score": 8.0,
+  "score": 38.0,
   "source_id": "arxiv",
   "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module.",
   "tags": [
@@ -1721,7 +1895,8 @@
     "Kanchana Ranasinghe",
     "Ryan Burgert",
     "Michael S. Ryoo"
-   ]
+   ],
+   "upvotes": 0
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -2776,14 +2951,15 @@
     "Yibo Feng",
     "Peizheng Yuan",
     "Yexing Zhang"
-   ]
+   ],
+   "upvotes": 11
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "49b13615502c",
   "kind": "paper",
   "published": "2026-12-24T17:56:57Z",
-  "score": 8.0,
+  "score": 29.5,
   "source_id": "arxiv",
   "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline.",
   "tags": [
@@ -6082,14 +6258,15 @@
     "Qirong Wen",
     "Yunbo Tao",
     "Shikun Yang"
-   ]
+   ],
+   "upvotes": 7
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "c604752b1247",
   "kind": "paper",
   "published": "2026-12-24T11:10:34Z",
-  "score": 10.0,
+  "score": 28.0,
   "source_id": "arxiv",
   "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback.",
   "tags": [
@@ -7033,6 +7210,47 @@
  },
  {
   "categories": [
+   "agents",
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.834,
+   "computer-vision": 0.603,
+   "genai-llm": 0.291,
+   "open-source": 0.334,
+   "research": 0.516,
+   "robotics": 0.252
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Shaocong Dong",
+    "Xiangjun Gao",
+    "Lihe Ding",
+    "Ping Yin",
+    "Dan Xu"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.40423",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40423.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "8853756989a3",
+  "kind": "paper",
+  "published": "2026-12-24T00:00:00Z",
+  "score": 32.0,
+  "source_id": "hf-papers",
+  "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+  "url": "https://arxiv.org/abs/2612.40423"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -7103,6 +7321,44 @@
   ],
   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
   "url": "https://arxiv.org/abs/2612.41229"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.531,
+   "nlp": 0.291,
+   "open-source": 0.27,
+   "research": 0.256,
+   "security": 0.433
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zihao He",
+    "Songhua Liu"
+   ],
+   "github": "https://github.com/RedRoman/unilatent",
+   "hf_url": "https://huggingface.co/papers/2612.40750",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40750.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "6fbe8fec43cd",
+  "kind": "paper",
+  "published": "2026-12-24T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs.",
+  "tags": [
+   "Research"
+  ],
+  "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+  "url": "https://arxiv.org/abs/2612.40750"
  },
  {
   "categories": [
@@ -7230,6 +7486,45 @@
   ],
   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
   "url": "https://arxiv.org/abs/2612.40097"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.434,
+   "open-source": 0.439,
+   "robotics": 0.268
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Shaocong Dong",
+    "Lihe Ding",
+    "Feiyu Yao",
+    "Chenxiao Yang",
+    "Li Yi",
+    "Dan Xu"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.40471",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40471.png",
+   "upvotes": 1
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "3a59d462ab42",
+  "kind": "paper",
+  "published": "2026-12-24T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone.",
+  "tags": [
+   "Research"
+  ],
+  "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+  "url": "https://arxiv.org/abs/2612.40471"
  },
  {
   "categories": [
@@ -12770,6 +13065,46 @@
  },
  {
   "categories": [
+   "open-source",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.345,
+   "computer-vision": 0.274,
+   "genai-llm": 0.812,
+   "nlp": 0.607,
+   "open-source": 0.836,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Keuntae Kim",
+    "Beomseok Lee",
+    "Yong Suk Choi"
+   ],
+   "github": "https://github.com/kkt94/trait-meaning",
+   "hf_url": "https://huggingface.co/papers/2612.40074",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40074.png",
+   "upvotes": 8
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "d4c6ddb9f1d0",
+  "kind": "paper",
+  "published": "2026-12-23T00:00:00Z",
+  "score": 43.0,
+  "source_id": "hf-papers",
+  "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+  "url": "https://arxiv.org/abs/2612.40074"
+ },
+ {
+  "categories": [
    "genai-llm",
    "computer-vision",
    "research"
@@ -13346,6 +13681,48 @@
   ],
   "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
   "url": "https://arxiv.org/abs/2612.39800"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.698,
+   "ai-ml": 0.287,
+   "enterprise": 0.507,
+   "genai-llm": 1.0,
+   "nlp": 0.285,
+   "open-source": 0.262,
+   "security": 0.455
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Debangshu Banerjee",
+    "Hrishi Sunder",
+    "Changming Xu",
+    "Gagandeep Singh"
+   ],
+   "github": "https://github.com/uiuc-focal-lab/steergen",
+   "hf_url": "https://huggingface.co/papers/2612.39241",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39241.png",
+   "upvotes": 12
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "7ef323742ca3",
+  "kind": "paper",
+  "published": "2026-12-23T00:00:00Z",
+  "score": 48.2,
+  "source_id": "hf-papers",
+  "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+  "url": "https://arxiv.org/abs/2612.39241"
  },
  {
   "categories": [
@@ -14769,14 +15146,15 @@
     "Meng Luo",
     "Bobo Li",
     "Hao Fei"
-   ]
+   ],
+   "upvotes": 4
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "dede28bd6ef2",
   "kind": "paper",
   "published": "2026-12-22T18:59:58Z",
-  "score": 10.0,
+  "score": 23.9,
   "source_id": "arxiv",
   "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production.",
   "tags": [
@@ -16093,14 +16471,15 @@
     "Tong Zhang",
     "Shilin Ma",
     "Mu Lin"
-   ]
+   ],
+   "upvotes": 24
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "14954d4097ba",
   "kind": "paper",
   "published": "2026-12-22T18:05:51Z",
-  "score": 13.0,
+  "score": 40.9,
   "source_id": "arxiv",
   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints.",
   "tags": [
@@ -16596,14 +16975,15 @@
     "Kimon Protopapas",
     "Aurelien Lucchi",
     "Ilija Bogunovic"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "9df5920a954c",
   "kind": "paper",
   "published": "2026-12-22T17:32:39Z",
-  "score": 10.0,
+  "score": 16.0,
   "source_id": "arxiv",
   "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with.",
   "tags": [
@@ -21845,14 +22225,15 @@
     "Jingye Chen",
     "Qiuyu Wang",
     "Hao Ouyang"
-   ]
+   ],
+   "upvotes": 3
   },
   "fetched": "2026-12-22T10:30:31Z",
   "focus": "tech",
   "id": "5d66ba74244b",
   "kind": "paper",
   "published": "2026-12-21T18:59:53Z",
-  "score": 10.0,
+  "score": 22.0,
   "source_id": "arxiv",
   "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks.",
   "tags": [
@@ -29185,6 +29566,47 @@
   ],
   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
   "url": "https://arxiv.org/abs/2612.35112"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.976,
+   "genai-llm": 0.441,
+   "mlops": 0.41,
+   "open-source": 0.351,
+   "research": 0.45,
+   "tools-launches": 0.626
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Chengxiang Huang",
+    "Haopeng Zhang",
+    "Rui Dai",
+    "Kaikui Liu",
+    "Xiangxiang Chu",
+    "Piotr Koniusz"
+   ],
+   "github": "https://github.com/AMAP-ML/ASM",
+   "hf_url": "https://huggingface.co/papers/2612.34357",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34357.png",
+   "upvotes": 49
+  },
+  "fetched": "2026-12-28T11:54:55Z",
+  "focus": "tech",
+  "id": "49710a0e2ce6",
+  "kind": "paper",
+  "published": "2026-12-21T00:00:00Z",
+  "score": 54.0,
+  "source_id": "hf-papers",
+  "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "categories": [
@@ -55290,14 +55712,15 @@
     "Alex You",
     "Haojun Zhang",
     "Duyu Chen"
-   ]
+   ],
+   "upvotes": 8
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "b1cd6fe254df",
   "kind": "paper",
   "published": "2026-12-16T18:10:35Z",
-  "score": 8.0,
+  "score": 27.0,
   "source_id": "arxiv",
   "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence.",
   "tags": [
