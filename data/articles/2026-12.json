@@ -1,6 +1,676 @@
 [
  {
   "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.317,
+   "ai-ml": 0.37,
+   "enterprise": 0.331,
+   "genai-llm": 0.282,
+   "mlops": 0.254,
+   "research": 0.3,
+   "robotics": 0.312,
+   "security": 1.0,
+   "tools-launches": 0.378
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Connie Loizos"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "c9f18b4d6afc",
+  "kind": "news",
+  "published": "2026-12-28T22:30:28Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "tags": [],
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+ },
+ {
+  "categories": [
+   "mlops",
+   "genai-llm",
+   "robotics"
+  ],
+  "category_scores": {
+   "agents": 0.275,
+   "enterprise": 0.378,
+   "genai-llm": 0.593,
+   "mlops": 0.85,
+   "open-source": 0.303,
+   "research": 0.279,
+   "robotics": 0.571,
+   "security": 0.312,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "b3b96eb293e5",
+  "kind": "news",
+  "published": "2026-12-28T21:47:17Z",
+  "score": 14.0,
+  "source_id": "marktechpost",
+  "summary": "A token factory is computing infrastructure that produces AI tokens at volume, like a plant produces goods. Power and prompts go in. Tokens come out, and they are metered and sold. The phrase now covers 3 things. It can mean a data center built for inference, or a hosted service that sells tokens.",
+  "tags": [],
+  "title": "What Is a Token Factory? How It Works, Costs and Limits",
+  "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/"
+ },
+ {
+  "categories": [
+   "research",
+   "genai-llm",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.413,
+   "ai-ml": 1.0,
+   "genai-llm": 0.418,
+   "open-source": 0.287,
+   "research": 0.438,
+   "security": 0.409
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Aditya Mehta"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "0b23b08d87a7",
+  "kind": "news",
+  "published": "2026-12-28T21:27:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Can a word-guessing game keep AI under control?",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+ },
+ {
+  "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.287,
+   "ai-ml": 0.854,
+   "enterprise": 0.361,
+   "genai-llm": 0.285,
+   "mlops": 0.298,
+   "open-source": 0.379,
+   "research": 0.362,
+   "robotics": 0.289,
+   "security": 0.341,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "off",
+  "id": "85c63f7564c7",
+  "kind": "news",
+  "published": "2026-12-28T20:33:01Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+ },
+ {
+  "categories": [
+   "agents",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.478,
+   "enterprise": 0.284,
+   "genai-llm": 0.699,
+   "mlops": 0.281,
+   "open-source": 0.433,
+   "research": 0.544,
+   "security": 0.357
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "dd0a9142e869",
+  "kind": "news",
+  "published": "2026-12-28T18:41:12Z",
+  "score": 19.0,
+  "source_id": "decoder",
+  "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+  "tags": [],
+  "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+  "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+ },
+ {
+  "categories": [
+   "agents",
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "enterprise": 0.741,
+   "genai-llm": 0.295,
+   "mlops": 0.476,
+   "open-source": 0.383,
+   "research": 0.31,
+   "robotics": 0.264,
+   "security": 0.579,
+   "tools-launches": 0.359
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Dan DeLauro"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "27e5dd0797f3",
+  "kind": "news",
+  "published": "2026-12-28T18:05:17Z",
+  "score": 16.0,
+  "source_id": "aws-ml",
+  "summary": "This post is co-written with Dan DeLauro from WEX. When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer.",
+  "tags": [],
+  "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+  "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+ },
+ {
+  "categories": [
+   "agents",
+   "mlops",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.817,
+   "enterprise": 0.284,
+   "genai-llm": 0.318,
+   "mlops": 0.799,
+   "open-source": 0.45,
+   "security": 0.285,
+   "tools-launches": 0.624
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Fahad Ahmed"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-1.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "eb2ba05f71bc",
+  "kind": "news",
+  "published": "2026-12-28T17:08:11Z",
+  "score": 21.0,
+  "source_id": "aws-ml",
+  "summary": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply.",
+  "tags": [
+   "Preview"
+  ],
+  "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+ },
+ {
+  "categories": [
+   "agents",
+   "open-source"
+  ],
+  "category_scores": {
+   "agents": 0.84,
+   "ai-ml": 0.255,
+   "genai-llm": 0.323,
+   "open-source": 0.817,
+   "tools-launches": 0.399
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Astryx-image-1b.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "c3783fcb935d",
+  "kind": "news",
+  "published": "2026-12-28T17:00:17Z",
+  "score": 30.0,
+  "source_id": "meta-eng",
+  "summary": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents.",
+  "tags": [],
+  "title": "Astryx: Building a Design System With the Community",
+  "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.756,
+   "ai-ml": 0.251,
+   "genai-llm": 0.293,
+   "open-source": 0.45,
+   "security": 0.301,
+   "tools-launches": 0.356
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "0a3695af9cc2",
+  "kind": "news",
+  "published": "2026-12-28T16:51:35Z",
+  "score": 14.0,
+  "source_id": "marktechpost",
+  "summary": "The Model Context Protocol (MCP) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server. Any AI app that speaks MCP can then use it. MCP changed a lot in 2026. The July 28 specification removed sessions and the opening handshake.",
+  "tags": [],
+  "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+  "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/"
+ },
+ {
+  "categories": [
+   "enterprise",
+   "genai-llm",
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.349,
+   "enterprise": 0.848,
+   "genai-llm": 0.815,
+   "mlops": 0.813,
+   "open-source": 0.45,
+   "research": 0.283,
+   "security": 0.252,
+   "tools-launches": 0.339
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Vishal Karlupia"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "f775a3644901",
+  "kind": "news",
+  "published": "2026-12-28T16:30:45Z",
+  "score": 16.0,
+  "source_id": "aws-ml",
+  "summary": "Picture a team running a customer-facing conversational AI workload on Amazon Bedrock. It is deployed across more than 20 AWS Regions, it serves millions of end users, and it has been pinned to the same foundation model (FM) since it went live more than two years ago.",
+  "tags": [],
+  "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+  "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "genai-llm": 0.374,
+   "mlops": 0.397,
+   "nlp": 0.306,
+   "open-source": 1.0,
+   "research": 0.281,
+   "security": 0.44
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Fabian Aguilar Gomez"
+   ],
+   "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "fd9c32f41659",
+  "kind": "news",
+  "published": "2026-12-28T16:00:00Z",
+  "score": 30.0,
+  "source_id": "github-ai",
+  "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro.",
+  "tags": [],
+  "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+  "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.944,
+   "genai-llm": 0.354,
+   "research": 0.447,
+   "security": 0.264,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Blog Team"
+   ],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "1710eb37c656",
+  "kind": "news",
+  "published": "2026-12-28T16:00:00Z",
+  "score": 30.0,
+  "source_id": "google-ai",
+  "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+  "tags": [],
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "enterprise": 0.263,
+   "genai-llm": 0.836,
+   "open-source": 0.439,
+   "research": 0.439,
+   "security": 0.45,
+   "tools-launches": 0.591
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "4c2bf6d81e16",
+  "kind": "news",
+  "published": "2026-12-28T15:38:17Z",
+  "score": 18.0,
+  "source_id": "decoder",
+  "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats.",
+  "tags": [],
+  "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+  "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.965,
+   "ai-ml": 0.397,
+   "enterprise": 0.365,
+   "genai-llm": 0.413,
+   "open-source": 0.318,
+   "research": 0.425,
+   "security": 0.45,
+   "tools-launches": 0.304
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "0a087c821152",
+  "kind": "news",
+  "published": "2026-12-28T15:14:57Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests.",
+  "tags": [],
+  "title": "Users could be liable for what AI agents do, even when they have little control over them",
+  "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.463,
+   "enterprise": 0.28,
+   "genai-llm": 0.254,
+   "mlops": 0.735,
+   "research": 0.292,
+   "robotics": 0.308,
+   "security": 0.45,
+   "tools-launches": 0.396
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Emma Roth"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "off",
+  "id": "f6634ed47098",
+  "kind": "news",
+  "published": "2026-12-28T15:13:10Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+  "tags": [],
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+ },
+ {
+  "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.333,
+   "mlops": 0.643,
+   "research": 0.45,
+   "robotics": 0.335,
+   "tools-launches": 0.3
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Dina Genkina"
+   ],
+   "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "e4f45ab82bef",
+  "kind": "news",
+  "published": "2026-12-28T15:00:03Z",
+  "score": 20.0,
+  "source_id": "ieee",
+  "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.",
+  "tags": [],
+  "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+  "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.255,
+   "ai-ml": 0.364,
+   "enterprise": 0.286,
+   "research": 0.34,
+   "robotics": 0.258,
+   "security": 1.0,
+   "tools-launches": 0.275
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Dan Goodin"
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "c31255950974",
+  "kind": "news",
+  "published": "2026-12-28T13:00:38Z",
+  "score": 20.0,
+  "source_id": "ars",
+  "summary": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed.",
+  "tags": [],
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.283,
+   "ai-ml": 0.841,
+   "enterprise": 0.296,
+   "genai-llm": 0.45,
+   "nlp": 0.276,
+   "open-source": 0.333,
+   "research": 0.263,
+   "security": 0.333,
+   "tools-launches": 0.353
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Allison Johnson"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "e6b5d5e5b0b6",
+  "kind": "news",
+  "published": "2026-12-28T13:00:00Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [. ]",
+  "tags": [],
+  "title": "I’m ready to hand my inbox over to AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.37,
+   "ai-ml": 1.0,
+   "enterprise": 0.415,
+   "genai-llm": 0.427,
+   "mlops": 0.271,
+   "open-source": 0.402,
+   "research": 0.432,
+   "robotics": 0.319,
+   "security": 0.426,
+   "tools-launches": 0.324
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Gaby Del Valle"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "24fdd34f544a",
+  "kind": "news",
+  "published": "2026-12-28T12:30:00Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
+  "tags": [],
+  "title": "The year AI broke our faith in the written world",
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+ },
+ {
+  "categories": [
+   "research",
+   "security",
+   "robotics"
+  ],
+  "category_scores": {
+   "agents": 0.353,
+   "ai-ml": 0.959,
+   "enterprise": 0.345,
+   "genai-llm": 0.347,
+   "mlops": 0.298,
+   "open-source": 0.305,
+   "research": 0.45,
+   "robotics": 0.371,
+   "security": 0.374,
+   "tools-launches": 0.336
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Robert Hart"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "ef23ce7c6b88",
+  "kind": "news",
+  "published": "2026-12-28T12:00:00Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
+  "tags": [
+   "Research"
+  ],
+  "title": "The AI race to where?",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -1707,7 +2377,7 @@
     "Zhenbo Luo",
     "Jian Luan"
    ],
-   "upvotes": 68
+   "upvotes": 84
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
@@ -1896,14 +2566,14 @@
     "Ryan Burgert",
     "Michael S. Ryoo"
    ],
-   "upvotes": 0
+   "upvotes": 3
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "985a0b65351d",
   "kind": "paper",
   "published": "2026-12-24T18:59:23Z",
-  "score": 10.0,
+  "score": 22.0,
   "source_id": "arxiv",
   "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer.",
   "tags": [
@@ -2952,14 +3622,14 @@
     "Peizheng Yuan",
     "Yexing Zhang"
    ],
-   "upvotes": 11
+   "upvotes": 14
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "49b13615502c",
   "kind": "paper",
   "published": "2026-12-24T17:56:57Z",
-  "score": 29.5,
+  "score": 31.4,
   "source_id": "arxiv",
   "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline.",
   "tags": [
@@ -6259,14 +6929,14 @@
     "Yunbo Tao",
     "Shikun Yang"
    ],
-   "upvotes": 7
+   "upvotes": 11
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "c604752b1247",
   "kind": "paper",
   "published": "2026-12-24T11:10:34Z",
-  "score": 28.0,
+  "score": 31.5,
   "source_id": "arxiv",
   "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback.",
   "tags": [
@@ -6958,6 +7628,81 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.73,
+   "computer-vision": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Xunzhi Zheng",
+    "Dan Xu"
+   ],
+   "github": "https://github.com/ZhengXunzhi/SIFT-4D",
+   "hf_url": "https://huggingface.co/papers/2612.40950",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40950.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "ee558365a178",
+  "kind": "paper",
+  "published": "2026-12-24T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored.",
+  "tags": [
+   "Research"
+  ],
+  "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+  "url": "https://arxiv.org/abs/2612.40950"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.288,
+   "enterprise": 0.4,
+   "genai-llm": 0.366,
+   "mlops": 0.403,
+   "nlp": 0.406,
+   "open-source": 0.357,
+   "research": 0.781,
+   "security": 0.299
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yixuan Tang",
+    "Yi Yang"
+   ],
+   "github": "https://github.com/yixuantt/BenchSage",
+   "hf_url": "https://huggingface.co/papers/2612.40707",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40707.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "e19e966b7589",
+  "kind": "paper",
+  "published": "2026-12-24T00:00:00Z",
+  "score": 38.0,
+  "source_id": "hf-papers",
+  "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark.",
+  "tags": [
+   "Research"
+  ],
+  "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+  "url": "https://arxiv.org/abs/2612.40707"
+ },
+ {
+  "categories": [
    "agents",
    "research"
   ],
@@ -7233,14 +7978,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.40423",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40423.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-28T11:54:55Z",
   "focus": "tech",
   "id": "8853756989a3",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them.",
   "tags": [
@@ -7344,14 +8089,14 @@
    "github": "https://github.com/RedRoman/unilatent",
    "hf_url": "https://huggingface.co/papers/2612.40750",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40750.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-28T11:54:55Z",
   "focus": "tech",
   "id": "6fbe8fec43cd",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs.",
   "tags": [
@@ -7448,6 +8193,44 @@
  },
  {
   "categories": [
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.983,
+   "computer-vision": 0.253,
+   "mlops": 0.45,
+   "open-source": 0.258,
+   "research": 0.31
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Levi Harris",
+    "Danish Mansoor",
+    "Auroop Ganguly"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.40160",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40160.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "4dea7abd0075",
+  "kind": "paper",
+  "published": "2026-12-24T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS).",
+  "tags": [
+   "For developers",
+   "Research"
+  ],
+  "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+  "url": "https://arxiv.org/abs/2612.40160"
+ },
+ {
+  "categories": [
    "nlp",
    "genai-llm",
    "research"
@@ -7510,14 +8293,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.40471",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40471.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-28T11:54:55Z",
   "focus": "tech",
   "id": "3a59d462ab42",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone.",
   "tags": [
@@ -12982,6 +13765,44 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.791,
+   "genai-llm": 0.45,
+   "nlp": 0.32,
+   "open-source": 0.274
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yang Liu",
+    "Yifeng Fan",
+    "Li Wan",
+    "Yiteng Huang",
+    "Florian Pinel",
+    "Yong Xu"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.38166",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38166.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "f455d3b4ddc6",
+  "kind": "paper",
+  "published": "2026-12-23T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+  "url": "https://arxiv.org/abs/2612.38166"
+ },
+ {
+  "categories": [
    "agents",
    "research"
   ],
@@ -13087,14 +13908,14 @@
    "github": "https://github.com/kkt94/trait-meaning",
    "hf_url": "https://huggingface.co/papers/2612.40074",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40074.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-28T11:54:55Z",
   "focus": "tech",
   "id": "d4c6ddb9f1d0",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 43.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers.",
   "tags": [
@@ -13708,14 +14529,14 @@
    "github": "https://github.com/uiuc-focal-lab/steergen",
    "hf_url": "https://huggingface.co/papers/2612.39241",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39241.png",
-   "upvotes": 12
+   "upvotes": 15
   },
   "fetched": "2026-12-28T11:54:55Z",
   "focus": "tech",
   "id": "7ef323742ca3",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 48.2,
+  "score": 50.0,
   "source_id": "hf-papers",
   "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection.",
   "tags": [
@@ -15147,14 +15968,14 @@
     "Bobo Li",
     "Hao Fei"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "dede28bd6ef2",
   "kind": "paper",
   "published": "2026-12-22T18:59:58Z",
-  "score": 23.9,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production.",
   "tags": [
@@ -16472,14 +17293,14 @@
     "Shilin Ma",
     "Mu Lin"
    ],
-   "upvotes": 24
+   "upvotes": 30
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "14954d4097ba",
   "kind": "paper",
   "published": "2026-12-22T18:05:51Z",
-  "score": 40.9,
+  "score": 42.7,
   "source_id": "arxiv",
   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints.",
   "tags": [
@@ -16976,14 +17797,14 @@
     "Aurelien Lucchi",
     "Ilija Bogunovic"
    ],
-   "upvotes": 1
+   "upvotes": 10
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "9df5920a954c",
   "kind": "paper",
   "published": "2026-12-22T17:32:39Z",
-  "score": 16.0,
+  "score": 30.8,
   "source_id": "arxiv",
   "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with.",
   "tags": [
@@ -22226,14 +23047,14 @@
     "Qiuyu Wang",
     "Hao Ouyang"
    ],
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-22T10:30:31Z",
   "focus": "tech",
   "id": "5d66ba74244b",
   "kind": "paper",
   "published": "2026-12-21T18:59:53Z",
-  "score": 22.0,
+  "score": 23.9,
   "source_id": "arxiv",
   "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks.",
   "tags": [
@@ -27334,7 +28155,7 @@
   "published": "2026-12-21T14:34:10Z",
   "score": 20.0,
   "source_id": "techcrunch",
-  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "summary": "",
   "tags": [
    "Research"
   ],
@@ -29592,7 +30413,7 @@
    "github": "https://github.com/AMAP-ML/ASM",
    "hf_url": "https://huggingface.co/papers/2612.34357",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34357.png",
-   "upvotes": 49
+   "upvotes": 52
   },
   "fetched": "2026-12-28T11:54:55Z",
   "focus": "tech",
@@ -34828,6 +35649,46 @@
   ],
   "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
   "url": "https://arxiv.org/abs/2612.32469"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.308,
+   "genai-llm": 1.0,
+   "nlp": 0.412,
+   "research": 0.812,
+   "robotics": 0.269
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Juhyun Park",
+    "Hyunjun Jang",
+    "Seungwon Lim",
+    "Sunghwan Kim",
+    "Junhee Cho",
+    "Dongwook Choi"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.32646",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32646.png",
+   "upvotes": 3
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "8afa1e4af9ba",
+  "kind": "paper",
+  "published": "2026-12-19T00:00:00Z",
+  "score": 36.0,
+  "source_id": "hf-papers",
+  "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+  "url": "https://arxiv.org/abs/2612.32646"
  },
  {
   "categories": [
@@ -55713,14 +56574,14 @@
     "Haojun Zhang",
     "Duyu Chen"
    ],
-   "upvotes": 8
+   "upvotes": 12
   },
   "fetched": "2026-12-17T10:08:27Z",
   "focus": "tech",
   "id": "b1cd6fe254df",
   "kind": "paper",
   "published": "2026-12-16T18:10:35Z",
-  "score": 27.0,
+  "score": 30.2,
   "source_id": "arxiv",
   "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence.",
   "tags": [
@@ -57989,6 +58850,48 @@
   ],
   "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
   "url": "http://arxiv.org/abs/2612.26939v1"
+ },
+ {
+  "categories": [
+   "nlp",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.416,
+   "genai-llm": 0.817,
+   "nlp": 0.939,
+   "open-source": 0.867,
+   "research": 0.273
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Luca Moroni",
+    "Raffaele Pisano",
+    "Bruno Francesco Nocera",
+    "Luca Gioffré",
+    "Marina Iuliana Aur",
+    "Elena Marafatto"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.27322",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27322.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-28T22:44:25Z",
+  "focus": "tech",
+  "id": "87c764ee223f",
+  "kind": "paper",
+  "published": "2026-12-16T16:47:52Z",
+  "score": 29.0,
+  "source_id": "hf-papers",
+  "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central.",
+  "tags": [
+   "Open source",
+   "Research"
+  ],
+  "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+  "url": "https://arxiv.org/abs/2612.27322"
  },
  {
   "categories": [
