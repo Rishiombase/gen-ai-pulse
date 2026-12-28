@@ -1,6 +1,72 @@
 [
  {
   "categories": [
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.284,
+   "genai-llm": 0.321,
+   "mlops": 0.738,
+   "research": 0.304,
+   "security": 0.442,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+  },
+  "fetched": "2026-12-28T01:23:01Z",
+  "focus": "off",
+  "id": "d8e8d9067c21",
+  "kind": "news",
+  "published": "2026-12-27T22:15:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "tags": [],
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+ },
+ {
+  "categories": [
+   "agents",
+   "nlp"
+  ],
+  "category_scores": {
+   "agents": 0.822,
+   "ai-ml": 0.527,
+   "enterprise": 0.278,
+   "genai-llm": 0.45,
+   "nlp": 0.669,
+   "research": 0.283,
+   "robotics": 0.256,
+   "security": 0.252,
+   "tools-launches": 0.326
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models.png"
+  },
+  "fetched": "2026-12-28T01:23:01Z",
+  "focus": "tech",
+  "id": "b258aad54874",
+  "kind": "news",
+  "published": "2026-12-27T21:30:22Z",
+  "score": 16.0,
+  "source_id": "marktechpost",
+  "summary": "For years, talking to software meant waiting your turn. You spoke, it paused, it answered. In 2026, that changed. The best voice models now listen while they talk, and some act while you are still speaking. People noticed.",
+  "tags": [],
+  "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+  "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
+ },
+ {
+  "categories": [
    "security"
   ],
   "category_scores": {
