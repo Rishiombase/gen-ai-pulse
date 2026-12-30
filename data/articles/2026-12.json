@@ -1,6 +1,71 @@
 [
  {
   "categories": [
+   "genai-llm",
+   "mlops"
+  ],
+  "category_scores": {
+   "ai-ml": 0.303,
+   "enterprise": 0.418,
+   "genai-llm": 0.95,
+   "mlops": 0.846,
+   "open-source": 0.381,
+   "tools-launches": 0.517
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Ayush Kumar"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/30/ML-22347-1.png"
+  },
+  "fetched": "2026-12-30T23:48:19Z",
+  "focus": "tech",
+  "id": "d7759425874d",
+  "kind": "news",
+  "published": "2026-12-30T23:30:18Z",
+  "score": 19.0,
+  "source_id": "aws-ml",
+  "summary": "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffic, with automated deployment and load testing.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+  "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.801,
+   "genai-llm": 0.528,
+   "open-source": 0.45,
+   "tools-launches": 0.344
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking.png"
+  },
+  "fetched": "2026-12-30T23:48:19Z",
+  "focus": "tech",
+  "id": "c00bca45f4be",
+  "kind": "news",
+  "published": "2026-12-30T22:40:23Z",
+  "score": 16.0,
+  "source_id": "marktechpost",
+  "summary": "Key Takeaways . Codex CLI ranks 1st: lowest cost per solved task, at $0.94, and a sandbox by default. Across the same 5 models, the dearest harness here cost 1.7 times the cheapest. With 1 model fixed, the gap grew to 4.1 times. A big opening prompt did not predict a big bill. More steps did.",
+  "tags": [
+   "For developers"
+  ],
+  "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+  "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+ },
+ {
+  "categories": [
    "agents",
    "enterprise"
   ],
@@ -3074,14 +3139,14 @@
     "Rohit Saxena",
     "Pasquale Minervini"
    ],
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "105fdfe07a1e",
   "kind": "paper",
   "published": "2026-12-29T17:22:08Z",
-  "score": 29.0,
+  "score": 29.9,
   "source_id": "arxiv",
   "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme.",
   "tags": [
@@ -6264,14 +6329,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.46308",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46308.png",
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "eed5968ead55",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 38.0,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state.",
   "tags": [
@@ -6309,14 +6374,14 @@
    "github": "https://github.com/ACEEE-1222/LossSlice",
    "hf_url": "https://huggingface.co/papers/2612.46746",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46746.png",
-   "upvotes": 15
+   "upvotes": 16
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "de126e387041",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 48.0,
+  "score": 48.5,
   "source_id": "hf-papers",
   "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers.",
   "tags": [
@@ -6353,14 +6418,14 @@
    "github": "https://github.com/1e12Leon/ChangeJEPA",
    "hf_url": "https://huggingface.co/papers/2612.32781",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32781.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "aec28c290f4d",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 45.5,
+  "score": 46.2,
   "source_id": "hf-papers",
   "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions.",
   "tags": [
@@ -6548,14 +6613,14 @@
    "github": "https://github.com/KainingLiu/MemGist",
    "hf_url": "https://huggingface.co/papers/2612.45943",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45943.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "2612772ccf9b",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 47.5,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management.",
   "tags": [
@@ -7412,14 +7477,14 @@
     "Dong Liang",
     "Yanghao Wang"
    ],
-   "upvotes": 22
+   "upvotes": 23
   },
   "fetched": "2026-12-29T17:25:12Z",
   "focus": "tech",
   "id": "25c6062a5796",
   "kind": "paper",
   "published": "2026-12-28T18:46:40Z",
-  "score": 35.1,
+  "score": 35.5,
   "source_id": "arxiv",
   "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families.",
   "tags": [
@@ -15866,14 +15931,14 @@
    "github": "https://github.com/kagnlp/SWE-Xplorer",
    "hf_url": "https://huggingface.co/papers/2612.44936",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44936.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "cafe6f271739",
   "kind": "paper",
   "published": "2026-12-28T00:00:00Z",
-  "score": 45.9,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations.",
   "tags": [
@@ -16231,7 +16296,7 @@
    "github": "https://github.com/OpenGWM/GWM-Elysium",
    "hf_url": "https://huggingface.co/papers/2612.45408",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45408.png",
-   "upvotes": 110
+   "upvotes": 154
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -16436,7 +16501,7 @@
    "github": "https://github.com/Xxxxxsun/weight-space-programming",
    "hf_url": "https://huggingface.co/papers/2612.44245",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
-   "upvotes": 84
+   "upvotes": 86
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -16516,7 +16581,7 @@
    "github": "https://github.com/YiMu-VidGen/YiMu",
    "hf_url": "https://huggingface.co/papers/2612.45409",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-   "upvotes": 87
+   "upvotes": 88
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -17941,14 +18006,15 @@
     "Wenhu Zhang",
     "Chengyao Wang",
     "Sitong Wu"
-   ]
+   ],
+   "upvotes": 5
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
   "id": "286cc25dc410",
   "kind": "paper",
   "published": "2026-12-27T16:39:58Z",
-  "score": 8.0,
+  "score": 23.5,
   "source_id": "arxiv",
   "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text.",
   "tags": [
@@ -21583,14 +21649,14 @@
     "Quande Liu",
     "Xi Chen"
    ],
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "cf6cd5754028",
   "kind": "paper",
   "published": "2026-12-24T18:44:24Z",
-  "score": 28.8,
+  "score": 29.5,
   "source_id": "arxiv",
   "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation.",
   "tags": [
