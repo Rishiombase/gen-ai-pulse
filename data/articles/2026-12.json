@@ -1,6 +1,175 @@
 [
  {
   "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.359,
+   "genai-llm": 0.81,
+   "mlops": 0.343,
+   "open-source": 0.252,
+   "research": 0.622,
+   "robotics": 0.254,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "8b75178096b7",
+  "kind": "news",
+  "published": "2026-12-31T23:33:36Z",
+  "score": 14.0,
+  "source_id": "simon-willison",
+  "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly:.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+ },
+ {
+  "categories": [
+   "research",
+   "agents",
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.35,
+   "ai-ml": 0.953,
+   "enterprise": 0.302,
+   "genai-llm": 0.318,
+   "research": 0.45,
+   "security": 0.308,
+   "tools-launches": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Connie Loizos"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "c0d9030908fd",
+  "kind": "news",
+  "published": "2026-12-31T19:27:58Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "tags": [
+   "Research"
+  ],
+  "title": "AI is coming up with math that even experts find strange",
+  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+ },
+ {
+  "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.32,
+   "ai-ml": 0.489,
+   "enterprise": 0.401,
+   "genai-llm": 0.297,
+   "mlops": 0.322,
+   "open-source": 0.398,
+   "research": 0.402,
+   "robotics": 0.3,
+   "security": 0.45,
+   "tools-launches": 0.96
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lauren Forristal",
+    "TechCrunch Staff"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "41d836294ae9",
+  "kind": "news",
+  "published": "2026-12-31T18:30:00Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "tags": [],
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.377,
+   "genai-llm": 0.874,
+   "mlops": 0.26,
+   "open-source": 0.255,
+   "research": 0.67,
+   "tools-launches": 0.292
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.youtube.com/embed/Kzend4JQKIk"
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "253295b2eb05",
+  "kind": "news",
+  "published": "2026-12-31T17:58:14Z",
+  "score": 14.0,
+  "source_id": "marktechpost",
+  "summary": "Carnegie Mellon University (CMU) researchers have introduced Latent Space Programming (LSP). The method edits generative models while they generate. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+  "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+ },
+ {
+  "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "enterprise": 0.793,
+   "genai-llm": 0.319,
+   "mlops": 0.404,
+   "open-source": 0.322,
+   "research": 0.308,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Pranav Batra"
+   ],
+   "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-1.png"
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "409a095bc867",
+  "kind": "news",
+  "published": "2026-12-31T17:56:15Z",
+  "score": 14.0,
+  "source_id": "aws-ml",
+  "summary": "When enterprises migrate to AWS, their block storage volumes typically arrive at the size they were provisioned on-premises. On-premises, teams size a volume for the capacity a workload will need over its full lifecycle and provision that up front. Much of that capacity then sits empty while waiting for growth.",
+  "tags": [
+   "Enterprise"
+  ],
+  "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+  "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/"
+ },
+ {
+  "categories": [
    "mlops"
   ],
   "category_scores": {
@@ -1875,7 +2044,8 @@
     "Di Zhu",
     "Zixuan Li",
     "Lei Nico Zheng"
-   ]
+   ],
+   "upvotes": 0
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -4021,7 +4191,7 @@
     "Wang Qi",
     "Yidong He"
    ],
-   "upvotes": 45
+   "upvotes": 48
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -6204,14 +6374,14 @@
    "github": "https://github.com/YesianRohn/ocr-without-neural-nets",
    "hf_url": "https://huggingface.co/papers/2612.47867",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47867.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "e5aa356b7a07",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition.",
   "tags": [
@@ -6326,7 +6496,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48633",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48633.png",
-   "upvotes": 39
+   "upvotes": 42
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
@@ -6405,14 +6575,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48151",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48151.png",
-   "upvotes": 6
+   "upvotes": 9
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "7d99acffd7ed",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 42.8,
+  "score": 45.9,
   "source_id": "hf-papers",
   "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement.",
   "tags": [
@@ -6420,6 +6590,67 @@
   ],
   "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
   "url": "https://arxiv.org/abs/2612.48151"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "genai-llm": 0.282,
+   "open-source": 0.384
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Daniel Sungho Jung",
+    "Kyoung Mu Lee"
+   ],
+   "github": "https://github.com/dqj5182/ByteHand_RELEASE",
+   "hf_url": "https://huggingface.co/papers/2612.47693",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47693.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "7947e71bdc47",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+  "url": "https://arxiv.org/abs/2612.47693"
+ },
+ {
+  "categories": [
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.919,
+   "enterprise": 0.263,
+   "genai-llm": 0.295,
+   "open-source": 0.45,
+   "research": 0.425,
+   "security": 0.29
+  },
+  "coverage": [],
+  "extra": {},
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "5ad9c8e16bd3",
+  "kind": "news",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 32.0,
+  "source_id": "huggingface",
+  "summary": "TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census.",
+  "tags": [],
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery"
  },
  {
   "categories": [
@@ -6491,14 +6722,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48085",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48085.png",
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "34eb77b0c540",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 46.8,
+  "score": 47.5,
   "source_id": "hf-papers",
   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting.",
   "tags": [
@@ -6607,7 +6838,7 @@
    "github": "https://github.com/NJU-LINK/OmniALE",
    "hf_url": "https://huggingface.co/papers/2612.48994",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-   "upvotes": 90
+   "upvotes": 93
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -6649,14 +6880,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47699",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47699.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "04cfc4aad069",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked.",
   "tags": [
@@ -7295,7 +7526,7 @@
     "MinSeo Kim",
     "Tongmin Kim"
    ],
-   "upvotes": 104
+   "upvotes": 107
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -12386,14 +12617,14 @@
    "github": "https://github.com/ahmedehabb/wsp-compiler",
    "hf_url": "https://huggingface.co/papers/2612.46094",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46094.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "c469da3fe7a7",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees.",
   "tags": [
@@ -12428,14 +12659,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47240",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47240.png",
-   "upvotes": 8
+   "upvotes": 10
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "c45e795b8936",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 45.0,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters.",
   "tags": [
@@ -12469,14 +12700,14 @@
    "github": "https://github.com/BeierLab/NEO-Omni",
    "hf_url": "https://huggingface.co/papers/2612.46057",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46057.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "b684be7b12ec",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 40.8,
+  "score": 42.0,
   "source_id": "hf-papers",
   "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored.",
   "tags": [
@@ -12513,14 +12744,14 @@
    "github": "https://github.com/1e12Leon/ChangeJEPA",
    "hf_url": "https://huggingface.co/papers/2612.32781",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32781.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "aec28c290f4d",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 46.2,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions.",
   "tags": [
@@ -12552,14 +12783,14 @@
    "github": "https://github.com/Lankshdj/Loop",
    "hf_url": "https://huggingface.co/papers/2612.45939",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45939.png",
-   "upvotes": 19
+   "upvotes": 20
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "8930083e57f6",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 49.9,
+  "score": 50.4,
   "source_id": "hf-papers",
   "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains.",
   "tags": [
@@ -12668,7 +12899,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.43893",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43893.png",
-   "upvotes": 39
+   "upvotes": 40
   },
   "fetched": "2026-12-30T20:17:18Z",
   "focus": "tech",
@@ -12749,14 +12980,14 @@
    "github": "https://github.com/Sphere-AI-Lab/PixelWorld",
    "hf_url": "https://huggingface.co/papers/2612.47147",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47147.png",
-   "upvotes": 22
+   "upvotes": 23
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "266731ba633e",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 51.1,
+  "score": 51.5,
   "source_id": "hf-papers",
   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion.",
   "tags": [
@@ -13055,7 +13286,7 @@
     "Xiaodi Li",
     "Le Wang"
    ],
-   "upvotes": 73
+   "upvotes": 75
   },
   "fetched": "2026-12-29T17:25:12Z",
   "focus": "tech",
@@ -22762,7 +22993,7 @@
    "github": "https://github.com/Xxxxxsun/weight-space-programming",
    "hf_url": "https://huggingface.co/papers/2612.44245",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
-   "upvotes": 90
+   "upvotes": 91
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -24173,14 +24404,14 @@
     "Zhen Fang",
     "Bo Zhao"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
   "id": "a2aa9c981ce2",
   "kind": "paper",
   "published": "2026-12-27T17:32:47Z",
-  "score": 23.9,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components.",
   "tags": [
@@ -24309,7 +24540,7 @@
     "Chengyao Wang",
     "Sitong Wu"
    ],
-   "upvotes": 31
+   "upvotes": 32
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
@@ -26219,14 +26450,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.02440",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.02440.png",
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "ed300eb08f37",
   "kind": "paper",
   "published": "2026-12-26T00:00:00Z",
-  "score": 36.0,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries.",
   "tags": [
@@ -34054,14 +34285,14 @@
     "Jungmyung Wi",
     "Geewook Kim"
    ],
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-24T10:42:27Z",
   "focus": "tech",
   "id": "7d4918613cb2",
   "kind": "paper",
   "published": "2026-12-23T18:58:02Z",
-  "score": 29.8,
+  "score": 31.0,
   "source_id": "arxiv",
   "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator.",
   "tags": [
@@ -39988,14 +40219,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.39124",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39124.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "3e1179fd7211",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing.",
   "tags": [
@@ -42818,14 +43049,14 @@
     "Haizhen Huang",
     "Weiwei Deng"
    ],
-   "upvotes": 17
+   "upvotes": 18
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "397838f231dd",
   "kind": "paper",
   "published": "2026-12-22T17:42:52Z",
-  "score": 33.0,
+  "score": 33.5,
   "source_id": "arxiv",
   "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success.",
   "tags": [
@@ -46310,6 +46541,50 @@
  },
  {
   "categories": [
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.254,
+   "ai-ml": 0.308,
+   "genai-llm": 0.306,
+   "mlops": 0.338,
+   "open-source": 0.928,
+   "research": 0.863,
+   "robotics": 0.284
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Hugo Moison",
+    "Liam Smyth",
+    "Stephen Kerr",
+    "Jake Boudreau",
+    "Eugène Sanscartier",
+    "Rohit Goswami"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.36047",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36047.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "e4ccc9bd366d",
+  "kind": "paper",
+  "published": "2026-12-22T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms.",
+  "tags": [
+   "Open source",
+   "For developers",
+   "Research"
+  ],
+  "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+  "url": "https://arxiv.org/abs/2612.36047"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research"
   ],
@@ -46991,14 +47266,14 @@
    "github": "https://github.com/aweers/cips",
    "hf_url": "https://huggingface.co/papers/2612.36549",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36549.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "65ba49f521ea",
   "kind": "paper",
   "published": "2026-12-22T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment.",
   "tags": [
@@ -55661,6 +55936,43 @@
  },
  {
   "categories": [
+   "mlops",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.285,
+   "computer-vision": 0.416,
+   "genai-llm": 0.29,
+   "mlops": 0.847,
+   "open-source": 0.301,
+   "research": 0.45,
+   "robotics": 0.388
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Rohit Goswami"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.33914",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.33914.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-31T23:45:34Z",
+  "focus": "tech",
+  "id": "4eea38d6b42b",
+  "kind": "paper",
+  "published": "2026-12-21T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break.",
+  "tags": [
+   "Research"
+  ],
+  "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+  "url": "https://arxiv.org/abs/2612.33914"
+ },
+ {
+  "categories": [
    "genai-llm",
    "research"
   ],
@@ -63348,14 +63660,14 @@
     "Serdar Cellat",
     "Ismini Lourentzou"
    ],
-   "upvotes": 5
+   "upvotes": 7
   },
   "fetched": "2026-12-21T10:54:40Z",
   "focus": "tech",
   "id": "25a1cce54d4a",
   "kind": "paper",
   "published": "2026-12-18T18:59:31Z",
-  "score": 23.5,
+  "score": 26.0,
   "source_id": "arxiv",
   "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning.",
   "tags": [
@@ -76053,14 +76365,14 @@
     "Ruoceng Zhang",
     "Jie Zhang"
    ],
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "d7c7c53f216d",
   "kind": "paper",
   "published": "2026-12-17T15:31:31Z",
-  "score": 24.8,
+  "score": 26.0,
   "source_id": "arxiv",
   "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.We present \\textbf{InMem}, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection.During streaming, InMem detects event transitions in decoder hidden states and groups frames…",
   "tags": [
