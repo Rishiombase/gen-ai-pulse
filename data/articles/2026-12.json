@@ -616,14 +616,14 @@
     "Chengjing Yuan",
     "Wende Tan"
    ],
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "f411e45ff2fc",
   "kind": "paper",
   "published": "2026-12-31T18:41:57Z",
-  "score": 20.0,
+  "score": 21.9,
   "source_id": "arxiv",
   "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state.",
   "tags": [
@@ -1385,14 +1385,14 @@
     "Eyüpcan Çelik",
     "Mehmet Kemal Güllü"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "3f98d3d569d6",
   "kind": "paper",
   "published": "2026-12-31T18:17:09Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks.",
   "tags": [
@@ -5081,14 +5081,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.51192",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
-   "upvotes": 25
+   "upvotes": 33
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "cc7e8e18758b",
   "kind": "paper",
   "published": "2026-12-31T00:00:00Z",
-  "score": 54.2,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks.",
   "tags": [
@@ -5133,6 +5133,43 @@
   ],
   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
   "url": "https://arxiv.org/abs/2612.50249"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 0.91,
+   "research": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Cai Xu",
+    "Zheyuan Yang",
+    "Yilun Zhao"
+   ],
+   "github": "https://github.com/SlowGuess/Abforge",
+   "hf_url": "https://huggingface.co/papers/2612.49973",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
+   "upvotes": 17
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "1ac516e63489",
+  "kind": "paper",
+  "published": "2026-12-31T00:00:00Z",
+  "score": 49.0,
+  "source_id": "hf-papers",
+  "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both.",
+  "tags": [
+   "Preview",
+   "For developers",
+   "Research"
+  ],
+  "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+  "url": "https://arxiv.org/abs/2612.49973"
  },
  {
   "categories": [
@@ -6712,14 +6749,14 @@
     "Zixuan Li",
     "Lei Nico Zheng"
    ],
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "93b51873036a",
   "kind": "paper",
   "published": "2026-12-30T18:24:34Z",
-  "score": 10.0,
+  "score": 16.0,
   "source_id": "arxiv",
   "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming?",
   "tags": [
@@ -8858,7 +8895,7 @@
     "Wang Qi",
     "Yidong He"
    ],
-   "upvotes": 58
+   "upvotes": 77
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -10997,14 +11034,14 @@
    "github": "https://github.com/tower-benchmark/TOWER",
    "hf_url": "https://huggingface.co/papers/2612.47800",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47800.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "ef34d376fe6a",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 40.9,
+  "score": 42.5,
   "source_id": "hf-papers",
   "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled.",
   "tags": [
@@ -11112,14 +11149,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.49429",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49429.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "e3fd55438249",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together.",
   "tags": [
@@ -11155,14 +11192,14 @@
    "github": "https://github.com/Zanue/Dropout-Forcing",
    "hf_url": "https://huggingface.co/papers/2612.49296",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49296.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "d26ceae4d849",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 43.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation.",
   "tags": [
@@ -11235,14 +11272,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47935",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47935.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9ba5edb74cea",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 48.2,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly.",
   "tags": [
@@ -11319,14 +11356,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47551",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47551.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "95aab2841dbf",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets.",
   "tags": [
@@ -11334,6 +11371,47 @@
   ],
   "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
   "url": "https://arxiv.org/abs/2612.47551"
+ },
+ {
+  "categories": [
+   "open-source",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.937,
+   "computer-vision": 0.823,
+   "genai-llm": 0.417,
+   "open-source": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yingbo Xiao",
+    "Zhenyu Li",
+    "Bin Hu",
+    "Liujia Ma",
+    "Zhengwentai Sun",
+    "Mutian Xu"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.48539",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48539.png",
+   "upvotes": 1
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "8e33acc41564",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 37.0,
+  "source_id": "hf-papers",
+  "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate.",
+  "tags": [
+   "Open source",
+   "Research"
+  ],
+  "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+  "url": "https://arxiv.org/abs/2612.48539"
  },
  {
   "categories": [
@@ -11400,14 +11478,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48731",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731.png",
-   "upvotes": 14
+   "upvotes": 15
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "86a234a738a5",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 47.4,
+  "score": 48.0,
   "source_id": "hf-papers",
   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability.",
   "tags": [
@@ -11528,6 +11606,46 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.352,
+   "genai-llm": 1.0,
+   "nlp": 0.827,
+   "research": 0.379
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Arya Fayyazi",
+    "Saeid Shokoufa",
+    "Seyedarmin Azizi",
+    "Erfan Baghaei Portaghloo",
+    "Mehdi Kamal",
+    "Massoud Pedram"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.48018",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48018.png",
+   "upvotes": 0
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "6928529b7996",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+  "url": "https://arxiv.org/abs/2612.48018"
+ },
+ {
+  "categories": [
    "agents"
   ],
   "category_scores": {
@@ -11618,14 +11736,14 @@
    "github": "https://github.com/Omni-Galaxies/UniPR",
    "hf_url": "https://huggingface.co/papers/2612.48314",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48314.png",
-   "upvotes": 6
+   "upvotes": 9
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "427557b51577",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 40.8,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output.",
   "tags": [
@@ -11770,14 +11888,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47860",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47860.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "1adeac1958bd",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 35.5,
+  "score": 38.0,
   "source_id": "hf-papers",
   "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
   "tags": [
@@ -11813,7 +11931,7 @@
    "github": "https://github.com/NJU-LINK/OmniALE",
    "hf_url": "https://huggingface.co/papers/2612.48994",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-   "upvotes": 96
+   "upvotes": 107
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -11855,14 +11973,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47699",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47699.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "04cfc4aad069",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked.",
   "tags": [
@@ -12501,7 +12619,7 @@
     "MinSeo Kim",
     "Tongmin Kim"
    ],
-   "upvotes": 111
+   "upvotes": 119
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -13337,14 +13455,14 @@
     "Kai Ruan",
     "Hao Sun"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "7c958c446036",
   "kind": "paper",
   "published": "2026-12-29T17:59:47Z",
-  "score": 16.0,
+  "score": 19.5,
   "source_id": "arxiv",
   "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime.",
   "tags": [
@@ -14887,14 +15005,14 @@
     "Zhirui Fang",
     "Xiu Li"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "07d706c5678d",
   "kind": "paper",
   "published": "2026-12-29T16:44:55Z",
-  "score": 19.5,
+  "score": 22.0,
   "source_id": "arxiv",
   "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length.",
   "tags": [
@@ -17593,14 +17711,14 @@
    "github": "https://github.com/ahmedehabb/wsp-compiler",
    "hf_url": "https://huggingface.co/papers/2612.46094",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46094.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "c469da3fe7a7",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees.",
   "tags": [
@@ -17635,14 +17753,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47240",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47240.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "c45e795b8936",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 48.2,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters.",
   "tags": [
@@ -17759,14 +17877,14 @@
    "github": "https://github.com/NJUNLP/webProgramBench",
    "hf_url": "https://huggingface.co/papers/2612.44359",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359.png",
-   "upvotes": 19
+   "upvotes": 21
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9e04491996df",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 51.9,
+  "score": 52.8,
   "source_id": "hf-papers",
   "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning.",
   "tags": [
@@ -18076,14 +18194,14 @@
    "github": "https://github.com/KainingLiu/MemGist",
    "hf_url": "https://huggingface.co/papers/2612.45943",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45943.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "2612772ccf9b",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 48.8,
+  "score": 49.4,
   "source_id": "hf-papers",
   "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management.",
   "tags": [
@@ -28047,7 +28165,7 @@
    "github": "https://github.com/Xxxxxsun/weight-space-programming",
    "hf_url": "https://huggingface.co/papers/2612.44245",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
-   "upvotes": 91
+   "upvotes": 99
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -28127,7 +28245,7 @@
    "github": "https://github.com/YiMu-VidGen/YiMu",
    "hf_url": "https://huggingface.co/papers/2612.45409",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-   "upvotes": 112
+   "upvotes": 118
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -28166,14 +28284,14 @@
    "github": "https://github.com/adulau/fimi-misp-paper",
    "hf_url": "https://huggingface.co/papers/2612.44631",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44631.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "015c03e2a197",
   "kind": "paper",
   "published": "2026-12-28T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had.",
   "tags": [
@@ -32347,6 +32465,47 @@
   ],
   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
   "url": "https://arxiv.org/abs/2612.41896"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.252,
+   "computer-vision": 1.0,
+   "genai-llm": 0.376,
+   "mlops": 0.257,
+   "open-source": 0.295,
+   "research": 0.277
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Xu Wang",
+    "Haojie Chen",
+    "Lingzhuo Liu",
+    "Qiudan Zhang",
+    "Yun Zhang"
+   ],
+   "github": "https://github.com/CCSunrain/ACGaussian",
+   "hf_url": "https://huggingface.co/papers/2612.41929",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41929.png",
+   "upvotes": 0
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "b9ba13c7d0db",
+  "kind": "paper",
+  "published": "2026-12-25T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+  "url": "https://arxiv.org/abs/2612.41929"
  },
  {
   "categories": [
@@ -45258,6 +45417,46 @@
  },
  {
   "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 1.0,
+   "ai-ml": 0.344,
+   "genai-llm": 0.354,
+   "open-source": 0.4
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zihao Li",
+    "Sirui Chen",
+    "Xuying Ning",
+    "Tianxin Wei",
+    "Xiyuan Yang",
+    "Jingrui He"
+   ],
+   "github": "https://github.com/Violet24K/MetaEnv",
+   "hf_url": "https://huggingface.co/papers/2612.39189",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39189.png",
+   "upvotes": 21
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "4d7ecfdfd7ee",
+  "kind": "paper",
+  "published": "2026-12-23T00:00:00Z",
+  "score": 52.8,
+  "source_id": "hf-papers",
+  "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents.",
+  "tags": [
+   "Research"
+  ],
+  "title": "MetaEnv: Learning to Build an Agent-Native World",
+  "url": "https://arxiv.org/abs/2612.39189"
+ },
+ {
+  "categories": [
    "genai-llm",
    "open-source",
    "robotics"
@@ -48144,14 +48343,14 @@
     "Haizhen Huang",
     "Weiwei Deng"
    ],
-   "upvotes": 18
+   "upvotes": 19
   },
   "fetched": "2026-12-23T10:29:01Z",
   "focus": "tech",
   "id": "397838f231dd",
   "kind": "paper",
   "published": "2026-12-22T17:42:52Z",
-  "score": 33.5,
+  "score": 33.9,
   "source_id": "arxiv",
   "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success.",
   "tags": [

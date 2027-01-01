@@ -1,6 +1,68 @@
 [
  {
   "categories": [
+   "nlp"
+  ],
+  "category_scores": {
+   "ai-ml": 0.394,
+   "genai-llm": 0.448,
+   "nlp": 0.944,
+   "open-source": 0.342,
+   "research": 0.386,
+   "security": 0.45,
+   "tools-launches": 0.279
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Sean Hollister"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "8091b7a6b484",
+  "kind": "news",
+  "published": "2027-01-01T21:08:31Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [. ]",
+  "tags": [],
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.45,
+   "genai-llm": 0.438,
+   "open-source": 0.405,
+   "research": 0.406,
+   "tools-launches": 0.262
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Aisha Malik"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798"
+  },
+  "fetched": "2027-01-01T23:52:51Z",
+  "focus": "tech",
+  "id": "ade22c93c6bf",
+  "kind": "news",
+  "published": "2027-01-01T18:00:00Z",
+  "score": 10.0,
+  "source_id": "techcrunch",
+  "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+  "tags": [],
+  "title": "How to regain control of your feed if you’re sticking with social media",
+  "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+ },
+ {
+  "categories": [
    "security",
    "enterprise",
    "agents"
