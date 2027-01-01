@@ -1,0 +1,338 @@
+[
+ {
+  "categories": [
+   "security",
+   "enterprise",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.66,
+   "ai-ml": 0.375,
+   "enterprise": 0.898,
+   "genai-llm": 0.412,
+   "open-source": 0.335,
+   "research": 0.292,
+   "security": 0.908,
+   "tools-launches": 0.363
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "876d8d407beb",
+  "kind": "news",
+  "published": "2027-01-01T17:12:50Z",
+  "score": 17.0,
+  "source_id": "decoder",
+  "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
+  "tags": [],
+  "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+  "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.259,
+   "ai-ml": 0.271,
+   "enterprise": 0.662,
+   "genai-llm": 0.963,
+   "open-source": 0.411,
+   "research": 0.438,
+   "security": 0.45,
+   "tools-launches": 0.574
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Emma Roth"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "774bc38cec7a",
+  "kind": "news",
+  "published": "2027-01-01T16:56:47Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.",
+  "tags": [],
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+ },
+ {
+  "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.261,
+   "ai-ml": 0.377,
+   "enterprise": 0.28,
+   "genai-llm": 0.49,
+   "mlops": 0.344,
+   "open-source": 0.44,
+   "research": 0.384,
+   "robotics": 0.283,
+   "security": 0.274,
+   "tools-launches": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "ba52a7510284",
+  "kind": "news",
+  "published": "2027-01-01T16:01:51Z",
+  "score": 19.0,
+  "source_id": "decoder",
+  "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.",
+  "tags": [
+   "Preview"
+  ],
+  "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+ },
+ {
+  "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "ai-ml": 0.832,
+   "enterprise": 0.385,
+   "genai-llm": 0.267,
+   "mlops": 0.35,
+   "open-source": 1.0,
+   "research": 0.392,
+   "security": 0.335,
+   "tools-launches": 0.447
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "c4373aa06eae",
+  "kind": "news",
+  "published": "2027-01-01T14:58:32Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.",
+  "tags": [],
+  "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+  "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+ },
+ {
+  "categories": [
+   "tools-launches",
+   "mlops"
+  ],
+  "category_scores": {
+   "genai-llm": 0.261,
+   "mlops": 0.674,
+   "research": 0.45,
+   "robotics": 0.276,
+   "tools-launches": 0.82
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Michal Sutter"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2027/01/sabi-nimbus-1-banner-1200x900-1.png"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "59d0c29af104",
+  "kind": "news",
+  "published": "2027-01-01T13:30:39Z",
+  "score": 19.0,
+  "source_id": "marktechpost",
+  "summary": "Sabi has published details of Nimbus-1, a non-contact EEG chip that senses brain signals through hair. It needs no gel, shaving or scalp contact. Its headline spec is 0.5 pF input capacitance , 40x lower than the Texas Instruments ADS1299.",
+  "tags": [],
+  "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+  "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/"
+ },
+ {
+  "categories": [
+   "security"
+  ],
+  "category_scores": {
+   "agents": 0.263,
+   "ai-ml": 0.542,
+   "enterprise": 0.303,
+   "genai-llm": 0.299,
+   "mlops": 0.701,
+   "open-source": 0.295,
+   "research": 0.358,
+   "robotics": 0.302,
+   "security": 0.45,
+   "tools-launches": 0.364
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Lauren Feiner",
+    "Hayden Field"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "off",
+  "id": "1f48316b6bed",
+  "kind": "news",
+  "published": "2027-01-01T13:00:00Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+  "tags": [],
+  "title": "Meet the new tech laws of 2027",
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.283,
+   "ai-ml": 0.645,
+   "genai-llm": 0.828,
+   "open-source": 0.34,
+   "research": 0.337,
+   "security": 0.45,
+   "tools-launches": 0.298
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.youtube.com/embed/CKKCh9E50KM"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "0e2aff3c9c9f",
+  "kind": "news",
+  "published": "2027-01-01T12:28:34Z",
+  "score": 14.0,
+  "source_id": "marktechpost",
+  "summary": "A distillation attack is when someone copies an AI model’s abilities without permission. They send it huge numbers of prompts, save the answers, and train a rival model on them. No file is stolen and no server is broken into. The model is copied through its front door. Key Takeaways .",
+  "tags": [],
+  "title": "What Is a Distillation Attack? How It Works and Defenses",
+  "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+ },
+ {
+  "categories": [
+   "robotics"
+  ],
+  "category_scores": {
+   "agents": 0.337,
+   "ai-ml": 0.378,
+   "enterprise": 0.32,
+   "genai-llm": 0.276,
+   "mlops": 0.281,
+   "open-source": 0.291,
+   "research": 0.357,
+   "robotics": 1.0,
+   "security": 0.344,
+   "tools-launches": 0.353
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jeremy Hsu"
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "5085c481458e",
+  "kind": "news",
+  "published": "2027-01-01T12:00:59Z",
+  "score": 20.0,
+  "source_id": "ars",
+  "summary": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more…",
+  "tags": [],
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+ },
+ {
+  "categories": [
+   "security",
+   "genai-llm",
+   "tools-launches"
+  ],
+  "category_scores": {
+   "agents": 0.464,
+   "genai-llm": 0.621,
+   "open-source": 0.45,
+   "research": 0.288,
+   "security": 0.841,
+   "tools-launches": 0.591
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "ff673f04982c",
+  "kind": "news",
+  "published": "2027-01-01T09:01:47Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text.",
+  "tags": [],
+  "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+  "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "genai-llm": 0.776,
+   "open-source": 0.317,
+   "research": 0.45,
+   "security": 0.312,
+   "tools-launches": 0.326
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png"
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "48810b28faad",
+  "kind": "news",
+  "published": "2027-01-01T08:01:11Z",
+  "score": 18.0,
+  "source_id": "decoder",
+  "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.",
+  "tags": [],
+  "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+  "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+ }
+]

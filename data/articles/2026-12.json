@@ -615,14 +615,15 @@
     "Zeyu Lou",
     "Chengjing Yuan",
     "Wende Tan"
-   ]
+   ],
+   "upvotes": 3
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "f411e45ff2fc",
   "kind": "paper",
   "published": "2026-12-31T18:41:57Z",
-  "score": 8.0,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state.",
   "tags": [
@@ -1383,14 +1384,15 @@
    "authors": [
     "Eyüpcan Çelik",
     "Mehmet Kemal Güllü"
-   ]
+   ],
+   "upvotes": 1
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "3f98d3d569d6",
   "kind": "paper",
   "published": "2026-12-31T18:17:09Z",
-  "score": 8.0,
+  "score": 14.0,
   "source_id": "arxiv",
   "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks.",
   "tags": [
@@ -5079,14 +5081,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.51192",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
-   "upvotes": 22
+   "upvotes": 25
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "cc7e8e18758b",
   "kind": "paper",
   "published": "2026-12-31T00:00:00Z",
-  "score": 53.1,
+  "score": 54.2,
   "source_id": "hf-papers",
   "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks.",
   "tags": [
@@ -5094,6 +5096,43 @@
   ],
   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
   "url": "https://arxiv.org/abs/2612.51192"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.588,
+   "computer-vision": 0.93,
+   "enterprise": 0.394,
+   "genai-llm": 0.657,
+   "research": 0.411
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Qing Xu",
+    "Zhen Chen"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.50249",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.50249.png",
+   "upvotes": 2
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "bbf430463280",
+  "kind": "paper",
+  "published": "2026-12-31T00:00:00Z",
+  "score": 33.5,
+  "source_id": "hf-papers",
+  "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand.",
+  "tags": [
+   "Research"
+  ],
+  "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+  "url": "https://arxiv.org/abs/2612.50249"
  },
  {
   "categories": [
@@ -8819,7 +8858,7 @@
     "Wang Qi",
     "Yidong He"
    ],
-   "upvotes": 49
+   "upvotes": 58
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -10899,6 +10938,44 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "enterprise",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.725,
+   "enterprise": 0.59,
+   "genai-llm": 0.275,
+   "research": 0.492
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yiming Ma",
+    "Vicky Goh",
+    "Sebastien Ourselin",
+    "Michela Antonelli"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.49350",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49350.png",
+   "upvotes": 1
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "f442d9aaa07a",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both.",
+  "tags": [
+   "Research"
+  ],
+  "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+  "url": "https://arxiv.org/abs/2612.49350"
+ },
+ {
+  "categories": [
    "robotics",
    "research"
   ],
@@ -11020,6 +11097,39 @@
  },
  {
   "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "genai-llm": 0.44,
+   "nlp": 1.0,
+   "research": 0.621
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Dejan Čugalj"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.49429",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49429.png",
+   "upvotes": 1
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "e3fd55438249",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 30.0,
+  "source_id": "hf-papers",
+  "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+  "url": "https://arxiv.org/abs/2612.49429"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research"
   ],
@@ -11045,14 +11155,14 @@
    "github": "https://github.com/Zanue/Dropout-Forcing",
    "hf_url": "https://huggingface.co/papers/2612.49296",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49296.png",
-   "upvotes": 6
+   "upvotes": 8
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "d26ceae4d849",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 40.8,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation.",
   "tags": [
@@ -11085,14 +11195,14 @@
    "github": "https://github.com/littlepeachs/CatPass",
    "hf_url": "https://huggingface.co/papers/2612.48191",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48191.png",
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "b8c183f32fcf",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 36.0,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors.",
   "tags": [
@@ -11125,14 +11235,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47935",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47935.png",
-   "upvotes": 9
+   "upvotes": 12
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9ba5edb74cea",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 45.9,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly.",
   "tags": [
@@ -11168,14 +11278,14 @@
    "github": "https://github.com/cosmosjhj/R-DiT",
    "hf_url": "https://huggingface.co/papers/2612.48479",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48479.png",
-   "upvotes": 25
+   "upvotes": 27
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "9776b85cc1e2",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 52.2,
+  "score": 52.8,
   "source_id": "hf-papers",
   "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints.",
   "tags": [
@@ -11247,7 +11357,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48633",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48633.png",
-   "upvotes": 45
+   "upvotes": 46
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
@@ -11379,6 +11489,45 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.262,
+   "computer-vision": 0.948,
+   "genai-llm": 0.56,
+   "nlp": 0.455,
+   "research": 0.26
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Bowen Yuan",
+    "Danny Wang",
+    "Ruihong Qiu",
+    "Zijian Wang",
+    "Zi Huang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2609.37656",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.37656.png",
+   "upvotes": 2
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "69c03528c8c8",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 33.5,
+  "source_id": "hf-papers",
+  "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+  "url": "https://arxiv.org/abs/2609.37656"
+ },
+ {
+  "categories": [
    "agents"
   ],
   "category_scores": {
@@ -11469,14 +11618,14 @@
    "github": "https://github.com/Omni-Galaxies/UniPR",
    "hf_url": "https://huggingface.co/papers/2612.48314",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48314.png",
-   "upvotes": 4
+   "upvotes": 6
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "427557b51577",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 37.9,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output.",
   "tags": [
@@ -11511,14 +11660,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48085",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48085.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "34eb77b0c540",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 47.5,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting.",
   "tags": [
@@ -11584,7 +11733,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47620",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47620.png",
-   "upvotes": 66
+   "upvotes": 69
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -11599,6 +11748,43 @@
   ],
   "title": "Learning the dynamics of clinical trajectories during hospitalization",
   "url": "https://arxiv.org/abs/2612.47620"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.396,
+   "genai-llm": 1.0,
+   "nlp": 0.536,
+   "open-source": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yan Jiang",
+    "Yanran Tang",
+    "Ruihong Qiu",
+    "Zi Huang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.47860",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47860.png",
+   "upvotes": 2
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "1adeac1958bd",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 35.5,
+  "source_id": "hf-papers",
+  "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
+  "tags": [
+   "Research"
+  ],
+  "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+  "url": "https://arxiv.org/abs/2612.47860"
  },
  {
   "categories": [
@@ -11627,7 +11813,7 @@
    "github": "https://github.com/NJU-LINK/OmniALE",
    "hf_url": "https://huggingface.co/papers/2612.48994",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-   "upvotes": 94
+   "upvotes": 96
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -11942,7 +12128,7 @@
     "Haitian Zheng",
     "Krishna Kumar Singh"
    ],
-   "upvotes": 37
+   "upvotes": 39
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -12315,7 +12501,7 @@
     "MinSeo Kim",
     "Tongmin Kim"
    ],
-   "upvotes": 108
+   "upvotes": 111
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -17244,14 +17430,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.46308",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46308.png",
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "eed5968ead55",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 42.8,
+  "score": 44.0,
   "source_id": "hf-papers",
   "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state.",
   "tags": [
@@ -17331,14 +17517,14 @@
    "github": "https://github.com/ACEEE-1222/LossSlice",
    "hf_url": "https://huggingface.co/papers/2612.46746",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46746.png",
-   "upvotes": 16
+   "upvotes": 18
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "de126e387041",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 48.5,
+  "score": 49.5,
   "source_id": "hf-papers",
   "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers.",
   "tags": [
@@ -17449,14 +17635,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47240",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47240.png",
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "c45e795b8936",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 47.5,
+  "score": 48.2,
   "source_id": "hf-papers",
   "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters.",
   "tags": [
@@ -17573,14 +17759,14 @@
    "github": "https://github.com/NJUNLP/webProgramBench",
    "hf_url": "https://huggingface.co/papers/2612.44359",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359.png",
-   "upvotes": 10
+   "upvotes": 19
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9e04491996df",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 46.8,
+  "score": 51.9,
   "source_id": "hf-papers",
   "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning.",
   "tags": [
@@ -17782,6 +17968,45 @@
   ],
   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
   "url": "https://arxiv.org/abs/2612.46632"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research",
+   "nlp"
+  ],
+  "category_scores": {
+   "ai-ml": 0.488,
+   "genai-llm": 0.986,
+   "nlp": 0.619,
+   "open-source": 0.293,
+   "research": 0.817
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Yuen Chen",
+    "Hari Sundaram",
+    "Han Zhao"
+   ],
+   "github": "https://github.com/chenyuen0103/causalmix-benchmark",
+   "hf_url": "https://huggingface.co/papers/2612.47348",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47348.png",
+   "upvotes": 3
+  },
+  "fetched": "2027-01-01T17:36:47Z",
+  "focus": "tech",
+  "id": "28085e3ad685",
+  "kind": "paper",
+  "published": "2026-12-29T00:00:00Z",
+  "score": 38.0,
+  "source_id": "hf-papers",
+  "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+  "url": "https://arxiv.org/abs/2612.47348"
  },
  {
   "categories": [
@@ -23524,14 +23749,14 @@
     "Weiyu Guo",
     "Xiangyu Xu"
    ],
-   "upvotes": 10
+   "upvotes": 11
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
   "id": "e41273a38b6b",
   "kind": "paper",
   "published": "2026-12-28T10:45:10Z",
-  "score": 30.8,
+  "score": 31.5,
   "source_id": "arxiv",
   "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges.",
   "tags": [
@@ -27416,7 +27641,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.45443",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45443.png",
-   "upvotes": 35
+   "upvotes": 36
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -29369,7 +29594,7 @@
     "Chengyao Wang",
     "Sitong Wu"
    ],
-   "upvotes": 32
+   "upvotes": 33
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
@@ -38622,14 +38847,14 @@
    "github": "https://github.com/Namelessness5/datadistillbed",
    "hf_url": "https://huggingface.co/papers/2612.43762",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43762.png",
-   "upvotes": 1
+   "upvotes": 3
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "1ba851c9a470",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 30.0,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises?",
   "tags": [
@@ -81235,14 +81460,14 @@
     "Ruoceng Zhang",
     "Jie Zhang"
    ],
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-18T05:38:34Z",
   "focus": "tech",
   "id": "d7c7c53f216d",
   "kind": "paper",
   "published": "2026-12-17T15:31:31Z",
-  "score": 26.0,
+  "score": 27.0,
   "source_id": "arxiv",
   "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.We present \\textbf{InMem}, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection.During streaming, InMem detects event transitions in decoder hidden states and groups frames…",
   "tags": [
