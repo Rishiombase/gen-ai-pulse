@@ -5081,7 +5081,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.51192",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
-   "upvotes": 37
+   "upvotes": 43
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
@@ -5153,14 +5153,14 @@
    "github": "https://github.com/SlowGuess/Abforge",
    "hf_url": "https://huggingface.co/papers/2612.49973",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
-   "upvotes": 28
+   "upvotes": 30
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
   "id": "1ac516e63489",
   "kind": "paper",
   "published": "2026-12-31T00:00:00Z",
-  "score": 53.1,
+  "score": 53.7,
   "source_id": "hf-papers",
   "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both.",
   "tags": [
@@ -6749,14 +6749,14 @@
     "Zixuan Li",
     "Lei Nico Zheng"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "93b51873036a",
   "kind": "paper",
   "published": "2026-12-30T18:24:34Z",
-  "score": 16.0,
+  "score": 19.5,
   "source_id": "arxiv",
   "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming?",
   "tags": [
@@ -8245,14 +8245,14 @@
     "Sara Beery",
     "Sylvain Lobry"
    ],
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "075ddfb69c52",
   "kind": "paper",
   "published": "2026-12-30T17:15:18Z",
-  "score": 26.0,
+  "score": 27.0,
   "source_id": "arxiv",
   "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage.",
   "tags": [
@@ -8895,7 +8895,7 @@
     "Wang Qi",
     "Yidong He"
    ],
-   "upvotes": 94
+   "upvotes": 121
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -10995,14 +10995,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.49350",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49350.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "f442d9aaa07a",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both.",
   "tags": [
@@ -11034,14 +11034,14 @@
    "github": "https://github.com/tower-benchmark/TOWER",
    "hf_url": "https://huggingface.co/papers/2612.47800",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47800.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "ef34d376fe6a",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 42.5,
+  "score": 43.8,
   "source_id": "hf-papers",
   "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled.",
   "tags": [
@@ -11075,14 +11075,14 @@
    "github": "https://github.com/jinwoo0302/ENCORE",
    "hf_url": "https://huggingface.co/papers/2612.47778",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47778.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "e7dd6e9c51c9",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement.",
   "tags": [
@@ -11190,14 +11190,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.49429",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49429.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "e3fd55438249",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together.",
   "tags": [
@@ -11313,14 +11313,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47935",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47935.png",
-   "upvotes": 13
+   "upvotes": 15
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9ba5edb74cea",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 48.8,
+  "score": 50.0,
   "source_id": "hf-papers",
   "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly.",
   "tags": [
@@ -11356,14 +11356,14 @@
    "github": "https://github.com/cosmosjhj/R-DiT",
    "hf_url": "https://huggingface.co/papers/2612.48479",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48479.png",
-   "upvotes": 27
+   "upvotes": 29
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "9776b85cc1e2",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 52.8,
+  "score": 53.4,
   "source_id": "hf-papers",
   "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints.",
   "tags": [
@@ -11437,7 +11437,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48539",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48539.png",
-   "upvotes": 32
+   "upvotes": 45
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
@@ -11476,7 +11476,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48633",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48633.png",
-   "upvotes": 46
+   "upvotes": 47
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
@@ -11519,14 +11519,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48731",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731.png",
-   "upvotes": 15
+   "upvotes": 17
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "86a234a738a5",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 48.0,
+  "score": 49.0,
   "source_id": "hf-papers",
   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability.",
   "tags": [
@@ -11555,14 +11555,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48151",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48151.png",
-   "upvotes": 9
+   "upvotes": 11
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "7d99acffd7ed",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 45.9,
+  "score": 47.5,
   "source_id": "hf-papers",
   "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement.",
   "tags": [
@@ -11629,14 +11629,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2609.37656",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.37656.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "69c03528c8c8",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify.",
   "tags": [
@@ -11777,14 +11777,14 @@
    "github": "https://github.com/Omni-Galaxies/UniPR",
    "hf_url": "https://huggingface.co/papers/2612.48314",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48314.png",
-   "upvotes": 9
+   "upvotes": 10
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "427557b51577",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 43.9,
+  "score": 44.8,
   "source_id": "hf-papers",
   "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output.",
   "tags": [
@@ -11819,14 +11819,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48085",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48085.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "34eb77b0c540",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 48.2,
+  "score": 48.8,
   "source_id": "hf-papers",
   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting.",
   "tags": [
@@ -11858,14 +11858,14 @@
    "github": "https://github.com/YinHan-Zhang/SketchIn-between",
    "hf_url": "https://huggingface.co/papers/2612.47616",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47616.png",
-   "upvotes": 19
+   "upvotes": 20
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "27bec285eef4",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 49.9,
+  "score": 50.4,
   "source_id": "hf-papers",
   "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the motion trajectories.",
   "tags": [
@@ -11892,7 +11892,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47620",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47620.png",
-   "upvotes": 69
+   "upvotes": 70
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -11929,14 +11929,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47860",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47860.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "1adeac1958bd",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 41.5,
+  "score": 42.8,
   "source_id": "hf-papers",
   "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
   "tags": [
@@ -11972,7 +11972,7 @@
    "github": "https://github.com/NJU-LINK/OmniALE",
    "hf_url": "https://huggingface.co/papers/2612.48994",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-   "upvotes": 107
+   "upvotes": 108
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -12014,14 +12014,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47699",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47699.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "04cfc4aad069",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked.",
   "tags": [
@@ -12287,7 +12287,7 @@
     "Haitian Zheng",
     "Krishna Kumar Singh"
    ],
-   "upvotes": 39
+   "upvotes": 41
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -12397,14 +12397,14 @@
     "Menghan Xia",
     "Ying Shan"
    ],
-   "upvotes": 14
+   "upvotes": 15
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "084a96f9485d",
   "kind": "paper",
   "published": "2026-12-29T18:59:33Z",
-  "score": 31.4,
+  "score": 32.0,
   "source_id": "arxiv",
   "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations.",
   "tags": [
@@ -12660,7 +12660,7 @@
     "MinSeo Kim",
     "Tongmin Kim"
    ],
-   "upvotes": 119
+   "upvotes": 121
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
@@ -12993,14 +12993,14 @@
     "Wenzhao Zheng",
     "Jie Zhou"
    ],
-   "upvotes": 6
+   "upvotes": 7
   },
   "fetched": "2026-12-30T06:52:06Z",
   "focus": "tech",
   "id": "e142289594c6",
   "kind": "paper",
   "published": "2026-12-29T18:26:53Z",
-  "score": 26.8,
+  "score": 28.0,
   "source_id": "arxiv",
   "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible.",
   "tags": [
@@ -17716,14 +17716,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.46643",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46643.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "c720f80ee49f",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits.",
   "tags": [
@@ -17752,14 +17752,14 @@
    "github": "https://github.com/ahmedehabb/wsp-compiler",
    "hf_url": "https://huggingface.co/papers/2612.46094",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46094.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "c469da3fe7a7",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees.",
   "tags": [
@@ -17794,14 +17794,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47240",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47240.png",
-   "upvotes": 15
+   "upvotes": 16
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "c45e795b8936",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 50.0,
+  "score": 50.5,
   "source_id": "hf-papers",
   "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters.",
   "tags": [
@@ -17835,14 +17835,14 @@
    "github": "https://github.com/BeierLab/NEO-Omni",
    "hf_url": "https://huggingface.co/papers/2612.46057",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46057.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "b684be7b12ec",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored.",
   "tags": [
@@ -17918,14 +17918,14 @@
    "github": "https://github.com/NJUNLP/webProgramBench",
    "hf_url": "https://huggingface.co/papers/2612.44359",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359.png",
-   "upvotes": 22
+   "upvotes": 26
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9e04491996df",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 53.1,
+  "score": 54.5,
   "source_id": "hf-papers",
   "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning.",
   "tags": [
@@ -18000,14 +18000,14 @@
    "github": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
    "hf_url": "https://huggingface.co/papers/2612.46430",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46430.png",
-   "upvotes": 26
+   "upvotes": 29
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "73c3a908192e",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 52.5,
+  "score": 53.4,
   "source_id": "hf-papers",
   "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos.",
   "tags": [
@@ -18151,14 +18151,14 @@
    "github": "https://github.com/chenyuen0103/causalmix-benchmark",
    "hf_url": "https://huggingface.co/papers/2612.47348",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47348.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "28085e3ad685",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 38.0,
+  "score": 39.9,
   "source_id": "hf-papers",
   "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used.",
   "tags": [
@@ -18499,7 +18499,7 @@
     "Xiaodi Li",
     "Le Wang"
    ],
-   "upvotes": 76
+   "upvotes": 78
   },
   "fetched": "2026-12-29T17:25:12Z",
   "focus": "tech",
@@ -22808,14 +22808,14 @@
     "Oscar Mañas",
     "Hauke Strasdat"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-29T17:25:12Z",
   "focus": "tech",
   "id": "11796453125d",
   "kind": "paper",
   "published": "2026-12-28T14:34:38Z",
-  "score": 16.0,
+  "score": 19.5,
   "source_id": "arxiv",
   "summary": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated.",
   "tags": [
@@ -29617,14 +29617,14 @@
     "Zhen Fang",
     "Bo Zhao"
    ],
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
   "id": "a2aa9c981ce2",
   "kind": "paper",
   "published": "2026-12-27T17:32:47Z",
-  "score": 25.5,
+  "score": 26.8,
   "source_id": "arxiv",
   "summary": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components.",
   "tags": [
@@ -31663,14 +31663,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.02440",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.02440.png",
-   "upvotes": 5
+   "upvotes": 6
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "ed300eb08f37",
   "kind": "paper",
   "published": "2026-12-26T00:00:00Z",
-  "score": 39.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries.",
   "tags": [
@@ -32532,14 +32532,14 @@
    "github": "https://github.com/CCSunrain/ACGaussian",
    "hf_url": "https://huggingface.co/papers/2612.41929",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41929.png",
-   "upvotes": 0
+   "upvotes": 2
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
   "id": "b9ba13c7d0db",
   "kind": "paper",
   "published": "2026-12-25T00:00:00Z",
-  "score": 24.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows.",
   "tags": [
@@ -32848,14 +32848,14 @@
     "Ranjay Krishna",
     "Hao Fei"
    ],
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-25T10:49:22Z",
   "focus": "tech",
   "id": "3096153c4a1f",
   "kind": "paper",
   "published": "2026-12-24T18:59:57Z",
-  "score": 23.9,
+  "score": 25.5,
   "source_id": "arxiv",
   "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act.",
   "tags": [
@@ -39047,14 +39047,14 @@
    "github": "https://github.com/Namelessness5/datadistillbed",
    "hf_url": "https://huggingface.co/papers/2612.43762",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43762.png",
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "1ba851c9a470",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 36.0,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises?",
   "tags": [
@@ -45480,7 +45480,7 @@
    "github": "https://github.com/Violet24K/MetaEnv",
    "hf_url": "https://huggingface.co/papers/2612.39189",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39189.png",
-   "upvotes": 45
+   "upvotes": 52
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
@@ -45554,14 +45554,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.39124",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39124.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "3e1179fd7211",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing.",
   "tags": [
@@ -52138,14 +52138,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.36489",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36489.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2027-01-02T06:49:14Z",
   "focus": "tech",
   "id": "bc4e69c9317f",
   "kind": "paper",
   "published": "2026-12-22T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts.",
   "tags": [
@@ -52638,14 +52638,14 @@
    "github": "https://github.com/aweers/cips",
    "hf_url": "https://huggingface.co/papers/2612.36549",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36549.png",
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-31T17:22:39Z",
   "focus": "tech",
   "id": "65ba49f521ea",
   "kind": "paper",
   "published": "2026-12-22T00:00:00Z",
-  "score": 36.0,
+  "score": 37.9,
   "source_id": "hf-papers",
   "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment.",
   "tags": [
@@ -69032,14 +69032,14 @@
     "Serdar Cellat",
     "Ismini Lourentzou"
    ],
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-21T10:54:40Z",
   "focus": "tech",
   "id": "25a1cce54d4a",
   "kind": "paper",
   "published": "2026-12-18T18:59:31Z",
-  "score": 27.0,
+  "score": 27.9,
   "source_id": "arxiv",
   "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning.",
   "tags": [
