@@ -1,6 +1,38 @@
 [
  {
   "categories": [
+   "genai-llm",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.577,
+   "ai-ml": 0.392,
+   "enterprise": 0.552,
+   "genai-llm": 0.912,
+   "open-source": 0.283,
+   "research": 0.339,
+   "robotics": 0.276,
+   "security": 0.33,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
+  },
+  "fetched": "2027-01-02T06:49:14Z",
+  "focus": "tech",
+  "id": "ca07ed9e350d",
+  "kind": "news",
+  "published": "2027-01-01T23:58:18Z",
+  "score": 16.0,
+  "source_id": "simon-willison",
+  "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now.",
+  "tags": [],
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+ },
+ {
+  "categories": [
    "nlp"
   ],
   "category_scores": {

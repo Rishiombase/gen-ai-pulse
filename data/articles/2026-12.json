@@ -616,14 +616,14 @@
     "Chengjing Yuan",
     "Wende Tan"
    ],
-   "upvotes": 4
+   "upvotes": 6
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "f411e45ff2fc",
   "kind": "paper",
   "published": "2026-12-31T18:41:57Z",
-  "score": 21.9,
+  "score": 24.8,
   "source_id": "arxiv",
   "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state.",
   "tags": [
@@ -5081,7 +5081,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.51192",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
-   "upvotes": 33
+   "upvotes": 37
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
@@ -5153,14 +5153,14 @@
    "github": "https://github.com/SlowGuess/Abforge",
    "hf_url": "https://huggingface.co/papers/2612.49973",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
-   "upvotes": 17
+   "upvotes": 28
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
   "id": "1ac516e63489",
   "kind": "paper",
   "published": "2026-12-31T00:00:00Z",
-  "score": 49.0,
+  "score": 53.1,
   "source_id": "hf-papers",
   "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both.",
   "tags": [
@@ -8895,7 +8895,7 @@
     "Wang Qi",
     "Yidong He"
    ],
-   "upvotes": 77
+   "upvotes": 94
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
@@ -11093,6 +11093,47 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.806,
+   "computer-vision": 0.804,
+   "genai-llm": 0.869,
+   "open-source": 0.435,
+   "research": 0.427
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Chong Zeng",
+    "Xuanda Yang",
+    "Lvmin Zhang",
+    "Miloš Hašan",
+    "Maneesh Agrawala"
+   ],
+   "github": "https://github.com/iamNCJ/MatDuet",
+   "hf_url": "https://huggingface.co/papers/2612.49288",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49288.png",
+   "upvotes": 1
+  },
+  "fetched": "2027-01-02T06:49:14Z",
+  "focus": "tech",
+  "id": "e74e14737e50",
+  "kind": "paper",
+  "published": "2026-12-30T00:00:00Z",
+  "score": 32.0,
+  "source_id": "hf-papers",
+  "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt.",
+  "tags": [
+   "Research"
+  ],
+  "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+  "url": "https://arxiv.org/abs/2612.49288"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research"
   ],
@@ -11396,14 +11437,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48539",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48539.png",
-   "upvotes": 1
+   "upvotes": 32
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
   "id": "8e33acc41564",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 37.0,
+  "score": 61.0,
   "source_id": "hf-papers",
   "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate.",
   "tags": [
@@ -11628,14 +11669,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.48018",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48018.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
   "id": "6928529b7996",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up.",
   "tags": [
@@ -11888,14 +11929,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47860",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47860.png",
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2027-01-01T17:36:47Z",
   "focus": "tech",
   "id": "1adeac1958bd",
   "kind": "paper",
   "published": "2026-12-30T00:00:00Z",
-  "score": 38.0,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
   "tags": [
@@ -17753,14 +17794,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.47240",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47240.png",
-   "upvotes": 13
+   "upvotes": 15
   },
   "fetched": "2026-12-31T06:53:07Z",
   "focus": "tech",
   "id": "c45e795b8936",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 48.8,
+  "score": 50.0,
   "source_id": "hf-papers",
   "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters.",
   "tags": [
@@ -17877,14 +17918,14 @@
    "github": "https://github.com/NJUNLP/webProgramBench",
    "hf_url": "https://huggingface.co/papers/2612.44359",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359.png",
-   "upvotes": 21
+   "upvotes": 22
   },
   "fetched": "2027-01-01T07:17:11Z",
   "focus": "tech",
   "id": "9e04491996df",
   "kind": "paper",
   "published": "2026-12-29T00:00:00Z",
-  "score": 52.8,
+  "score": 53.1,
   "source_id": "hf-papers",
   "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning.",
   "tags": [
@@ -23867,14 +23908,14 @@
     "Weiyu Guo",
     "Xiangyu Xu"
    ],
-   "upvotes": 11
+   "upvotes": 12
   },
   "fetched": "2026-12-29T07:26:03Z",
   "focus": "tech",
   "id": "e41273a38b6b",
   "kind": "paper",
   "published": "2026-12-28T10:45:10Z",
-  "score": 31.5,
+  "score": 32.2,
   "source_id": "arxiv",
   "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges.",
   "tags": [
@@ -45439,14 +45480,14 @@
    "github": "https://github.com/Violet24K/MetaEnv",
    "hf_url": "https://huggingface.co/papers/2612.39189",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39189.png",
-   "upvotes": 21
+   "upvotes": 45
   },
   "fetched": "2027-01-01T23:52:51Z",
   "focus": "tech",
   "id": "4d7ecfdfd7ee",
   "kind": "paper",
   "published": "2026-12-23T00:00:00Z",
-  "score": 52.8,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents.",
   "tags": [
@@ -52075,6 +52116,43 @@
   ],
   "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
   "url": "https://arxiv.org/abs/2612.37754"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.302,
+   "ai-ml": 0.431,
+   "genai-llm": 0.322,
+   "open-source": 0.365,
+   "research": 0.406,
+   "robotics": 1.0,
+   "security": 0.367
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jie Zhang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.36489",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36489.png",
+   "upvotes": 0
+  },
+  "fetched": "2027-01-02T06:49:14Z",
+  "focus": "tech",
+  "id": "bc4e69c9317f",
+  "kind": "paper",
+  "published": "2026-12-22T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+  "url": "https://arxiv.org/abs/2612.36489"
  },
  {
   "categories": [
